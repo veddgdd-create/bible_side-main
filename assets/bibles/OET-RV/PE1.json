@@ -1,0 +1,2150 @@
+{
+  "book": {
+    "bookCode": "1PE",
+    "description": "- Open English Translation—Readers' Version (OET-RV) v0.1.04",
+    "meta": [
+      {
+        "usfm": "3.0"
+      },
+      {
+        "ide": "UTF-8"
+      },
+      {
+        "rem": "ESFM v0.6 PE1"
+      },
+      {
+        "rem": "WORDTABLE OET-LV_NT_word_table.tsv"
+      },
+      {
+        "h": "1 Peter"
+      },
+      {
+        "toc1": "1 Peter"
+      },
+      {
+        "toc2": "1 Peter"
+      },
+      {
+        "toc3": "1 Ptr"
+      },
+      {
+        "mt2": "The first letter from"
+      },
+      {
+        "mt1": "Simon ‘the Rock’ (Peter)"
+      },
+      {
+        "is1": "Introduction"
+      },
+      {
+        "ip": [
+          {
+            "bk": "The first letter from Simon ‘Peter’",
+            "closing": "\\bk*"
+          },
+          "was written to believers scattered throughout Asia Minor (also called Anatolia, now part of modern Turkey). Peter wrote to encourage the believers that it's necessary for them to be strong even in the middle of much persecution that comes because of their faith in the messiah. He reminds them about their salvation, the death of Yeshua the messiah, and of his coming back to life. Because Peter told them that there must always remember their hope in heaven, then they can persevere even through all the difficulties here on earth. He also reminds them that if their faith holds strong through their suffering of difficulties and persecutions, they will receive a gift at “The time when Yeshua the messiah is revealed.” (1:7,13)"
+        ]
+      },
+      {
+        "ip": "He also warns them that it's necessary to watch their behaviour as followers of the messiah and it's necessary that they follow the guidance of their elders."
+      },
+      {
+        "iot": "Main components of Peter's letter"
+      },
+      {
+        "io1": [
+          "Introduction",
+          {
+            "ior": "1:1-2",
+            "closing": "\\ior*"
+          }
+        ]
+      },
+      {
+        "io1": [
+          "The reminder about the future benefits of salvation",
+          {
+            "ior": "1:3-12",
+            "closing": "\\ior*"
+          }
+        ]
+      },
+      {
+        "io1": [
+          "Encouragement about godly living",
+          {
+            "ior": "1:13–2:10",
+            "closing": "\\ior*"
+          }
+        ]
+      },
+      {
+        "io1": [
+          "Respecting those who have authority over us",
+          {
+            "ior": "2:11–3:7",
+            "closing": "\\ior*"
+          }
+        ]
+      },
+      {
+        "io1": [
+          "Advice concerning the coming persecutions",
+          {
+            "ior": "3:8–4:19",
+            "closing": "\\ior*"
+          }
+        ]
+      },
+      {
+        "io1": [
+          "Advice for teachers and believers",
+          {
+            "ior": "5:1-11",
+            "closing": "\\ior*"
+          }
+        ]
+      },
+      {
+        "io1": [
+          "Farewell",
+          {
+            "ior": "5:12-14",
+            "closing": "\\ior*"
+          }
+        ]
+      },
+      {
+        "rem": [
+          "This is still a very early look into the unfinished text of the",
+          {
+            "em": "Open English Translation",
+            "closing": "\\em*"
+          },
+          "of the Bible. Please double-check the text in advance before using in public."
+        ]
+      },
+      {
+        "ie": ""
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "chapterNumber": "1",
+      "contents": [
+        {
+          "rem": "/s1 Salutation; Greetings from Peter"
+        },
+        {
+          "p": null
+        },
+        {
+          "verseNumber": "1",
+          "contents": [
+            {
+              "add": "This letter is from",
+              "closing": "\\add*"
+            },
+            "Peter, a missionary for",
+            {
+              "nd": "Yeshua¦149436",
+              "closing": "\\nd*"
+            },
+            "the",
+            {
+              "nd": "messiah¦149437",
+              "closing": "\\nd*"
+            },
+            ".",
+            {
+              "p": [
+                {
+                  "add": "It's written",
+                  "closing": "\\add*"
+                },
+                "to those who've been chosen",
+                {
+                  "add": "by God",
+                  "closing": "\\add*"
+                },
+                "and dispersed¦149441",
+                {
+                  "add": "by persecution",
+                  "closing": "\\add*"
+                },
+                "throughout",
+                {
+                  "add": "the provinces of",
+                  "closing": "\\add*"
+                },
+                "Pontus¦149442, Galatia¦149443, Cappadocia¦149444, Asia",
+                {
+                  "add": "Minor",
+                  "closing": "\\add*"
+                },
+                "and Bithynia."
+              ]
+            }
+          ],
+          "verseText": "This letter is from Peter, a missionary for Yeshua¦149436 the messiah¦149437. It's written to those who've been chosen by God and dispersed¦149441 by persecution throughout the provinces of Pontus¦149442, Galatia¦149443, Cappadocia¦149444, Asia Minor and Bithynia."
+        },
+        {
+          "verseNumber": "2",
+          "contents": [
+            {
+              "add": "They were"
+            },
+            {
+              "nd": [
+                "chosen¦149461",
+                {
+                  "nd": "*",
+                  "closing": "\\add*"
+                },
+                "in advance by God the father¦149451 by his pure",
+                {
+                  "nd": "spirit¦149454",
+                  "closing": "\\nd*"
+                },
+                ", thanks to the obedience¦149456 of",
+                {
+                  "nd": "Yeshua¦149460",
+                  "closing": "\\nd*"
+                },
+                "the",
+                {
+                  "nd": "messiah¦149461",
+                  "closing": "\\nd*"
+                },
+                "and the sprinkling¦149458 of his blood¦149459."
+              ]
+            },
+            {
+              "rem": "/s1 Praise to God for a Living Hope; The Hope of Eternal Life; Peter gives thanks"
+            },
+            {
+              "p": [
+                "May",
+                {
+                  "add": "God give",
+                  "closing": "\\add*"
+                },
+                "you¦149463 all grace¦149462 and multiplied¦149466 peace¦149465."
+              ]
+            },
+            {
+              "s1": "The future hope of life without ending"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "They were chosen¦149461 * in advance by God the father¦149451 by his pure spirit¦149454, thanks to the obedience¦149456 of Yeshua¦149460 the messiah¦149461 and the sprinkling¦149458 of his blood¦149459. May God give you¦149463 all grace¦149462 and multiplied¦149466 peace¦149465."
+        },
+        {
+          "verseNumber": "3",
+          "contents": [
+            "May",
+            {
+              "nd": "God¦149469",
+              "closing": "\\nd*"
+            },
+            ", the father¦149471 of our¦149474",
+            {
+              "nd": "master¦149473",
+              "closing": "\\nd*"
+            },
+            "Yeshua the messiah be blessed. He's the one who, because of his¦149481 incredible mercy¦149482, births us into living¦149489 hope through¦149490 the death and¦149470 coming back to life of Yeshua the messiah."
+          ],
+          "verseText": "May God¦149469, the father¦149471 of our¦149474 master¦149473 Yeshua the messiah be blessed. He's the one who, because of his¦149481 incredible mercy¦149482, births us into living¦149489 hope through¦149490 the death and¦149470 coming back to life of Yeshua the messiah."
+        },
+        {
+          "verseNumber": "4",
+          "contents": [
+            {
+              "add": "Now we have",
+              "closing": "\\add*"
+            },
+            "an inheritance¦149497 that can't be destroyed or ruined and never diminishes. It's kept¦149505 in the heavens¦149508 for you¦149512 all"
+          ],
+          "verseText": "Now we have an inheritance¦149497 that can't be destroyed or ruined and never diminishes. It's kept¦149505 in the heavens¦149508 for you¦149512 all"
+        },
+        {
+          "verseNumber": "5",
+          "contents": [
+            "who are guarded¦149517 through¦149518 faith¦149519 by God's power¦149515, because¦149520 salvation¦149521 is ready¦149523 to be revealed¦149524 in the final age.",
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "who are guarded¦149517 through¦149518 faith¦149519 by God's power¦149515, because¦149520 salvation¦149521 is ready¦149523 to be revealed¦149524 in the final age."
+        },
+        {
+          "verseNumber": "6",
+          "contents": [
+            {
+              "add": "This salvation",
+              "closing": "\\add*"
+            },
+            "brings some happiness now, although offset by the sorrow¦149537 of various¦149541 trials¦149543",
+            {
+              "add": "that you¦149530 all go through",
+              "closing": "\\add*"
+            }
+          ],
+          "verseText": "This salvation brings some happiness now, although offset by the sorrow¦149537 of various¦149541 trials¦149543 that you¦149530 all go through"
+        },
+        {
+          "verseNumber": "7",
+          "contents": [
+            "in order¦149544 that your faith will be purified by fire, like gold but",
+            {
+              "add": "even",
+              "closing": "\\add*"
+            },
+            "more precious¦149552 because gold perishes¦149557. Then your faith will lead to praise¦149565 and glory¦149568 and honour¦149572 when",
+            {
+              "nd": "Yeshua¦149575",
+              "closing": "\\nd*"
+            },
+            "the",
+            {
+              "nd": "messiah¦149576",
+              "closing": "\\nd*"
+            },
+            "is revealed,"
+          ],
+          "verseText": "in order¦149544 that your faith will be purified by fire, like gold but even more precious¦149552 because gold perishes¦149557. Then your faith will lead to praise¦149565 and glory¦149568 and honour¦149572 when Yeshua¦149575 the messiah¦149576 is revealed,"
+        },
+        {
+          "verseNumber": "8",
+          "contents": [
+            "the one you all love although you've never seen¦149580 him. Yet you all believe¦149588 and because of that you are more happy than you all can even show AND HAVING BEEN GLORIFIED,"
+          ],
+          "verseText": "the one you all love although you've never seen¦149580 him. Yet you all believe¦149588 and because of that you are more happy than you all can even show AND HAVING BEEN GLORIFIED,"
+        },
+        {
+          "verseNumber": "9",
+          "contents": [
+            "you'll receive¦149596 the result of your faith¦149600 which is the salvation¦149602 of your souls¦149603.",
+            {
+              "rem": "/s1 The calling of a Christian"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "you'll receive¦149596 the result of your faith¦149600 which is the salvation¦149602 of your souls¦149603."
+        },
+        {
+          "verseNumber": "10",
+          "contents": [
+            "The prophets¦149610 wanted that salvation¦149606 and¦149608 searched¦149609 for it, even while speaking about the grace¦149616 which you¦149615 all would experience."
+          ],
+          "verseText": "The prophets¦149610 wanted that salvation¦149606 and¦149608 searched¦149609 for it, even while speaking about the grace¦149616 which you¦149615 all would experience."
+        },
+        {
+          "verseNumber": "11",
+          "contents": [
+            "They tried to discover which person or what time¦149623 that the messiah's",
+            {
+              "nd": "spirit¦149628",
+              "closing": "\\nd*"
+            },
+            "within them was telling them, having previously¦149630 testified¦149630 that the messiah would suffer¦149635 but afterwards¦149638 would be GLORIOUS."
+          ],
+          "verseText": "They tried to discover which person or what time¦149623 that the messiah's spirit¦149628 within them was telling them, having previously¦149630 testified¦149630 that the messiah would suffer¦149635 but afterwards¦149638 would be GLORIOUS."
+        },
+        {
+          "verseNumber": "12",
+          "contents": [
+            "It was shown to them that they weren't just serving themselves¦149646 but were serving you as they declared¦149654 all the same things that have been preached¦149658 to you all by the holy",
+            {
+              "nd": "spirit¦149662",
+              "closing": "\\nd*"
+            },
+            "who was sent from heaven. Even",
+            {
+              "add": "God's",
+              "closing": "\\add*"
+            },
+            "messengers¦149670 in heaven wanted to know more about those things.",
+            {
+              "s1": "The holy behaviour of believers"
+            },
+            {
+              "rem": "/s1 A Call to Holy Living; Be Holy"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "It was shown to them that they weren't just serving themselves¦149646 but were serving you as they declared¦149654 all the same things that have been preached¦149658 to you all by the holy spirit¦149662 who was sent from heaven. Even God's messengers¦149670 in heaven wanted to know more about those things."
+        },
+        {
+          "verseNumber": "13",
+          "contents": [
+            "So¦149672 take this seriously and get your minds prepared, and putting your full hope on the grace¦149686 that will be brought¦149684 to you all by the revelation¦149688 of",
+            {
+              "nd": "Yeshua¦149689",
+              "closing": "\\nd*"
+            },
+            "the",
+            {
+              "nd": "messiah¦149690",
+              "closing": "\\nd*"
+            },
+            "."
+          ],
+          "verseText": "So¦149672 take this seriously and get your minds prepared, and putting your full hope on the grace¦149686 that will be brought¦149684 to you all by the revelation¦149688 of Yeshua¦149689 the messiah¦149690."
+        },
+        {
+          "verseNumber": "14",
+          "contents": [
+            "As people who want to obey, don't¦149694 conform¦149695 to your earlier¦149697 desires¦149702 that came from your ignorance¦149700,"
+          ],
+          "verseText": "As people who want to obey, don't¦149694 conform¦149695 to your earlier¦149697 desires¦149702 that came from your ignorance¦149700,"
+        },
+        {
+          "verseNumber": "15",
+          "contents": [
+            "but¦149703 just as",
+            {
+              "add": "God",
+              "closing": "\\add*"
+            },
+            "who called¦149706 you¦149707 is holy, your yourselves¦149710 need to be holy in all your conduct¦149714,"
+          ],
+          "verseText": "but¦149703 just as God who called¦149706 you¦149707 is holy, your yourselves¦149710 need to be holy in all your conduct¦149714,"
+        },
+        {
+          "verseNumber": "16",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "1:16:"
+                },
+                {
+                  "xt": "Lev 11:44-45; 19:2."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "because it's been written¦149718 that ‘you¦149721 all will be holy because I am holy.’",
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "because it's been written¦149718 that ‘you¦149721 all will be holy because I am holy.’"
+        },
+        {
+          "verseNumber": "17",
+          "contents": [
+            "As since you call on the father¦149731 who impartially¦149735 judges each person according¦149738 to their actions, then continue to obey him even as you all live in foreign lands,"
+          ],
+          "verseText": "As since you call on the father¦149731 who impartially¦149735 judges each person according¦149738 to their actions, then continue to obey him even as you all live in foreign lands,"
+        },
+        {
+          "verseNumber": "18",
+          "contents": [
+            "knowing¦149752 that when you all were in slavery due to your poor conduct¦149766 that you inherited¦149767 from your ancestors, you weren't bought out of that by payment of perishable¦149755 things like silver¦149757 or gold¦149760,"
+          ],
+          "verseText": "knowing¦149752 that when you all were in slavery due to your poor conduct¦149766 that you inherited¦149767 from your ancestors, you weren't bought out of that by payment of perishable¦149755 things like silver¦149757 or gold¦149760,"
+        },
+        {
+          "verseNumber": "19",
+          "contents": [
+            "but¦149769 by the precious¦149771 blood¦149772 of the",
+            {
+              "nd": "messiah¦149778",
+              "closing": "\\nd*"
+            },
+            "—the unblemished¦149775 and¦149776 spotless¦149777 lamb."
+          ],
+          "verseText": "but¦149769 by the precious¦149771 blood¦149772 of the messiah¦149778—the unblemished¦149775 and¦149776 spotless¦149777 lamb."
+        },
+        {
+          "verseNumber": "20",
+          "contents": [
+            "He had been foreknown¦149780 before¦149783 the creation of the world¦149785, yet he was only revealed¦149786 recently for the sake of all of you"
+          ],
+          "verseText": "He had been foreknown¦149780 before¦149783 the creation of the world¦149785, yet he was only revealed¦149786 recently for the sake of all of you"
+        },
+        {
+          "verseNumber": "21",
+          "contents": [
+            "who believe¦149801 in God through him. God was the one who raised¦149806 him from the dead¦149810 and honoured him, so that your¦149818 faith¦149817 and hope would be in God.",
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "who believe¦149801 in God through him. God was the one who raised¦149806 him from the dead¦149810 and honoured him, so that your¦149818 faith¦149817 and hope would be in God."
+        },
+        {
+          "verseNumber": "22",
+          "contents": [
+            "Since your souls¦149826 have been purified¦149828 by obeying the truth¦149833,",
+            {
+              "add": "now",
+              "closing": "\\add*"
+            },
+            "you should love each other from your hearts¦149841 and without hypocrisy."
+          ],
+          "verseText": "Since your souls¦149826 have been purified¦149828 by obeying the truth¦149833, now you should love each other from your hearts¦149841 and without hypocrisy."
+        },
+        {
+          "verseNumber": "23",
+          "contents": [
+            "You've been born again¦149846, not by some physical thing that will perish¦149851, but¦149852 of indestructible¦149853 material—God's message¦149855 that's alive and¦149858 lives on"
+          ],
+          "verseText": "You've been born again¦149846, not by some physical thing that will perish¦149851, but¦149852 of indestructible¦149853 material—God's message¦149855 that's alive and¦149858 lives on"
+        },
+        {
+          "verseNumber": "24",
+          "contents": [
+            "because",
+            {
+              "add": "it's written",
+              "closing": "\\add*"
+            },
+            ":",
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "1:24-25:"
+                },
+                {
+                  "xt": "Isa 40:6-8 (LXX)."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            {
+              "q1": "‘All flesh¦149866 is like grass,"
+            },
+            {
+              "q2": "and the beauty of our bodies like its flower."
+            },
+            {
+              "q1": "The grass will wither¦149880 and its flower will drop"
+            },
+            {
+              "q2": ""
+            }
+          ],
+          "verseText": "because it's written: ‘All flesh¦149866 is like grass, and the beauty of our bodies like its flower. The grass will wither¦149880 and its flower will drop"
+        },
+        {
+          "verseNumber": "25",
+          "contents": [
+            "but the",
+            {
+              "nd": "master's¦149891",
+              "closing": "\\nd*"
+            },
+            "message will last till the end of the age.’",
+            {
+              "m": "And that's the good message that has been preached¦149902 to all of you."
+            }
+          ],
+          "verseText": "but the master's¦149891 message will last till the end of the age.’ And that's the good message that has been preached¦149902 to all of you."
+        }
+      ]
+    },
+    {
+      "chapterNumber": "2",
+      "contents": [
+        {
+          "rem": "/s1 The Living Stone and the Holy Nation; The Living Stone and a Chosen People"
+        },
+        {
+          "p": null
+        },
+        {
+          "verseNumber": "1",
+          "contents": [
+            "So¦149907 then, get rid of all malice¦149909 and deceit¦149913, and hypocrisy¦149915 and envy, and slander¦149923",
+            {
+              "add": "of others",
+              "closing": "\\add*"
+            },
+            "."
+          ],
+          "verseText": "So¦149907 then, get rid of all malice¦149909 and deceit¦149913, and hypocrisy¦149915 and envy, and slander¦149923 of others."
+        },
+        {
+          "verseNumber": "2",
+          "contents": [
+            {
+              "add": "Just",
+              "closing": "\\add*"
+            },
+            "like newborn¦149927 babies¦149928 long¦149933 for pure milk so they'll grow, you all should cultivate a thirst for what will help you grow in your salvation¦149941,"
+          ],
+          "verseText": "Just like newborn¦149927 babies¦149928 long¦149933 for pure milk so they'll grow, you all should cultivate a thirst for what will help you grow in your salvation¦149941,"
+        },
+        {
+          "verseNumber": "3",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "2:3:"
+                },
+                {
+                  "xt": "Psa 34:8."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "since you've all tasted¦149944 that the",
+            {
+              "nd": "master¦149950",
+              "closing": "\\nd*"
+            },
+            "is good¦149948.",
+            {
+              "s1": "The vital building-stone and the believers"
+            },
+            {
+              "rem": "/s1 Living Stones for God's House; The Living Stone and a Chosen People"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "since you've all tasted¦149944 that the master¦149950 is good¦149948."
+        },
+        {
+          "verseNumber": "4",
+          "contents": [
+            "As you all approach¦149953 the living¦149955 building-stone (which was rejected¦149960 by humans¦149958 yet chosen¦149964 and honoured¦149965 by",
+            {
+              "nd": "God¦149963",
+              "closing": "\\nd*"
+            },
+            "),"
+          ],
+          "verseText": "As you all approach¦149953 the living¦149955 building-stone (which was rejected¦149960 by humans¦149958 yet chosen¦149964 and honoured¦149965 by God¦149963),"
+        },
+        {
+          "verseNumber": "5",
+          "contents": [
+            "you¦149973 are being¦149973 built¦149973 into a temple and",
+            {
+              "add": "joining",
+              "closing": "\\add*"
+            },
+            "a holy group of priests¦149980 to offer¦149982 up",
+            {
+              "em": "spiritual",
+              "closing": "\\em*"
+            },
+            "sacrifices¦149985 that are acceptable¦149986 to",
+            {
+              "nd": "God¦149988",
+              "closing": "\\nd*"
+            },
+            "through¦149989",
+            {
+              "nd": "Yeshua¦149990",
+              "closing": "\\nd*"
+            },
+            "the",
+            {
+              "nd": "messiah¦149991",
+              "closing": "\\nd*"
+            },
+            ","
+          ],
+          "verseText": "you¦149973 are being¦149973 built¦149973 into a temple and joining a holy group of priests¦149980 to offer¦149982 up spiritual sacrifices¦149985 that are acceptable¦149986 to God¦149988 through¦149989 Yeshua¦149990 the messiah¦149991,"
+        },
+        {
+          "verseNumber": "6",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "2:6:"
+                },
+                {
+                  "xt": "Isa 28:16 (LXX)."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "because it's written in the scriptures¦149999:",
+            {
+              "q1": "‘Look¦150000, I'm placing a building-stone in Tsiyyon/Zion,"
+            },
+            {
+              "q2": [
+                "the",
+                {
+                  "add": "vital",
+                  "closing": "\\add*"
+                },
+                "cornerstone¦150006 that's chosen¦150007 and honoured¦150009,"
+              ]
+            },
+            {
+              "q2": "and anyone who believes¦150012 in him¦150014 certainly won't be disgraced¦150018.’"
+            },
+            {
+              "m": ""
+            }
+          ],
+          "verseText": "because it's written in the scriptures¦149999: ‘Look¦150000, I'm placing a building-stone in Tsiyyon/Zion, the vital cornerstone¦150006 that's chosen¦150007 and honoured¦150009, and anyone who believes¦150012 in him¦150014 certainly won't be disgraced¦150018.’"
+        },
+        {
+          "verseNumber": "7",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "2:7:"
+                },
+                {
+                  "xt": "Psa 118:22."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "To all of you¦150020 who believe, this",
+            {
+              "add": "cornerstone",
+              "closing": "\\add*"
+            },
+            "is valuable, but¦150028 to those who don't believe:",
+            {
+              "q1": "‘The building-stone which¦150031 the builders¦150034 rejected¦150032"
+            },
+            {
+              "q2": [
+                "ended up becoming¦150036 the",
+                {
+                  "add": "vital",
+                  "closing": "\\add*"
+                },
+                "cornerstone.’"
+              ]
+            },
+            {
+              "m": ""
+            }
+          ],
+          "verseText": "To all of you¦150020 who believe, this cornerstone is valuable, but¦150028 to those who don't believe: ‘The building-stone which¦150031 the builders¦150034 rejected¦150032 ended up becoming¦150036 the vital cornerstone.’"
+        },
+        {
+          "verseNumber": "8",
+          "contents": [
+            "and",
+            {
+              "add": "he will be",
+              "closing": "\\add*"
+            },
+            ":",
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "2:8:"
+                },
+                {
+                  "xt": "Isa 8:14-15."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            {
+              "q1": "‘A stone¦150041 that people stumble over"
+            },
+            {
+              "q2": "and a rock¦150045 that upsets people.’"
+            },
+            {
+              "m": [
+                "They stumble",
+                {
+                  "add": "because",
+                  "closing": "\\add*"
+                },
+                "they¦150058 won't believe in the message¦150052—this is what was appointed¦150058 for them."
+              ]
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "and he will be: ‘A stone¦150041 that people stumble over and a rock¦150045 that upsets people.’ They stumble because they¦150058 won't believe in the message¦150052—this is what was appointed¦150058 for them."
+        },
+        {
+          "verseNumber": "9",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "2:9: a"
+                },
+                {
+                  "xt": "Exo 19:5-6; Isa 43:20 (LXX);"
+                },
+                {
+                  "xo": "b"
+                },
+                {
+                  "xt": "Exo 19:5; Deu 4:20; 7:6; 14:2; Tit 2:14;"
+                },
+                {
+                  "xo": "c"
+                },
+                {
+                  "xt": "Isa 43:21;"
+                },
+                {
+                  "xo": "d"
+                },
+                {
+                  "xt": "Isa 9:2."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "But all of you are a chosen¦150062 tribe, a group of royal¦150063 priests¦150064, a holy nation¦150065, a people¦150067 that God has procured¦150069, so that you can tell others about the virtues¦150072 of the one who called¦150078 you all out of darkness¦150076 and into his¦150082 marvellous¦150081 light¦150083."
+          ],
+          "verseText": "But all of you are a chosen¦150062 tribe, a group of royal¦150063 priests¦150064, a holy nation¦150065, a people¦150067 that God has procured¦150069, so that you can tell others about the virtues¦150072 of the one who called¦150078 you all out of darkness¦150076 and into his¦150082 marvellous¦150081 light¦150083."
+        },
+        {
+          "verseNumber": "10",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "2:10:"
+                },
+                {
+                  "xt": "Hos 2:23."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "Previously you all weren't a people group, but now you're the people of",
+            {
+              "nd": "God¦150092",
+              "closing": "\\nd*"
+            },
+            "—previously you all hadn't been shown mercy, but now you have been.",
+            {
+              "s1": "Battling worldly desires"
+            },
+            {
+              "rem": "/s1 The Christian household; Slaves of God; Live as Servants of God"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "Previously you all weren't a people group, but now you're the people of God¦150092—previously you all hadn't been shown mercy, but now you have been."
+        },
+        {
+          "verseNumber": "11",
+          "contents": [
+            "Dear friends, I'm urging you all as travellers and¦150103 foreigners to keep away from worldly temptations which¦150111 are in a battle against¦150113 your¦150114 soul¦150115."
+          ],
+          "verseText": "Dear friends, I'm urging you all as travellers and¦150103 foreigners to keep away from worldly temptations which¦150111 are in a battle against¦150113 your¦150114 soul¦150115."
+        },
+        {
+          "verseNumber": "12",
+          "contents": [
+            "Even as you all live among¦150122 atheists, maintain your good conduct¦150117 so that when they slander¦150131 you by calling you ‘evil’, at the time of God's",
+            {
+              "add": "judgement",
+              "closing": "\\add*"
+            },
+            "they'll have to honour¦150141 God when they see your good behaviour.",
+            {
+              "rem": "/s1 Submission to Rulers and Masters; Respecting People in Authority"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "Even as you all live among¦150122 atheists, maintain your good conduct¦150117 so that when they slander¦150131 you by calling you ‘evil’, at the time of God's judgement they'll have to honour¦150141 God when they see your good behaviour."
+        },
+        {
+          "verseNumber": "13",
+          "contents": [
+            "Submit yourselves to every¦150153 human¦150155 authority because¦150157",
+            {
+              "add": "you all follow",
+              "closing": "\\add*"
+            },
+            "the",
+            {
+              "nd": "master¦150159",
+              "closing": "\\nd*"
+            },
+            ", whether¦150160 it's the king¦150161 who rules,"
+          ],
+          "verseText": "Submit yourselves to every¦150153 human¦150155 authority because¦150157 you all follow the master¦150159, whether¦150160 it's the king¦150161 who rules,"
+        },
+        {
+          "verseNumber": "14",
+          "contents": [
+            "or the governors¦150165 that he sends to punish those who do evil and to praise¦150174 those who do good."
+          ],
+          "verseText": "or the governors¦150165 that he sends to punish those who do evil and to praise¦150174 those who do good."
+        },
+        {
+          "verseNumber": "15",
+          "contents": [
+            "It's God's will that you all silence¦150187 the ignorant¦150194",
+            {
+              "add": "talk",
+              "closing": "\\add*"
+            },
+            "of foolish¦150191 people¦150192 by doing¦150184 good¦150184."
+          ],
+          "verseText": "It's God's will that you all silence¦150187 the ignorant¦150194 talk of foolish¦150191 people¦150192 by doing¦150184 good¦150184."
+        },
+        {
+          "verseNumber": "16",
+          "contents": [
+            "Live as if you're all free, but¦150207 don't¦150198 use that freedom¦150206 to cover¦150200 up evil¦150204—use it as God's slaves¦150211."
+          ],
+          "verseText": "Live as if you're all free, but¦150207 don't¦150198 use that freedom¦150206 to cover¦150200 up evil¦150204—use it as God's slaves¦150211."
+        },
+        {
+          "verseNumber": "17",
+          "contents": [
+            "Honour others and be loving¦150217 towards your fellow believers. Revere",
+            {
+              "nd": "God¦150221",
+              "closing": "\\nd*"
+            },
+            "as well as honouring¦150225 the king¦150224.",
+            {
+              "s1": "Doing good despite suffering"
+            },
+            {
+              "rem": "/s1 Slaves; Servants; The Example of Christ's Suffering"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "Honour others and be loving¦150217 towards your fellow believers. Revere God¦150221 as well as honouring¦150225 the king¦150224."
+        },
+        {
+          "verseNumber": "18",
+          "contents": [
+            "You who are house-servants¦150227 should respectfully¦150231 obey your¦150233 masters¦150234—not only the good¦150239 and¦150240 gentle¦150241",
+            {
+              "add": "ones",
+              "closing": "\\add*"
+            },
+            ", but¦150242 also the crooked¦150245",
+            {
+              "add": "ones",
+              "closing": "\\add*"
+            },
+            ","
+          ],
+          "verseText": "You who are house-servants¦150227 should respectfully¦150231 obey your¦150233 masters¦150234—not only the good¦150239 and¦150240 gentle¦150241 ones, but¦150242 also the crooked¦150245 ones,"
+        },
+        {
+          "verseNumber": "19",
+          "contents": [
+            "because",
+            {
+              "add": ""
+            },
+            {
+              "nd": [
+                "God¦150257",
+                {
+                  "nd": "*",
+                  "closing": "\\add*"
+                },
+                "favours¦150248 those who endure unjust¦150263 hardships because of their godly consciences¦150255."
+              ]
+            }
+          ],
+          "verseText": "because God¦150257 * favours¦150248 those who endure unjust¦150263 hardships because of their godly consciences¦150255."
+        },
+        {
+          "verseNumber": "20",
+          "contents": [
+            "What good would it do if you were enduring being¦150270 beaten¦150270 because¦150265 of doing evil? But if you endure suffering¦150278 for doing good, then",
+            {
+              "nd": "God¦150286",
+              "closing": "\\nd*"
+            },
+            "would be pleased",
+            {
+              "add": "with your behaviour",
+              "closing": "\\add*"
+            }
+          ],
+          "verseText": "What good would it do if you were enduring being¦150270 beaten¦150270 because¦150265 of doing evil? But if you endure suffering¦150278 for doing good, then God¦150286 would be pleased with your behaviour"
+        },
+        {
+          "verseNumber": "21",
+          "contents": [
+            "because that's what we're called¦150292 to because the",
+            {
+              "nd": "messiah¦150296",
+              "closing": "\\nd*"
+            },
+            "also suffered¦150298 for all of you. He left an example¦150307 for you, so that you all might follow¦150309 in his¦150312 steps¦150311:"
+          ],
+          "verseText": "because that's what we're called¦150292 to because the messiah¦150296 also suffered¦150298 for all of you. He left an example¦150307 for you, so that you all might follow¦150309 in his¦150312 steps¦150311:"
+        },
+        {
+          "verseNumber": "22",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "2:22:"
+                },
+                {
+                  "xt": "Isa 53:9."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "he didn't do evil or say anything that wasn't true,"
+          ],
+          "verseText": "he didn't do evil or say anything that wasn't true,"
+        },
+        {
+          "verseNumber": "23",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "2:23:"
+                },
+                {
+                  "xt": "Isa 53:7."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "when he was insulted¦150327 he didn't retaliate¦150330, when he was persecuted he didn't threaten¦150333 but put his trust in the one who will judge",
+            {
+              "add": "everyone",
+              "closing": "\\add*"
+            },
+            "with",
+            {
+              "add": "true",
+              "closing": "\\add*"
+            },
+            "justice."
+          ],
+          "verseText": "when he was insulted¦150327 he didn't retaliate¦150330, when he was persecuted he didn't threaten¦150333 but put his trust in the one who will judge everyone with true justice."
+        },
+        {
+          "verseNumber": "24",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "2:24-25:"
+                },
+                {
+                  "xt": "Isa 53:5-6 (LXX)."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "He sacrificed his own body¦150352 on the stake¦150356 for",
+            {
+              "em": "our¦150346",
+              "closing": "\\em*"
+            },
+            "sins, so that when we die to sin we can live for righteousness¦150363. By his wounds¦150368, you all were healed¦150370."
+          ],
+          "verseText": "He sacrificed his own body¦150352 on the stake¦150356 for our¦150346 sins, so that when we die to sin we can live for righteousness¦150363. By his wounds¦150368, you all were healed¦150370."
+        },
+        {
+          "verseNumber": "25",
+          "contents": [
+            {
+              "add": "He did all that",
+              "closing": "\\add*"
+            },
+            "because¦150372 you were like lost sheep¦150374, but now you all have returned¦150378 to the shepherd¦150384 and the overseer¦150386 of your¦150389 souls¦150388."
+          ],
+          "verseText": "He did all that because¦150372 you were like lost sheep¦150374, but now you all have returned¦150378 to the shepherd¦150384 and the overseer¦150386 of your¦150389 souls¦150388."
+        }
+      ]
+    },
+    {
+      "chapterNumber": "3",
+      "contents": [
+        {
+          "s1": "Advice to married couples"
+        },
+        {
+          "rem": "/s1 Wives and Husbands"
+        },
+        {
+          "p": null
+        },
+        {
+          "verseNumber": "1",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "3:1:"
+                },
+                {
+                  "xt": "Eph 5:22; Col 3:18."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "Similarly¦150390, women¦150392 should be subject¦150393 to their husbands¦150396, so that if any of them don't believe the message, they'll be won by the conduct¦150409 of their wives¦150408 even without",
+            {
+              "add": "hearing",
+              "closing": "\\add*"
+            },
+            "the message,"
+          ],
+          "verseText": "Similarly¦150390, women¦150392 should be subject¦150393 to their husbands¦150396, so that if any of them don't believe the message, they'll be won by the conduct¦150409 of their wives¦150408 even without hearing the message,"
+        },
+        {
+          "verseNumber": "2",
+          "contents": [
+            "because they'll be able to observe¦150414 the pure conduct¦150420 of",
+            {
+              "add": "their wives",
+              "closing": "\\add*"
+            },
+            "."
+          ],
+          "verseText": "because they'll be able to observe¦150414 the pure conduct¦150420 of their wives."
+        },
+        {
+          "verseNumber": "3",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "3:3:"
+                },
+                {
+                  "xt": "1Tim 2:9."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            {
+              "add": "These women shouldn't focus",
+              "closing": "\\add*"
+            },
+            "on outward¦150426",
+            {
+              "add": "appearances",
+              "closing": "\\add*"
+            },
+            "like the braids¦150427 in their hair¦150428, or gold¦150432",
+            {
+              "add": "jewelry",
+              "closing": "\\add*"
+            },
+            "or",
+            {
+              "add": "expensive",
+              "closing": "\\add*"
+            },
+            "clothes¦150435,"
+          ],
+          "verseText": "These women shouldn't focus on outward¦150426 appearances like the braids¦150427 in their hair¦150428, or gold¦150432 jewelry or expensive clothes¦150435,"
+        },
+        {
+          "verseNumber": "4",
+          "contents": [
+            "but on the inner person¦150442 with a gentle¦150448 and quiet¦150451 spirit¦150454 that's indestructible¦150445 and which¦150455",
+            {
+              "nd": "God¦150459",
+              "closing": "\\nd*"
+            },
+            {
+              "add": "considers",
+              "closing": "\\add*"
+            },
+            "precious¦150460."
+          ],
+          "verseText": "but on the inner person¦150442 with a gentle¦150448 and quiet¦150451 spirit¦150454 that's indestructible¦150445 and which¦150455 God¦150459 considers precious¦150460."
+        },
+        {
+          "verseNumber": "5",
+          "contents": [
+            "That was how holy women¦150467",
+            {
+              "add": "in the past",
+              "closing": "\\add*"
+            },
+            "adorned¦150476 themselves¦150477—those whose hope was in",
+            {
+              "nd": "God¦150475",
+              "closing": "\\nd*"
+            }
+          ],
+          "verseText": "That was how holy women¦150467 in the past adorned¦150476 themselves¦150477—those whose hope was in God¦150475"
+        },
+        {
+          "verseNumber": "6",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "3:6:"
+                },
+                {
+                  "xt": "Gen 18:12."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "like Sarah who submitted¦150484 to Abraham¦150487 who you¦150493 are all descended from. She called him¦150490 ‘master¦150489’, doing¦150496 good¦150496 and¦150497 without any worries.",
+            {
+              "rem": "/s1 Husbands"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "like Sarah who submitted¦150484 to Abraham¦150487 who you¦150493 are all descended from. She called him¦150490 ‘master¦150489’, doing¦150496 good¦150496 and¦150497 without any worries."
+        },
+        {
+          "verseNumber": "7",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "3:7:"
+                },
+                {
+                  "xt": "Eph 5:25; Col 3:19."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "Similarly men¦150503 should live with",
+            {
+              "add": "their wives",
+              "closing": "\\add*"
+            },
+            "with understanding like you'd handle something more fragile. They should display honour¦150516 to their fellow¦150521 recipients of life-",
+            {
+              "add": "giving",
+              "closing": "\\add*"
+            },
+            "grace¦150524 so that their prayers¦150534 won't be hindered¦150530.",
+            {
+              "s1": "Suffering for doing good"
+            },
+            {
+              "rem": "/s1 All Christians; Suffering for Doing Right; Suffering for Doing Good"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "Similarly men¦150503 should live with their wives with understanding like you'd handle something more fragile. They should display honour¦150516 to their fellow¦150521 recipients of life-giving grace¦150524 so that their prayers¦150534 won't be hindered¦150530."
+        },
+        {
+          "verseNumber": "8",
+          "contents": [
+            "Finally, everyone should be agreeable and sympathetic¦150542",
+            {
+              "add": "to others",
+              "closing": "\\add*"
+            },
+            ", kind and caring towards those around you, humble¦150545"
+          ],
+          "verseText": "Finally, everyone should be agreeable and sympathetic¦150542 to others, kind and caring towards those around you, humble¦150545"
+        },
+        {
+          "verseNumber": "9",
+          "contents": [
+            "and not repaying evil with evil or insult with insult, but rather be a blessing to others. You were called¦150563 to do that so that you all can receive a blessing."
+          ],
+          "verseText": "and not repaying evil with evil or insult with insult, but rather be a blessing to others. You were called¦150563 to do that so that you all can receive a blessing."
+        },
+        {
+          "verseNumber": "10",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "3:10-12:"
+                },
+                {
+                  "xt": "Psa 34:12-16 (LXX)."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "because¦150568",
+            {
+              "add": "it's written",
+              "closing": "\\add*"
+            },
+            ":",
+            {
+              "q1": "‘The person wanting¦150569 to enjoy life¦150570 and see¦150573 good¦150576 days¦150574,"
+            },
+            {
+              "q1": "let their tongue¦150581 cease¦150577 from evil¦150584,"
+            },
+            {
+              "q2": "and their lips¦150587 to not speak¦150591 deceit¦150593."
+            },
+            {
+              "q1": ""
+            }
+          ],
+          "verseText": "because¦150568 it's written: ‘The person wanting¦150569 to enjoy life¦150570 and see¦150573 good¦150576 days¦150574, let their tongue¦150581 cease¦150577 from evil¦150584, and their lips¦150587 to not speak¦150591 deceit¦150593."
+        },
+        {
+          "verseNumber": "11",
+          "contents": [
+            "Let them turn¦150594 away from evil¦150597 and do good¦150600,",
+            {
+              "q1": "let them look for peace¦150602 and chase after it¦150605,"
+            },
+            {
+              "q1": ""
+            }
+          ],
+          "verseText": "Let them turn¦150594 away from evil¦150597 and do good¦150600, let them look for peace¦150602 and chase after it¦150605,"
+        },
+        {
+          "verseNumber": "12",
+          "contents": [
+            "because the master's eyes¦150608 are on the righteous¦150611,",
+            {
+              "q2": "and his ears¦150613 listen to their¦150618 petition¦150617,"
+            },
+            {
+              "q1": [
+                "but the master",
+                {
+                  "add": "turns",
+                  "closing": "\\add*"
+                },
+                "his face¦150619 away from those¦150623 who do evil.’"
+              ]
+            },
+            {
+              "rem": "/s1 Suffering for Doing Good"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "because the master's eyes¦150608 are on the righteous¦150611, and his ears¦150613 listen to their¦150618 petition¦150617, but the master turns his face¦150619 away from those¦150623 who do evil.’"
+        },
+        {
+          "verseNumber": "13",
+          "contents": [
+            "Then¦150625 who would mistreat¦150628 you if you all become¦150636 active at",
+            {
+              "add": "doing",
+              "closing": "\\add*"
+            },
+            "good¦150633,"
+          ],
+          "verseText": "Then¦150625 who would mistreat¦150628 you if you all become¦150636 active at doing good¦150633,"
+        },
+        {
+          "verseNumber": "14",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "3:14:"
+                },
+                {
+                  "xt": "Mat 5:10."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "but¦150639 even if some of you do suffer¦150643 because of your godliness,",
+            {
+              "add": "you will be",
+              "closing": "\\add*"
+            },
+            "blessed¦150646. Don't be scared or disturbed¦150655 because of your fear¦150650 of them,"
+          ],
+          "verseText": "but¦150639 even if some of you do suffer¦150643 because of your godliness, you will be blessed¦150646. Don't be scared or disturbed¦150655 because of your fear¦150650 of them,"
+        },
+        {
+          "verseNumber": "15",
+          "contents": [
+            "but¦150657 revere the",
+            {
+              "nd": "messiah¦150659",
+              "closing": "\\nd*"
+            },
+            "as the",
+            {
+              "nd": "master¦150656",
+              "closing": "\\nd*"
+            },
+            "of your¦150666 hearts¦150664. Always be ready¦150667 to explain the hope that you all have if",
+            {
+              "nd": "anyone¦150659",
+              "closing": "\\nd*"
+            },
+            "asks,"
+          ],
+          "verseText": "but¦150657 revere the messiah¦150659 as the master¦150656 of your¦150666 hearts¦150664. Always be ready¦150667 to explain the hope that you all have if anyone¦150659 asks,"
+        },
+        {
+          "verseNumber": "16",
+          "contents": [
+            "but",
+            {
+              "add": "do it",
+              "closing": "\\add*"
+            },
+            "with gentleness¦150685 and respect¦150687, keeping a clear conscience¦150688, so that if you're accused falsely of doing evil, then it'll be the ones who mistreat¦150703 you all",
+            {
+              "add": "because of",
+              "closing": "\\add*"
+            },
+            "your¦150697 good conduct¦150713 in the message who will be disgraced¦150700."
+          ],
+          "verseText": "but do it with gentleness¦150685 and respect¦150687, keeping a clear conscience¦150688, so that if you're accused falsely of doing evil, then it'll be the ones who mistreat¦150703 you all because of your¦150697 good conduct¦150713 in the message who will be disgraced¦150700."
+        },
+        {
+          "verseNumber": "17",
+          "contents": [
+            "Because¦150715 it is better¦150714 to do good¦150716 and then, if",
+            {
+              "nd": "God¦150724",
+              "closing": "\\nd*"
+            },
+            "wills it, to suffer¦150725, than to do evil¦150728."
+          ],
+          "verseText": "Because¦150715 it is better¦150714 to do good¦150716 and then, if God¦150724 wills it, to suffer¦150725, than to do evil¦150728."
+        },
+        {
+          "verseNumber": "18",
+          "contents": [
+            "Because¦150730 the",
+            {
+              "nd": "messiah¦150733",
+              "closing": "\\nd*"
+            },
+            "also died once for sin, i.e., the sinless one died for sinful people, so that he can bring¦150749 you all",
+            {
+              "add": "past death",
+              "closing": "\\add*"
+            },
+            "onward to",
+            {
+              "nd": "God¦150751",
+              "closing": "\\nd*"
+            },
+            ".",
+            {
+              "add": "Although",
+              "closing": "\\add*"
+            },
+            "he experienced physical death, he had been given¦150755 life in the",
+            {
+              "nd": "spirit¦150759",
+              "closing": "\\nd*"
+            }
+          ],
+          "verseText": "Because¦150730 the messiah¦150733 also died once for sin, i.e., the sinless one died for sinful people, so that he can bring¦150749 you all past death onward to God¦150751. Although he experienced physical death, he had been given¦150755 life in the spirit¦150759"
+        },
+        {
+          "verseNumber": "19",
+          "contents": [
+            "and with that life he also went to the spirits¦150767 in prison¦150765 and preached to them—"
+          ],
+          "verseText": "and with that life he also went to the spirits¦150767 in prison¦150765 and preached to them—"
+        },
+        {
+          "verseNumber": "20",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "3:20:"
+                },
+                {
+                  "xt": "Gen 6:1–7:24."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "those who had refused to believe.",
+            {
+              "nd": "God¦150780",
+              "closing": "\\nd*"
+            },
+            "had waited patiently¦150781 in the time of Noah when the barge was being¦150786 built",
+            {
+              "add": "yet",
+              "closing": "\\add*"
+            },
+            "only a few were saved. Eight of them were brought¦150796 safely¦150796 through the waters¦150798"
+          ],
+          "verseText": "those who had refused to believe. God¦150780 had waited patiently¦150781 in the time of Noah when the barge was being¦150786 built yet only a few were saved. Eight of them were brought¦150796 safely¦150796 through the waters¦150798"
+        },
+        {
+          "verseNumber": "21",
+          "contents": [
+            "which also represents¦150804 how being immersed¦150809 saved you all. It doesn't remove¦150812 the filth¦150813 from your bodies, but cleans the conscience¦150815 as you pledge to",
+            {
+              "nd": "God¦150819",
+              "closing": "\\nd*"
+            },
+            "through¦150820 the resurrection¦150821 of",
+            {
+              "nd": "Yeshua¦150822",
+              "closing": "\\nd*"
+            },
+            "the",
+            {
+              "nd": "messiah¦150823",
+              "closing": "\\nd*"
+            },
+            ","
+          ],
+          "verseText": "which also represents¦150804 how being immersed¦150809 saved you all. It doesn't remove¦150812 the filth¦150813 from your bodies, but cleans the conscience¦150815 as you pledge to God¦150819 through¦150820 the resurrection¦150821 of Yeshua¦150822 the messiah¦150823,"
+        },
+        {
+          "verseNumber": "22",
+          "contents": [
+            "who went to heaven¦150833 and",
+            {
+              "add": "sat",
+              "closing": "\\add*"
+            },
+            "on God's right¦150828, with",
+            {
+              "add": "God's",
+              "closing": "\\add*"
+            },
+            "messengers¦150836 and authorities¦150838 and powers¦150840 all under his authority."
+          ],
+          "verseText": "who went to heaven¦150833 and sat on God's right¦150828, with God's messengers¦150836 and authorities¦150838 and powers¦150840 all under his authority."
+        }
+      ]
+    },
+    {
+      "chapterNumber": "4",
+      "contents": [
+        {
+          "s1": "Leaving worldly desires behind"
+        },
+        {
+          "rem": "/s1 Changed Lives; The final testing; Good Stewards of God's Grace; Living for God"
+        },
+        {
+          "p": null
+        },
+        {
+          "verseNumber": "1",
+          "contents": [
+            "Since the",
+            {
+              "nd": "messiah¦150841",
+              "closing": "\\nd*"
+            },
+            "suffered physically, you¦150850 all also should cultivate the same¦150852 intention¦150853, because¦150855",
+            {
+              "nd": "anyone¦150841",
+              "closing": "\\nd*"
+            },
+            "who suffers physically stops sinning"
+          ],
+          "verseText": "Since the messiah¦150841 suffered physically, you¦150850 all also should cultivate the same¦150852 intention¦150853, because¦150855 anyone¦150841 who suffers physically stops sinning"
+        },
+        {
+          "verseNumber": "2",
+          "contents": [
+            "so that they can live¦150879 their remaining¦150875 physical lives obeying God's will instead of worldly lusts¦150868"
+          ],
+          "verseText": "so that they can live¦150879 their remaining¦150875 physical lives obeying God's will instead of worldly lusts¦150868"
+        },
+        {
+          "verseNumber": "3",
+          "contents": [
+            "because¦150882 enough time¦150887 has been spent",
+            {
+              "add": "listening to",
+              "closing": "\\add*"
+            },
+            "worldly advice and having pursued¦150897 immorality, lusts¦150901, drunkenness¦150902, carousing¦150903, drinking¦150904 parties¦150904, and repulsive idolatry¦150907."
+          ],
+          "verseText": "because¦150882 enough time¦150887 has been spent listening to worldly advice and having pursued¦150897 immorality, lusts¦150901, drunkenness¦150902, carousing¦150903, drinking¦150904 parties¦150904, and repulsive idolatry¦150907."
+        },
+        {
+          "verseNumber": "4",
+          "contents": [
+            {
+              "add": "The unbelievers",
+              "closing": "\\add*"
+            },
+            "will be surprised¦150910 that you're all not joining them in that unrestrained, wild living and they'll mock you,"
+          ],
+          "verseText": "The unbelievers will be surprised¦150910 that you're all not joining them in that unrestrained, wild living and they'll mock you,"
+        },
+        {
+          "verseNumber": "5",
+          "contents": [
+            "but they will",
+            {
+              "add": "need",
+              "closing": "\\add*"
+            },
+            "to give an account¦150925",
+            {
+              "add": "for their actions",
+              "closing": "\\add*"
+            },
+            "to the one who is ready¦150928 to judge¦150930",
+            {
+              "add": "both",
+              "closing": "\\add*"
+            },
+            "the living¦150932 and¦150933 the dead¦150934."
+          ],
+          "verseText": "but they will need to give an account¦150925 for their actions to the one who is ready¦150928 to judge¦150930 both the living¦150932 and¦150933 the dead¦150934."
+        },
+        {
+          "verseNumber": "6",
+          "contents": [
+            "That's why the good¦150940 message¦150940 was preached¦150940 even to the dead¦150939, so that people might judge¦150942 them by earthly standards",
+            {
+              "rem": "/s1 Good Managers of God's Gifts"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "That's why the good¦150940 message¦150940 was preached¦150940 even to the dead¦150939, so that people might judge¦150942 them by earthly standards"
+        },
+        {
+          "verseNumber": "7",
+          "contents": [
+            "The end¦150957 of everything is getting close, so make good decisions and¦150961 be serious in prayer¦150965,"
+          ],
+          "verseText": "The end¦150957 of everything is getting close, so make good decisions and¦150961 be serious in prayer¦150965,"
+        },
+        {
+          "verseNumber": "8",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "4:8:"
+                },
+                {
+                  "xt": "Prv 10:12."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "and more than anything, display genuine love to each other because¦150976 love triumphs over many sins¦150981."
+          ],
+          "verseText": "and more than anything, display genuine love to each other because¦150976 love triumphs over many sins¦150981."
+        },
+        {
+          "verseNumber": "9",
+          "contents": [
+            "Show hospitality¦150982 to each other without grumbling¦150987."
+          ],
+          "verseText": "Show hospitality¦150982 to each other without grumbling¦150987."
+        },
+        {
+          "verseNumber": "10",
+          "contents": [
+            "Whatever gift¦150991 that each person has received¦150990, they should use it¦150994 to serve the others as good¦150997 managers¦150998 of the various¦150999",
+            {
+              "add": "forms of",
+              "closing": "\\add*"
+            },
+            "grace¦151000 that",
+            {
+              "nd": "God¦151001",
+              "closing": "\\nd*"
+            },
+            {
+              "add": "has given us",
+              "closing": "\\add*"
+            },
+            "."
+          ],
+          "verseText": "Whatever gift¦150991 that each person has received¦150990, they should use it¦150994 to serve the others as good¦150997 managers¦150998 of the various¦150999 forms of grace¦151000 that God¦151001 has given us."
+        },
+        {
+          "verseNumber": "11",
+          "contents": [
+            {
+              "nd": "Anyone¦151029",
+              "closing": "\\nd*"
+            },
+            "who shares wisdom that came from God or uses the strength¦151015 that God has given them to serve",
+            {
+              "add": "others",
+              "closing": "\\add*"
+            },
+            "needs to be honouring God through",
+            {
+              "nd": "Yeshua¦151028",
+              "closing": "\\nd*"
+            },
+            "the",
+            {
+              "nd": "messiah¦151029",
+              "closing": "\\nd*"
+            },
+            ". He's the one who",
+            {
+              "add": "deserves",
+              "closing": "\\add*"
+            },
+            "the honour and¦151035 the power¦151037 all through the ages.",
+            {
+              "s1": "The suffering of believers"
+            },
+            {
+              "rem": "/s1 Suffering as a Christian; Suffering for Being a Christian"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "Anyone¦151029 who shares wisdom that came from God or uses the strength¦151015 that God has given them to serve others needs to be honouring God through Yeshua¦151028 the messiah¦151029. He's the one who deserves the honour and¦151035 the power¦151037 all through the ages."
+        },
+        {
+          "verseNumber": "12",
+          "contents": [
+            "Dear friends, don't¦151046 be surprised¦151047 as the fiery¦151052 trials that you all will have to face as a test, as though¦151057 it's something unusual that's happening¦151060 to you,"
+          ],
+          "verseText": "Dear friends, don't¦151046 be surprised¦151047 as the fiery¦151052 trials that you all will have to face as a test, as though¦151057 it's something unusual that's happening¦151060 to you,"
+        },
+        {
+          "verseNumber": "13",
+          "contents": [
+            "but rather as you all share in the sufferings¦151067 of the",
+            {
+              "nd": "messiah¦151066",
+              "closing": "\\nd*"
+            },
+            ", stay positive so that you will all be happy as you're also glad to see his¦151076 honour revealed."
+          ],
+          "verseText": "but rather as you all share in the sufferings¦151067 of the messiah¦151066, stay positive so that you will all be happy as you're also glad to see his¦151076 honour revealed."
+        },
+        {
+          "verseNumber": "14",
+          "contents": [
+            "You all",
+            {
+              "add": "will be",
+              "closing": "\\add*"
+            },
+            "blessed¦151084 if you are derided¦151080 in the name¦151082 of the",
+            {
+              "nd": "messiah¦151083",
+              "closing": "\\nd*"
+            },
+            "because¦151085 God's spirit rests on you all—the spirit that honours",
+            {
+              "add": "him",
+              "closing": "\\add*"
+            },
+            "."
+          ],
+          "verseText": "You all will be blessed¦151084 if you are derided¦151080 in the name¦151082 of the messiah¦151083 because¦151085 God's spirit rests on you all—the spirit that honours him."
+        },
+        {
+          "verseNumber": "15",
+          "contents": [
+            "None of you should¦151115 suffer¦151115",
+            {
+              "add": "persecution",
+              "closing": "\\add*"
+            },
+            "because¦151112 you're a murderer¦151117 or a thief¦151121 or a troublemaker or nosey-parker,"
+          ],
+          "verseText": "None of you should¦151115 suffer¦151115 persecution because¦151112 you're a murderer¦151117 or a thief¦151121 or a troublemaker or nosey-parker,"
+        },
+        {
+          "verseNumber": "16",
+          "contents": [
+            "but if you",
+            {
+              "add": "suffer",
+              "closing": "\\add*"
+            },
+            "for being¦151137 a follower¦151135 of the messiah¦151135, then there's no need to feel ashamed¦151137 but",
+            {
+              "add": "instead",
+              "closing": "\\add*"
+            },
+            "be praising",
+            {
+              "nd": "God¦151141",
+              "closing": "\\nd*"
+            },
+            "in that name¦151144.",
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "but if you suffer for being¦151137 a follower¦151135 of the messiah¦151135, then there's no need to feel ashamed¦151137 but instead be praising God¦151141 in that name¦151144."
+        },
+        {
+          "verseNumber": "17",
+          "contents": [
+            "It's time¦151149 to begin judgement and to begin with God's people, and if we're judged first¦151161, what will the outcome¦151167 be for those who refuse to believe in God's good¦151174 message¦151174?"
+          ],
+          "verseText": "It's time¦151149 to begin judgement and to begin with God's people, and if we're judged first¦151161, what will the outcome¦151167 be for those who refuse to believe in God's good¦151174 message¦151174?"
+        },
+        {
+          "verseNumber": "18",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "4:18:"
+                },
+                {
+                  "xt": "Prv 11:31 (LXX)."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "Yes,",
+            {
+              "q1": "‘if it's difficult¦151180 for godly people to be saved¦151181,"
+            },
+            {
+              "q2": "what will it be like for the ungodly¦151184 and¦151185 for sinners¦151187.’"
+            },
+            {
+              "m": ""
+            }
+          ],
+          "verseText": "Yes, ‘if it's difficult¦151180 for godly people to be saved¦151181, what will it be like for the ungodly¦151184 and¦151185 for sinners¦151187.’"
+        },
+        {
+          "verseNumber": "19",
+          "contents": [
+            "So for anyone who's suffering¦151195 according¦151196 to God's will, let them entrust¦151204 the well-being of their¦151208 souls¦151206 to the faithful¦151202 creator¦151203."
+          ],
+          "verseText": "So for anyone who's suffering¦151195 according¦151196 to God's will, let them entrust¦151204 the well-being of their¦151208 souls¦151206 to the faithful¦151202 creator¦151203."
+        }
+      ]
+    },
+    {
+      "chapterNumber": "5",
+      "contents": [
+        {
+          "s1": "Advice to believers"
+        },
+        {
+          "rem": "/s1 The Christian community; Advice for Elders and Young Men; The Flock of God; To Elders and Young Men; Tending the Flock of God"
+        },
+        {
+          "p": null
+        },
+        {
+          "verseNumber": "1",
+          "contents": [
+            "Because of that I am encouraging your elders as a fellow¦151219 elder and witness¦151221 of the sufferings¦151226 of the",
+            {
+              "nd": "messiah¦151225",
+              "closing": "\\nd*"
+            },
+            "and also a partner¦151235 in the GLORY that's going¦151230 to be revealed¦151231:"
+          ],
+          "verseText": "Because of that I am encouraging your elders as a fellow¦151219 elder and witness¦151221 of the sufferings¦151226 of the messiah¦151225 and also a partner¦151235 in the GLORY that's going¦151230 to be revealed¦151231:"
+        },
+        {
+          "verseNumber": "2",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "5:2:"
+                },
+                {
+                  "xt": "Yhn 21:15-17."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "Carefully shepherd¦151236 God's people that you¦151239 care for, not out of compulsion¦151245 but willingly¦151247, listening to God, not greedily¦151252 but enthusiastically,"
+          ],
+          "verseText": "Carefully shepherd¦151236 God's people that you¦151239 care for, not out of compulsion¦151245 but willingly¦151247, listening to God, not greedily¦151252 but enthusiastically,"
+        },
+        {
+          "verseNumber": "3",
+          "contents": [
+            "not exercising¦151257 dominance over them, but¦151260 being examples¦151261 for them."
+          ],
+          "verseText": "not exercising¦151257 dominance over them, but¦151260 being examples¦151261 for them."
+        },
+        {
+          "verseNumber": "4",
+          "contents": [
+            "Then¦151265 when the chief¦151268 shepherd¦151268",
+            {
+              "add": "returns",
+              "closing": "\\add*"
+            },
+            ", you¦151269 all will receive¦151269 the unfading¦151271 crown¦151274 of honour.",
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "Then¦151265 when the chief¦151268 shepherd¦151268 returns, you¦151269 all will receive¦151269 the unfading¦151271 crown¦151274 of honour."
+        },
+        {
+          "verseNumber": "5",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "5:5:"
+                },
+                {
+                  "xt": "Prv 3:34 (LXX)."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "Similarly¦151275, you younger¦151277 ones, take the advice of your elders¦151280, and all of you, show humility¦151287 to each other because¦151289 ‘",
+            {
+              "nd": "God¦151291",
+              "closing": "\\nd*"
+            },
+            "opposes¦151293 those who're proud¦151292, but¦151295 displays grace¦151297 to those who're humble¦151294.’"
+          ],
+          "verseText": "Similarly¦151275, you younger¦151277 ones, take the advice of your elders¦151280, and all of you, show humility¦151287 to each other because¦151289 ‘ God¦151291 opposes¦151293 those who're proud¦151292, but¦151295 displays grace¦151297 to those who're humble¦151294.’"
+        },
+        {
+          "verseNumber": "6",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "5:6:"
+                },
+                {
+                  "xt": "Mat 23:12; Luk 14:11; 18:14."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "So¦151299 humble¦151298 yourselves under¦151300 God's might hand¦151303 so that he might honour you at the",
+            {
+              "add": "right",
+              "closing": "\\add*"
+            },
+            "time¦151311."
+          ],
+          "verseText": "So¦151299 humble¦151298 yourselves under¦151300 God's might hand¦151303 so that he might honour you at the right time¦151311."
+        },
+        {
+          "verseNumber": "7",
+          "contents": [
+            "Give all your¦151316 concerns to him because¦151322 he cares about¦151325 you all.",
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "Give all your¦151316 concerns to him because¦151322 he cares about¦151325 you all."
+        },
+        {
+          "verseNumber": "8",
+          "contents": [
+            "Stay alert and keep watch¦151329. Your¦151333 opponent¦151332, the devil¦151335, walks around like a roaring¦151339 lion¦151338, wanting to swallow¦151343",
+            {
+              "add": "you¦151333 all",
+              "closing": "\\add*"
+            },
+            "up"
+          ],
+          "verseText": "Stay alert and keep watch¦151329. Your¦151333 opponent¦151332, the devil¦151335, walks around like a roaring¦151339 lion¦151338, wanting to swallow¦151343 you¦151333 all up"
+        },
+        {
+          "verseNumber": "9",
+          "contents": [
+            {
+              "add": "but remain",
+              "closing": "\\add*"
+            },
+            "firmly in the faith¦151350 and resist¦151346 him, knowing¦151351 that fellow believers",
+            {
+              "add": "all around",
+              "closing": "\\add*"
+            },
+            "the world¦151361 experiencing similar sufferings¦151356 are doing the same¦151354."
+          ],
+          "verseText": "but remain firmly in the faith¦151350 and resist¦151346 him, knowing¦151351 that fellow believers all around the world¦151361 experiencing similar sufferings¦151356 are doing the same¦151354."
+        },
+        {
+          "verseNumber": "10",
+          "contents": [
+            "Then¦151368",
+            {
+              "nd": "God¦151369",
+              "closing": "\\nd*"
+            },
+            ",",
+            {
+              "add": "the source",
+              "closing": "\\add*"
+            },
+            "of all grace¦151371 and the one who called¦151373 you to his¦151379 eternal¦151378 GLORY in the",
+            {
+              "nd": "messiah¦151383",
+              "closing": "\\nd*"
+            },
+            "will prepare¦151388 you all as you suffer¦151386 a little¦151385, and will then strengthen you as you're established."
+          ],
+          "verseText": "Then¦151368 God¦151369, the source of all grace¦151371 and the one who called¦151373 you to his¦151379 eternal¦151378 GLORY in the messiah¦151383 will prepare¦151388 you all as you suffer¦151386 a little¦151385, and will then strengthen you as you're established."
+        },
+        {
+          "verseNumber": "11",
+          "contents": [
+            "May his ruling be powerful throughout all the ages. May it¦151409 be so¦151409.",
+            {
+              "s1": "Farewell"
+            },
+            {
+              "rem": "/s1 Peter's Final Greetings and Benediction"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "May his ruling be powerful throughout all the ages. May it¦151409 be so¦151409."
+        },
+        {
+          "verseNumber": "12",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "5:12:"
+                },
+                {
+                  "xt": "Acts 15:22,40."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "I have written this brief",
+            {
+              "add": "letter",
+              "closing": "\\add*"
+            },
+            "with the",
+            {
+              "add": "help",
+              "closing": "\\add*"
+            },
+            "of the faithful¦151415 brother¦151416, Silvanus to encourage you all and to testify¦151425 that God's grace¦151430 that you all accepted is true.",
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "I have written this brief letter with the help of the faithful¦151415 brother¦151416, Silvanus to encourage you all and to testify¦151425 that God's grace¦151430 that you all accepted is true."
+        },
+        {
+          "verseNumber": "13",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "5:13:"
+                },
+                {
+                  "xt": "Acts 12:12,25; 13:13; 15:37-39; Col 4:10; Phm 24."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "The chosen¦151443 one in Babylon¦151441 and¦151444 my¦151448 ‘son’ Mark send their greetings¦151437 to you¦151438 all."
+          ],
+          "verseText": "The chosen¦151443 one in Babylon¦151441 and¦151444 my¦151448 ‘son’ Mark send their greetings¦151437 to you¦151438 all."
+        },
+        {
+          "verseNumber": "14",
+          "contents": [
+            "Greet¦151449 one another¦151450 with a kiss¦151452 of love¦151453.",
+            {
+              "p": [
+                "May all of you¦151456 who are",
+                {
+                  "add": "united with",
+                  "closing": "\\add*"
+                },
+                "the",
+                {
+                  "nd": "messiah¦151460",
+                  "closing": "\\nd*"
+                },
+                "experience",
+                {
+                  "add": "God's",
+                  "closing": "\\add*"
+                },
+                "peace."
+              ]
+            }
+          ],
+          "verseText": "Greet¦151449 one another¦151450 with a kiss¦151452 of love¦151453. May all of you¦151456 who are united with the messiah¦151460 experience God's peace."
+        }
+      ]
+    }
+  ],
+  "_messages": {
+    "_warnings": []
+  }
+}

@@ -1,0 +1,452 @@
+{
+  "book": {
+    "bookCode": "PHM",
+    "meta": [
+      {
+        "usfm": "3.0"
+      },
+      {
+        "ide": "UTF-8"
+      },
+      {
+        "rem": "ESFM v0.6 PHM"
+      },
+      {
+        "rem": "WORDTABLE OET-LV_NT_word_table.tsv"
+      },
+      {
+        "rem": "The VLT source table used to create this file is Copyright © 2022 by https://GreekCNTR.org"
+      },
+      {
+        "rem": "ESFM file originally created 2024-09-05 17:48 by Extract_VLT_NT_to_ESFM v0.97"
+      },
+      {
+        "rem": "USFM file edited by ScriptedBibleEditor v0.31"
+      },
+      {
+        "h": "Filaʸmoni"
+      },
+      {
+        "toc1": "Filaʸmoni"
+      },
+      {
+        "toc2": "Filaʸmoni"
+      },
+      {
+        "toc3": "Phm."
+      },
+      {
+        "mt1": "Filaʸmoni"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "chapterNumber": "1",
+      "contents": [
+        {
+          "verseNumber": "1",
+          "contents": [
+            "Paulos¦141552,",
+            {
+              "add": "+a¦141553",
+              "closing": "\\add*"
+            },
+            "_prisoner¦141553 of¦141554_",
+            {
+              "nd": "chosen¦141554_one¦141554/messiah¦141554 Yaʸsous/(Yəhōshūˊa)¦141555",
+              "closing": "\\nd*"
+            },
+            ", and¦141556 Timotheos¦141557, our¦141558 brother¦141559, to¦141560_Filaʸmoni¦141560, the¦141561 beloved¦141562 and¦141563 fellow-worker¦141564 of¦141565_us¦141565,"
+          ],
+          "verseText": "Paulos¦141552, +a¦141553 _prisoner¦141553 of¦141554_ chosen¦141554_one¦141554/messiah¦141554 Yaʸsous/(Yəhōshūˊa)¦141555, and¦141556 Timotheos¦141557, our¦141558 brother¦141559, to¦141560_Filaʸmoni¦141560, the¦141561 beloved¦141562 and¦141563 fellow-worker¦141564 of¦141565_us¦141565,"
+        },
+        {
+          "verseNumber": "2",
+          "contents": [
+            "and¦141566 to¦141567_Apfia¦141567, the¦141568 sister¦141569, and¦141571 to¦141572_Arⱪippos¦141572, the¦141573 fellow-soldier¦141574 of¦141575_us¦141575, and¦141576 to¦141577_the¦141577 in¦141578",
+            {
+              "add": "+the¦141579",
+              "closing": "\\add*"
+            },
+            "_house¦141579 of¦141580_you¦141580 assembly¦141581:"
+          ],
+          "verseText": "and¦141566 to¦141567_Apfia¦141567, the¦141568 sister¦141569, and¦141571 to¦141572_Arⱪippos¦141572, the¦141573 fellow-soldier¦141574 of¦141575_us¦141575, and¦141576 to¦141577_the¦141577 in¦141578 +the¦141579 _house¦141579 of¦141580_you¦141580 assembly¦141581:"
+        },
+        {
+          "verseNumber": "3",
+          "contents": [
+            "grace¦141582 to¦141583_you¦141583_all¦141583 and¦141584 peace¦141585, from¦141586",
+            {
+              "nd": "god¦141587",
+              "closing": "\\nd*"
+            },
+            "father¦141588 of¦141589_us¦141589 and¦141590",
+            {
+              "add": "+the¦141591",
+              "closing": "\\add*"
+            },
+            "_",
+            {
+              "nd": "master¦141591 Yaʸsous¦141592 chosen¦141593_one¦141593/messiah¦141593",
+              "closing": "\\nd*"
+            },
+            "."
+          ],
+          "verseText": "grace¦141582 to¦141583_you¦141583_all¦141583 and¦141584 peace¦141585, from¦141586 god¦141587 father¦141588 of¦141589_us¦141589 and¦141590 +the¦141591 _ master¦141591 Yaʸsous¦141592 chosen¦141593_one¦141593/messiah¦141593."
+        },
+        {
+          "verseNumber": "4",
+          "contents": [
+            "I¦141594_am¦141594_giving¦141594_thanks¦141594 to¦141595_the¦141595",
+            {
+              "nd": "god¦141596",
+              "closing": "\\nd*"
+            },
+            "of¦141597_me¦141597 always¦141598, mentioning¦141599 of¦141600_you¦141600 making¦141601 in¦141602 the¦141603 prayers¦141604 of¦141605_me¦141605,"
+          ],
+          "verseText": "I¦141594_am¦141594_giving¦141594_thanks¦141594 to¦141595_the¦141595 god¦141596 of¦141597_me¦141597 always¦141598, mentioning¦141599 of¦141600_you¦141600 making¦141601 in¦141602 the¦141603 prayers¦141604 of¦141605_me¦141605,"
+        },
+        {
+          "verseNumber": "5",
+          "contents": [
+            "hearing¦141606 of¦141607_you¦141607 the¦141608 love¦141609 and¦141610 the¦141611 faith¦141612, that¦141613 you¦141614_are¦141614_having¦141614 toward¦141615 the¦141617",
+            {
+              "nd": "master¦141618 Yaʸsous¦141619",
+              "closing": "\\nd*"
+            },
+            ", and¦141620 toward¦141621 all¦141622 the¦141623 holy¦141624",
+            {
+              "add": ">ones¦141624",
+              "closing": "\\add*"
+            },
+            ","
+          ],
+          "verseText": "hearing¦141606 of¦141607_you¦141607 the¦141608 love¦141609 and¦141610 the¦141611 faith¦141612, that¦141613 you¦141614_are¦141614_having¦141614 toward¦141615 the¦141617 master¦141618 Yaʸsous¦141619, and¦141620 toward¦141621 all¦141622 the¦141623 holy¦141624>ones¦141624,"
+        },
+        {
+          "verseNumber": "6",
+          "contents": [
+            "so¦141625_that¦141625 the¦141626 fellowship¦141627 of¦141628_the¦141628 faith¦141629 of¦141630_you¦141630, active¦141631 may¦141632_become¦141632 in¦141633",
+            {
+              "add": "+the¦141634",
+              "closing": "\\add*"
+            },
+            "_knowledge¦141634 of¦141635_every¦141635 good¦141636",
+            {
+              "add": ">thing¦141636",
+              "closing": "\\add*"
+            },
+            {
+              "untr": "which¦141637",
+              "closing": "\\untr*"
+            },
+            "in¦141638 us¦141639 toward¦141641",
+            {
+              "nd": "chosen¦141642_one¦141642/messiah¦141642",
+              "closing": "\\nd*"
+            },
+            "."
+          ],
+          "verseText": "so¦141625_that¦141625 the¦141626 fellowship¦141627 of¦141628_the¦141628 faith¦141629 of¦141630_you¦141630, active¦141631 may¦141632_become¦141632 in¦141633 +the¦141634 _knowledge¦141634 of¦141635_every¦141635 good¦141636>thing¦141636 in¦141638 us¦141639 toward¦141641 chosen¦141642_one¦141642/messiah¦141642."
+        },
+        {
+          "verseNumber": "7",
+          "contents": [
+            "For/Because¦141646 joy¦141645 great¦141648 I¦141649_had¦141649 and¦141650 exhortation¦141651, by¦141652 the¦141653 love¦141654 of¦141655_you¦141655, because¦141656 the¦141657 hearts¦141658 of¦141659_the¦141659 holy¦141660",
+            {
+              "add": ">ones¦141660",
+              "closing": "\\add*"
+            },
+            "has¦141661_been¦141661_refreshed¦141661 by¦141662 you¦141663, brother¦141664."
+          ],
+          "verseText": "For/Because¦141646 joy¦141645 great¦141648 I¦141649_had¦141649 and¦141650 exhortation¦141651, by¦141652 the¦141653 love¦141654 of¦141655_you¦141655, because¦141656 the¦141657 hearts¦141658 of¦141659_the¦141659 holy¦141660>ones¦141660 has¦141661_been¦141661_refreshed¦141661 by¦141662 you¦141663, brother¦141664."
+        },
+        {
+          "verseNumber": "8",
+          "contents": [
+            "Therefore¦141665, much¦141666 in¦141667",
+            {
+              "nd": "chosen¦141668_one¦141668/messiah¦141668",
+              "closing": "\\nd*"
+            },
+            "boldness¦141669 having¦141670, to¦141671_be¦141671_commanding¦141671 to¦141672_you¦141672 what¦141673",
+            {
+              "add": "=is¦141673",
+              "closing": "\\add*"
+            },
+            "fitting¦141674,"
+          ],
+          "verseText": "Therefore¦141665, much¦141666 in¦141667 chosen¦141668_one¦141668/messiah¦141668 boldness¦141669 having¦141670, to¦141671_be¦141671_commanding¦141671 to¦141672_you¦141672 what¦141673 =is¦141673 fitting¦141674,"
+        },
+        {
+          "verseNumber": "9",
+          "contents": [
+            "because¦141675_of¦141675",
+            {
+              "untr": "the¦141676",
+              "closing": "\\untr*"
+            },
+            "love¦141678 rather¦141679 I¦141680_am¦141680_exhorting¦141680",
+            {
+              "add": "you¦141680",
+              "closing": "\\add*"
+            },
+            "such¦141681 being¦141682, as¦141683 Paulos¦141684 (",
+            {
+              "add": "+an¦141685",
+              "closing": "\\add*"
+            },
+            "_older¦141685_man¦141685 and¦141688 now¦141686 also¦141689",
+            {
+              "add": "+a¦141690",
+              "closing": "\\add*"
+            },
+            "_prisoner¦141690 of¦141691_",
+            {
+              "nd": "chosen¦141691_one¦141691/messiah¦141691 Yaʸsous/(Yəhōshūˊa)¦141692",
+              "closing": "\\nd*"
+            },
+            "),"
+          ],
+          "verseText": "because¦141675_of¦141675 love¦141678 rather¦141679 I¦141680_am¦141680_exhorting¦141680 you¦141680 such¦141681 being¦141682, as¦141683 Paulos¦141684 (+an¦141685 _older¦141685_man¦141685 and¦141688 now¦141686 also¦141689 +a¦141690 _prisoner¦141690 of¦141691_ chosen¦141691_one¦141691/messiah¦141691 Yaʸsous/(Yəhōshūˊa)¦141692),"
+        },
+        {
+          "verseNumber": "10",
+          "contents": [
+            "I¦141694_am¦141694_exhorting¦141694 you¦141695 for¦141696 the¦141697 of¦141698_mine¦141698 child¦141699, whom¦141700 I¦141702_bore¦141702 in¦141703 my¦141704 bonds¦141705, Onaʸsimos¦141707,"
+          ],
+          "verseText": "I¦141694_am¦141694_exhorting¦141694 you¦141695 for¦141696 the¦141697 of¦141698_mine¦141698 child¦141699, whom¦141700 I¦141702_bore¦141702 in¦141703 my¦141704 bonds¦141705, Onaʸsimos¦141707,"
+        },
+        {
+          "verseNumber": "11",
+          "contents": [
+            {
+              "untr": "which¦141708",
+              "closing": "\\untr*"
+            },
+            "once¦141709 to¦141710_you¦141710 useless¦141711, but¦141713 now¦141712 to¦141715_you¦141715 and¦141716 to¦141717_me¦141717 useful¦141718,"
+          ],
+          "verseText": "once¦141709 to¦141710_you¦141710 useless¦141711, but¦141713 now¦141712 to¦141715_you¦141715 and¦141716 to¦141717_me¦141717 useful¦141718,"
+        },
+        {
+          "verseNumber": "12",
+          "contents": [
+            "whom¦141719 I¦141720_sent¦141720_up¦141720 to¦141722_you¦141722 him¦141724, this¦141725 is¦141726",
+            {
+              "untr": "the¦141727",
+              "closing": "\\untr*"
+            },
+            "my¦141728 heart¦141729,"
+          ],
+          "verseText": "whom¦141719 I¦141720_sent¦141720_up¦141720 to¦141722_you¦141722 him¦141724, this¦141725 is¦141726 my¦141728 heart¦141729,"
+        },
+        {
+          "verseNumber": "13",
+          "contents": [
+            "whom¦141731 I¦141732 was¦141733_wishing¦141733 with¦141735 myself¦141736 to¦141737_be¦141737_keeping¦141737, in¦141738_order¦141738_that¦141738 for¦141739 you¦141740 unto¦141741_me¦141741 he¦141742_may¦141742_be¦141742_serving¦141742 in¦141744 the¦141745 bonds¦141746 of¦141747_the¦141747 good¦141748_message¦141748,"
+          ],
+          "verseText": "whom¦141731 I¦141732 was¦141733_wishing¦141733 with¦141735 myself¦141736 to¦141737_be¦141737_keeping¦141737, in¦141738_order¦141738_that¦141738 for¦141739 you¦141740 unto¦141741_me¦141741 he¦141742_may¦141742_be¦141742_serving¦141742 in¦141744 the¦141745 bonds¦141746 of¦141747_the¦141747 good¦141748_message¦141748,"
+        },
+        {
+          "verseNumber": "14",
+          "contents": [
+            "but¦141750 apart¦141749_from¦141749",
+            {
+              "untr": "the¦141751",
+              "closing": "\\untr*"
+            },
+            "your¦141752 opinion¦141753, nothing¦141754 I¦141755_wanted¦141755 to¦141756_do¦141756, in¦141757_order¦141757_that¦141757 not¦141758 as¦141759 according¦141760_to¦141760 necessity¦141761 the¦141762 good¦141763 of¦141764_you¦141764 may¦141765_be¦141765, but¦141766 according¦141767_to¦141767 willing¦141768."
+          ],
+          "verseText": "but¦141750 apart¦141749_from¦141749 your¦141752 opinion¦141753, nothing¦141754 I¦141755_wanted¦141755 to¦141756_do¦141756, in¦141757_order¦141757_that¦141757 not¦141758 as¦141759 according¦141760_to¦141760 necessity¦141761 the¦141762 good¦141763 of¦141764_you¦141764 may¦141765_be¦141765, but¦141766 according¦141767_to¦141767 willing¦141768."
+        },
+        {
+          "verseNumber": "15",
+          "contents": [
+            "For/Because¦141770 possibly¦141769 because¦141771_of¦141771 this¦141772, he¦141773_was¦141773_separated¦141773 for¦141774",
+            {
+              "add": "+an¦141775",
+              "closing": "\\add*"
+            },
+            "_hour¦141775, in¦141776_order¦141776_that¦141776 eternal¦141777 him¦141778 you¦141779_may¦141779_receive¦141779_fully¦141779,"
+          ],
+          "verseText": "For/Because¦141770 possibly¦141769 because¦141771_of¦141771 this¦141772, he¦141773_was¦141773_separated¦141773 for¦141774 +an¦141775 _hour¦141775, in¦141776_order¦141776_that¦141776 eternal¦141777 him¦141778 you¦141779_may¦141779_receive¦141779_fully¦141779,"
+        },
+        {
+          "verseNumber": "16",
+          "contents": [
+            "no¦141780_longer¦141780 as¦141781",
+            {
+              "add": "+a¦141782",
+              "closing": "\\add*"
+            },
+            "_slave¦141782, but¦141783 above¦141784",
+            {
+              "add": "+a¦141785",
+              "closing": "\\add*"
+            },
+            "_slave¦141785,",
+            {
+              "add": "+a¦141786",
+              "closing": "\\add*"
+            },
+            "_brother¦141786 beloved¦141787, most¦141788_of¦141788_all¦141788 to¦141789_me¦141789 and¦141791 how¦141790_much¦141790 rather¦141792 to¦141793_you¦141793, both¦141794 in¦141795",
+            {
+              "add": "+the¦141796",
+              "closing": "\\add*"
+            },
+            "_flesh¦141796 and¦141797 in¦141798",
+            {
+              "add": "+the¦141799",
+              "closing": "\\add*"
+            },
+            "_",
+            {
+              "nd": "master¦141799",
+              "closing": "\\nd*"
+            },
+            "."
+          ],
+          "verseText": "no¦141780_longer¦141780 as¦141781 +a¦141782 _slave¦141782, but¦141783 above¦141784 +a¦141785 _slave¦141785, +a¦141786 _brother¦141786 beloved¦141787, most¦141788_of¦141788_all¦141788 to¦141789_me¦141789 and¦141791 how¦141790_much¦141790 rather¦141792 to¦141793_you¦141793, both¦141794 in¦141795 +the¦141796 _flesh¦141796 and¦141797 in¦141798 +the¦141799 _ master¦141799."
+        },
+        {
+          "verseNumber": "17",
+          "contents": [
+            "Therefore¦141801 if¦141800 me¦141802 you¦141804_are¦141804_having¦141804",
+            {
+              "add": "+a¦141805",
+              "closing": "\\add*"
+            },
+            "_partner¦141805, receive¦141806 him¦141807 as¦141808 me¦141809."
+          ],
+          "verseText": "Therefore¦141801 if¦141800 me¦141802 you¦141804_are¦141804_having¦141804 +a¦141805 _partner¦141805, receive¦141806 him¦141807 as¦141808 me¦141809."
+        },
+        {
+          "verseNumber": "18",
+          "contents": [
+            "But¦141812 if¦141811 anything¦141813 he¦141814_did¦141814_wrong¦141814 to¦141815_you¦141815 or¦141816 is¦141817_owing¦141817",
+            {
+              "add": "you¦141817",
+              "closing": "\\add*"
+            },
+            ", this¦141819 to¦141820_me¦141820 be¦141822_imputing¦141822."
+          ],
+          "verseText": "But¦141812 if¦141811 anything¦141813 he¦141814_did¦141814_wrong¦141814 to¦141815_you¦141815 or¦141816 is¦141817_owing¦141817 you¦141817, this¦141819 to¦141820_me¦141820 be¦141822_imputing¦141822."
+        },
+        {
+          "verseNumber": "19",
+          "contents": [
+            "I¦141823 Paulos¦141824 wrote¦141825",
+            {
+              "add": "it¦141825",
+              "closing": "\\add*"
+            },
+            {
+              "untr": "the¦141826",
+              "closing": "\\untr*"
+            },
+            "with¦141827_my¦141827 /own¦141828/_hand¦141828, I¦141829 will¦141830_be¦141830_paying¦141830_back¦141830",
+            {
+              "add": "it¦141830",
+              "closing": "\\add*"
+            },
+            ", in¦141831_order¦141831_that¦141831 not¦141832 I¦141833_may¦141833_be¦141833_saying¦141833 to¦141834_you¦141834 that¦141835 even¦141836 yourself¦141837 to¦141840_me¦141840 are¦141841_additionally¦141841_owing¦141841."
+          ],
+          "verseText": "I¦141823 Paulos¦141824 wrote¦141825 it¦141825 with¦141827_my¦141827 /own¦141828/_hand¦141828, I¦141829 will¦141830_be¦141830_paying¦141830_back¦141830 it¦141830, in¦141831_order¦141831_that¦141831 not¦141832 I¦141833_may¦141833_be¦141833_saying¦141833 to¦141834_you¦141834 that¦141835 even¦141836 yourself¦141837 to¦141840_me¦141840 are¦141841_additionally¦141841_owing¦141841."
+        },
+        {
+          "verseNumber": "20",
+          "contents": [
+            "Yes¦141842, brother¦141843, I¦141844 from¦141845_you¦141845 might¦141846_benefit¦141846 in¦141847",
+            {
+              "add": "+the¦141848",
+              "closing": "\\add*"
+            },
+            "_",
+            {
+              "nd": "master¦141848",
+              "closing": "\\nd*"
+            },
+            ", refresh¦141849 of¦141850_me¦141850 the¦141851 heart¦141852 in¦141853",
+            {
+              "nd": "chosen¦141854_one¦141854/messiah¦141854",
+              "closing": "\\nd*"
+            },
+            "."
+          ],
+          "verseText": "Yes¦141842, brother¦141843, I¦141844 from¦141845_you¦141845 might¦141846_benefit¦141846 in¦141847 +the¦141848 _ master¦141848, refresh¦141849 of¦141850_me¦141850 the¦141851 heart¦141852 in¦141853 chosen¦141854_one¦141854/messiah¦141854."
+        },
+        {
+          "verseNumber": "21",
+          "contents": [
+            "Having¦141856_persuaded¦141856 by¦141857_the¦141857 obedience¦141858 of¦141859_you¦141859, I¦141860_wrote¦141860 to¦141861_you¦141861, having¦141862_known¦141862 that¦141863 even¦141864 above¦141865 what¦141866 I¦141868_am¦141868_saying¦141868, you¦141869_will¦141869_be¦141869_doing¦141869."
+          ],
+          "verseText": "Having¦141856_persuaded¦141856 by¦141857_the¦141857 obedience¦141858 of¦141859_you¦141859, I¦141860_wrote¦141860 to¦141861_you¦141861, having¦141862_known¦141862 that¦141863 even¦141864 above¦141865 what¦141866 I¦141868_am¦141868_saying¦141868, you¦141869_will¦141869_be¦141869_doing¦141869."
+        },
+        {
+          "verseNumber": "22",
+          "contents": [
+            "And¦141871 together¦141870 also¦141872 be¦141873_preparing¦141873 for¦141874_me¦141874",
+            {
+              "add": "+a¦141875",
+              "closing": "\\add*"
+            },
+            "_lodging¦141875, because/for¦141877 I¦141876_am¦141876_hoping¦141876 that¦141878 through¦141879 the¦141880 prayers¦141881 of¦141882_you¦141882_all¦141882, I¦141883_will¦141883_be¦141883_being¦141883_granted¦141883 to¦141884_you¦141884_all¦141884."
+          ],
+          "verseText": "And¦141871 together¦141870 also¦141872 be¦141873_preparing¦141873 for¦141874_me¦141874 +a¦141875 _lodging¦141875, because/for¦141877 I¦141876_am¦141876_hoping¦141876 that¦141878 through¦141879 the¦141880 prayers¦141881 of¦141882_you¦141882_all¦141882, I¦141883_will¦141883_be¦141883_being¦141883_granted¦141883 to¦141884_you¦141884_all¦141884."
+        },
+        {
+          "verseNumber": "23",
+          "contents": [
+            "Is¦141885_greeting¦141885 you¦141887 Epafras¦141888,",
+            {
+              "untr": "the¦141889",
+              "closing": "\\untr*"
+            },
+            "fellow-prisoner¦141890 of¦141891_me¦141891 in¦141892",
+            {
+              "nd": "chosen¦141893_one¦141893/messiah¦141893 Yaʸsous/(Yəhōshūˊa)¦141894",
+              "closing": "\\nd*"
+            },
+            ","
+          ],
+          "verseText": "Is¦141885_greeting¦141885 you¦141887 Epafras¦141888, fellow-prisoner¦141890 of¦141891_me¦141891 in¦141892 chosen¦141893_one¦141893/messiah¦141893 Yaʸsous/(Yəhōshūˊa)¦141894,"
+        },
+        {
+          "verseNumber": "24",
+          "contents": [
+            "Markos¦141895, Aristarⱪos¦141896, Daʸmas¦141897, Loukas¦141898, the¦141899 fellow-workers¦141900 of¦141901_me¦141901."
+          ],
+          "verseText": "Markos¦141895, Aristarⱪos¦141896, Daʸmas¦141897, Loukas¦141898, the¦141899 fellow-workers¦141900 of¦141901_me¦141901."
+        },
+        {
+          "verseNumber": "25",
+          "contents": [
+            "The¦141902 grace¦141903 of¦141904_the¦141904",
+            {
+              "nd": "master¦141905",
+              "closing": "\\nd*"
+            },
+            "of¦141906_us¦141906,",
+            {
+              "nd": "Yaʸsous¦141907 chosen¦141908_one¦141908/messiah¦141908",
+              "closing": "\\nd*"
+            },
+            ", with¦141909 the¦141910 spirit¦141911 of¦141912_you¦141912_all¦141912",
+            {
+              "add": "be¦141912",
+              "closing": "\\add*"
+            },
+            ". Truly¦141913."
+          ],
+          "verseText": "The¦141902 grace¦141903 of¦141904_the¦141904 master¦141905 of¦141906_us¦141906, Yaʸsous¦141907 chosen¦141908_one¦141908/messiah¦141908, with¦141909 the¦141910 spirit¦141911 of¦141912_you¦141912_all¦141912 be¦141912. Truly¦141913."
+        }
+      ]
+    }
+  ],
+  "_messages": {
+    "_warnings": [
+      "Trailing spaces present at line end. "
+    ]
+  }
+}

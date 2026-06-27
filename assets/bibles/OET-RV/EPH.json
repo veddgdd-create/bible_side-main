@@ -1,0 +1,2773 @@
+{
+  "book": {
+    "bookCode": "EPH",
+    "description": "- Open English Translation—Readers' Version (OET-RV) v0.1.02",
+    "meta": [
+      {
+        "usfm": "3.0"
+      },
+      {
+        "ide": "UTF-8"
+      },
+      {
+        "rem": "ESFM v0.6 EPH"
+      },
+      {
+        "rem": "WORDTABLE OET-LV_NT_word_table.tsv"
+      },
+      {
+        "h": "Ephesians"
+      },
+      {
+        "toc1": "Ephesians"
+      },
+      {
+        "toc2": "Ephesians"
+      },
+      {
+        "toc3": "Eph."
+      },
+      {
+        "mt2": "Paul's letter to the believers in"
+      },
+      {
+        "mt1": "Ephesus"
+      },
+      {
+        "is1": "Introduction"
+      },
+      {
+        "is2": "The author"
+      },
+      {
+        "ip": [
+          "This",
+          {
+            "bk": "Letter to the believers in Ephesus",
+            "closing": "\\bk*"
+          },
+          "was written by Paul from prison in Rome."
+        ]
+      },
+      {
+        "is2": "This letter"
+      },
+      {
+        "ip": "This letter wasn't just written for the assembly of believers there in Ephesus, but also for other assemblies of believers."
+      },
+      {
+        "ip": "Paul's main theme is about God's plan that ‘at the right time he will gather everything, whether in heaven or here on earth, for the messiah’ (1:10)."
+      },
+      {
+        "ip": "In the first part of letter, he wrote about unity. Paul carefully explained about how God the father chooses his people, about forgiving and saving them from their sins through his son, Yeshua the messiah."
+      },
+      {
+        "ip": "In the second part of letter, Paul urges the reader that the believers need to be united in the messiah by means of their unity with each other."
+      },
+      {
+        "ip": "Paul uses many allegories about the unity of people with God via the messiah: the believers are the body of the messiah, he is the head; it's like a house, with the messiah as the foundation stone; the believers are also like a bride with the messiah as the groom."
+      },
+      {
+        "ip": "It's also explained here about the correct behaviour for couples, of parents and children, and for slaves and masters. Then in concluding his letter, it's explained about the armour that's given to believers for them to use to stand against Satan's attacks."
+      },
+      {
+        "ip": [
+          "It should be noted here that this letter, like most of the scriptures, was dictated to a scribe (See 2 Thess 3:17), so it was an oral letter, quite different from our modern letters which we edit with word-processing software, adding a word back in a previous sentence, combining two short sentences, or breaking an over-long sentence. Oral letters tend to contain a lot of",
+          {
+            "it": "run-on sentences",
+            "closing": "\\it*"
+          },
+          "where the thoughts keep flowing without a break, thus 1:3-14 is considered by most Greek experts to be one long sentence (like this one is 😀), however for us as readers, a sentence with some two hundred words is very difficult for us to absorb, hence this",
+          {
+            "em": "Reader's Version",
+            "closing": "\\em*"
+          },
+          "breaks that single Greek sentence into a number of smaller sentences, in fact, this kind of adjustment is regularly done throughout the Bible by all major English translations in order to make them easier for us to read, but the disadvantage is that we can sometimes lose whatever the connection was between the consecutive thoughts. The",
+          {
+            "em": "OET",
+            "closing": "\\em*"
+          },
+          "tries to be more transparent about such adjustments by placing the",
+          {
+            "em": "Literal Version",
+            "closing": "\\em*"
+          },
+          "right beside this text so that the serious student can compare the two."
+        ]
+      },
+      {
+        "iot": "Main components of Paul's letter"
+      },
+      {
+        "io1": [
+          "Introduction",
+          {
+            "ior": "1:1-2",
+            "closing": "\\ior*"
+          }
+        ]
+      },
+      {
+        "io1": [
+          "Spiritual blessings from the messiah",
+          {
+            "ior": "1:3–3:21",
+            "closing": "\\ior*"
+          }
+        ]
+      },
+      {
+        "io1": [
+          "Proper behaviour for believers",
+          {
+            "ior": "4:1–6:20",
+            "closing": "\\ior*"
+          }
+        ]
+      },
+      {
+        "io1": [
+          "Closing",
+          {
+            "ior": "6:21-24",
+            "closing": "\\ior*"
+          }
+        ]
+      },
+      {
+        "rem": [
+          "This is still a very early look into the unfinished text of the",
+          {
+            "em": "Open English Translation",
+            "closing": "\\em*"
+          },
+          "of the Bible. Please double-check the text in advance before using in public."
+        ]
+      },
+      {
+        "ie": ""
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "chapterNumber": "1",
+      "contents": [
+        {
+          "rem": "/s1 Greetings from Paul"
+        },
+        {
+          "rem": "/s1 Salutation"
+        },
+        {
+          "p": null
+        },
+        {
+          "verseNumber": "1",
+          "contents": [
+            {
+              "add": "This letter is from",
+              "closing": "\\add*"
+            },
+            "Paul¦128954, a missionary of Yeshua the messiah by the will of",
+            {
+              "nd": "God¦128961",
+              "closing": "\\nd*"
+            },
+            ".",
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "1:1:"
+                },
+                {
+                  "xt": "Acts 18:19-21; 19:1."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            {
+              "p": [
+                "To the godly people",
+                {
+                  "add": "there",
+                  "closing": "\\add*"
+                },
+                "in Ephesus¦128968 who are faithful¦128970 to Yeshua the messiah."
+              ]
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "This letter is from Paul¦128954, a missionary of Yeshua the messiah by the will of God¦128961. To the godly people there in Ephesus¦128968 who are faithful¦128970 to Yeshua the messiah."
+        },
+        {
+          "verseNumber": "2",
+          "contents": [
+            "May our father¦128980",
+            {
+              "nd": "God¦128979",
+              "closing": "\\nd*"
+            },
+            "and our",
+            {
+              "nd": "master¦128983 Yeshua¦128984",
+              "closing": "\\nd*"
+            },
+            "the",
+            {
+              "nd": "messiah¦128985",
+              "closing": "\\nd*"
+            },
+            "give grace¦128974 and peace¦128977 to you¦128975 all.",
+            {
+              "s1": "Spiritual blessings"
+            },
+            {
+              "rem": "/s1 The glory of Christ in the church"
+            },
+            {
+              "rem": "/s1 Spiritual Blessings"
+            },
+            {
+              "rem": "/s1 Spiritual Blessings in Christ"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "May our father¦128980 God¦128979 and our master¦128983 Yeshua¦128984 the messiah¦128985 give grace¦128974 and peace¦128977 to you¦128975 all."
+        },
+        {
+          "verseNumber": "3",
+          "contents": [
+            "We praise",
+            {
+              "nd": "God¦128988",
+              "closing": "\\nd*"
+            },
+            ", the father¦128990 of our",
+            {
+              "nd": "master¦128992 Yeshua¦128996",
+              "closing": "\\nd*"
+            },
+            "the messiah.",
+            {
+              "f": [
+                "+",
+                {
+                  "fr": "1:3"
+                },
+                {
+                  "ft": "Verses 3-14 seem to be just one long, rambling sentence in the Greek, and it's not totally clear what each part means, or how they all connect logically together in sequence. We have split it into smaller sentence chunks to try to help our readers extract some meaning out of it."
+                }
+              ],
+              "closing": "\\f*"
+            },
+            "He is the one who's blessed us with every¦129002 spiritual¦129004 blessing in heavenly¦129007 places—blessings that come from the messiah."
+          ],
+          "verseText": "We praise God¦128988, the father¦128990 of our master¦128992 Yeshua¦128996 the messiah. He is the one who's blessed us with every¦129002 spiritual¦129004 blessing in heavenly¦129007 places—blessings that come from the messiah."
+        },
+        {
+          "verseNumber": "4",
+          "contents": [
+            "He chose¦129011 us to follow him even before¦129015 the creation of the world¦129017, so that we could become pure¦129020 and blameless¦129022 in front¦129023 of him. Because of his¦129023 love¦129026"
+          ],
+          "verseText": "He chose¦129011 us to follow him even before¦129015 the creation of the world¦129017, so that we could become pure¦129020 and blameless¦129022 in front¦129023 of him. Because of his¦129023 love¦129026"
+        },
+        {
+          "verseNumber": "5",
+          "contents": [
+            "he decided in advance to adopt¦129030 us as his¦129042 children through¦129031",
+            {
+              "nd": "Yeshua¦129033",
+              "closing": "\\nd*"
+            },
+            "the",
+            {
+              "nd": "messiah¦129034",
+              "closing": "\\nd*"
+            },
+            ". His¦129042 decision gave him great pleasure¦129039"
+          ],
+          "verseText": "he decided in advance to adopt¦129030 us as his¦129042 children through¦129031 Yeshua¦129033 the messiah¦129034. His¦129042 decision gave him great pleasure¦129039"
+        },
+        {
+          "verseNumber": "6",
+          "contents": [
+            "and now he's praised¦129044 for the greatness of his¦129048 grace¦129047 which¦129051 favoured¦129052 us, as the one he loved¦129056"
+          ],
+          "verseText": "and now he's praised¦129044 for the greatness of his¦129048 grace¦129047 which¦129051 favoured¦129052 us, as the one he loved¦129056"
+        },
+        {
+          "verseNumber": "7",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "1:7:"
+                },
+                {
+                  "xt": "Col 1:14."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "redeemed us by means of his blood¦129065 and forgave our sins. It was from the riches¦129074 of his grace¦129078"
+          ],
+          "verseText": "redeemed us by means of his blood¦129065 and forgave our sins. It was from the riches¦129074 of his grace¦129078"
+        },
+        {
+          "verseNumber": "8",
+          "contents": [
+            "that was poured onto us that we gain wisdom¦129086 and¦129087 understanding¦129088"
+          ],
+          "verseText": "that was poured onto us that we gain wisdom¦129086 and¦129087 understanding¦129088"
+        },
+        {
+          "verseNumber": "9",
+          "contents": [
+            "as he revealed the mystery¦129092 of his will to us according¦129104 to his great pleasure¦129106 as he himself planned."
+          ],
+          "verseText": "as he revealed the mystery¦129092 of his will to us according¦129104 to his great pleasure¦129106 as he himself planned."
+        },
+        {
+          "verseNumber": "10",
+          "contents": [
+            "He planned for the orchestration of the times¦129119, and at the right time he will gather everything, whether in heaven¦129131 or here on earth¦129136, for the",
+            {
+              "nd": "messiah¦129125",
+              "closing": "\\nd*"
+            }
+          ],
+          "verseText": "He planned for the orchestration of the times¦129119, and at the right time he will gather everything, whether in heaven¦129131 or here on earth¦129136, for the messiah¦129125"
+        },
+        {
+          "verseNumber": "11",
+          "contents": [
+            "and we¦129142 also have been assigned an inheritance¦129142 in him¦129155. This was also predetermined¦129143 according to God's plan and the decisions of his¦129155 will"
+          ],
+          "verseText": "and we¦129142 also have been assigned an inheritance¦129142 in him¦129155. This was also predetermined¦129143 according to God's plan and the decisions of his¦129155 will"
+        },
+        {
+          "verseNumber": "12",
+          "contents": [
+            "so that we, the ones who first put our trust in the",
+            {
+              "nd": "messiah¦129169",
+              "closing": "\\nd*"
+            },
+            ", would praise¦129161 his¦129164 greatness."
+          ],
+          "verseText": "so that we, the ones who first put our trust in the messiah¦129169, would praise¦129161 his¦129164 greatness."
+        },
+        {
+          "verseNumber": "13",
+          "contents": [
+            "And you all also, after hearing the message of truth¦129179, the good message about being saved, were confirmed by receiving the",
+            {
+              "nd": "spirit¦129192",
+              "closing": "\\nd*"
+            },
+            "of pure¦129196 promise¦129194 after you believed¦129188."
+          ],
+          "verseText": "And you all also, after hearing the message of truth¦129179, the good message about being saved, were confirmed by receiving the spirit¦129192 of pure¦129196 promise¦129194 after you believed¦129188."
+        },
+        {
+          "verseNumber": "14",
+          "contents": [
+            "This spirit is the deposit¦129200 on our¦129203 inheritance¦129202 until we procure¦129207 the freedom which has been bought for us, leading us to praise¦129209 God's greatness.",
+            {
+              "s1": "Paul's prayer for them"
+            },
+            {
+              "rem": "/s1 Thanksgiving and Prayer"
+            },
+            {
+              "rem": "/s1 Paul's Prayer"
+            },
+            {
+              "rem": "/s1 Paul's Prayer for Spiritual Wisdom"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "This spirit is the deposit¦129200 on our¦129203 inheritance¦129202 until we procure¦129207 the freedom which has been bought for us, leading us to praise¦129209 God's greatness."
+        },
+        {
+          "verseNumber": "15",
+          "contents": [
+            "Because¦129213 of that, when I heard¦129216 about your faith¦129220 in the",
+            {
+              "nd": "master¦129223 Yeshua¦129225",
+              "closing": "\\nd*"
+            },
+            "and¦129226 your",
+            {
+              "add": "acceptance",
+              "closing": "\\add*"
+            },
+            "of all the pure¦129233 believers,"
+          ],
+          "verseText": "Because¦129213 of that, when I heard¦129216 about your faith¦129220 in the master¦129223 Yeshua¦129225 and¦129226 your acceptance of all the pure¦129233 believers,"
+        },
+        {
+          "verseNumber": "16",
+          "contents": [
+            "I don't¦129234 stop giving¦129236 thanks¦129236 for all of you, mentioning¦129239 you in my¦129245 prayers¦129244,"
+          ],
+          "verseText": "I don't¦129234 stop giving¦129236 thanks¦129236 for all of you, mentioning¦129239 you in my¦129245 prayers¦129244,"
+        },
+        {
+          "verseNumber": "17",
+          "contents": [
+            "asking the",
+            {
+              "nd": "God¦129248",
+              "closing": "\\nd*"
+            },
+            "of our¦129251",
+            {
+              "nd": "master¦129250 Yeshua¦129253",
+              "closing": "\\nd*"
+            },
+            "the",
+            {
+              "nd": "messiah¦129254",
+              "closing": "\\nd*"
+            },
+            "to give¦129259 you¦129261 spiritual¦129262 wisdom¦129263 and¦129264 to reveal the knowledge¦129267 about him¦129268."
+          ],
+          "verseText": "asking the God¦129248 of our¦129251 master¦129250 Yeshua¦129253 the messiah¦129254 to give¦129259 you¦129261 spiritual¦129262 wisdom¦129263 and¦129264 to reveal the knowledge¦129267 about him¦129268."
+        },
+        {
+          "verseNumber": "18",
+          "contents": [
+            "I ask that your¦129275 inner thoughts will be enlightened¦129269 so that you all will know the expectation of what he's calling¦129286 you too—the riches¦129291 of the greatness of his¦129287 inheritance¦129295 for the believers"
+          ],
+          "verseText": "I ask that your¦129275 inner thoughts will be enlightened¦129269 so that you all will know the expectation of what he's calling¦129286 you too—the riches¦129291 of the greatness of his¦129287 inheritance¦129295 for the believers"
+        },
+        {
+          "verseNumber": "19",
+          "contents": [
+            "and the exceeding greatness¦129307 of his power to",
+            {
+              "add": "help",
+              "closing": "\\add*"
+            },
+            "us who believe¦129314, according¦129315 to the working¦129317 of the power of his strength¦129321."
+          ],
+          "verseText": "and the exceeding greatness¦129307 of his power to help us who believe¦129314, according¦129315 to the working¦129317 of the power of his strength¦129321."
+        },
+        {
+          "verseNumber": "20",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "1:20:"
+                },
+                {
+                  "xt": "Psa 110:1."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "He worked¦129325 this power in the",
+            {
+              "nd": "messiah¦129328",
+              "closing": "\\nd*"
+            },
+            "when he brought him back to life and seated him in the place of honour in heavenly¦129346 places—"
+          ],
+          "verseText": "He worked¦129325 this power in the messiah¦129328 when he brought him back to life and seated him in the place of honour in heavenly¦129346 places—"
+        },
+        {
+          "verseNumber": "21",
+          "contents": [
+            "giving him authority¦129352 over every law and government and powerful¦129355 groups and organisations, and over every earthly title, not only in the present age but also in the age to come."
+          ],
+          "verseText": "giving him authority¦129352 over every law and government and powerful¦129355 groups and organisations, and over every earthly title, not only in the present age but also in the age to come."
+        },
+        {
+          "verseNumber": "22",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "1:22:"
+                },
+                {
+                  "xt": "Psa 8:6."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "Everything in existence will be under¦129376 his¦129379 authority and God set him in charge of all matters concerning¦129384 the assembly¦129387,"
+          ],
+          "verseText": "Everything in existence will be under¦129376 his¦129379 authority and God set him in charge of all matters concerning¦129384 the assembly¦129387,"
+        },
+        {
+          "verseNumber": "23",
+          "contents": [
+            "which¦129388 is his¦129392 body¦129391—the completeness of the messiah who completes everything."
+          ],
+          "verseText": "which¦129388 is his¦129392 body¦129391—the completeness of the messiah who completes everything."
+        }
+      ]
+    },
+    {
+      "chapterNumber": "2",
+      "contents": [
+        {
+          "s1": "God's mercy, grace, and plans for us"
+        },
+        {
+          "rem": "/s1 God's grace to Gentiles"
+        },
+        {
+          "rem": "/s1 Made Alive with Christ"
+        },
+        {
+          "rem": "/s1 Made Alive in Christ"
+        },
+        {
+          "rem": "/s1 From Death to Life"
+        },
+        {
+          "p": null
+        },
+        {
+          "verseNumber": "1",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "2:1-5:"
+                },
+                {
+                  "xt": "Col 2:13."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "You all were dead¦129404 due to your¦129414 disobedience and¦129408 the",
+            {
+              "add": "path of",
+              "closing": "\\add*"
+            },
+            "sinning"
+          ],
+          "verseText": "You all were dead¦129404 due to your¦129414 disobedience and¦129408 the path of sinning"
+        },
+        {
+          "verseNumber": "2",
+          "contents": [
+            "that you once walked¦129418 along when you followed the trends of this world¦129423 which",
+            {
+              "add": "in turn",
+              "closing": "\\add*"
+            },
+            "come from the ruler¦129427 of the invisible powers—he's the spirit¦129433 that works in the children of disobedience."
+          ],
+          "verseText": "that you once walked¦129418 along when you followed the trends of this world¦129423 which in turn come from the ruler¦129427 of the invisible powers—he's the spirit¦129433 that works in the children of disobedience."
+        },
+        {
+          "verseNumber": "3",
+          "contents": [
+            "In the past, we also lived like them inside our¦129457 fleshly lusts and then living out those desires and fantasies, and so we were children¦129469",
+            {
+              "add": "deserving",
+              "closing": "\\add*"
+            },
+            "strong anger¦129472 just like everyone else.",
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "In the past, we also lived like them inside our¦129457 fleshly lusts and then living out those desires and fantasies, and so we were children¦129469 deserving strong anger¦129472 just like everyone else."
+        },
+        {
+          "verseNumber": "4",
+          "contents": [
+            "But",
+            {
+              "nd": "God¦129479",
+              "closing": "\\nd*"
+            },
+            "was generous with his¦129488 mercy¦129483 because¦129484 of the great¦129486 love¦129487 that he loved¦129490 us with,"
+          ],
+          "verseText": "But God¦129479 was generous with his¦129488 mercy¦129483 because¦129484 of the great¦129486 love¦129487 that he loved¦129490 us with,"
+        },
+        {
+          "verseNumber": "5",
+          "contents": [
+            "so although we were dead¦129496 as a result of our disobedience, he make us alive¦129504 along with the",
+            {
+              "nd": "messiah¦129507",
+              "closing": "\\nd*"
+            },
+            ". Yes, we have been saved¦129510 by",
+            {
+              "add": "God's",
+              "closing": "\\add*"
+            },
+            "grace¦129508."
+          ],
+          "verseText": "so although we were dead¦129496 as a result of our disobedience, he make us alive¦129504 along with the messiah¦129507. Yes, we have been saved¦129510 by God's grace¦129508."
+        },
+        {
+          "verseNumber": "6",
+          "contents": [
+            "And God lifted us up and sat¦129514 us together¦129514 with",
+            {
+              "nd": "Yeshua¦129521",
+              "closing": "\\nd*"
+            },
+            "the",
+            {
+              "nd": "messiah¦129520",
+              "closing": "\\nd*"
+            },
+            "in the heavenly¦129517",
+            {
+              "add": "domains",
+              "closing": "\\add*"
+            }
+          ],
+          "verseText": "And God lifted us up and sat¦129514 us together¦129514 with Yeshua¦129521 the messiah¦129520 in the heavenly¦129517 domains"
+        },
+        {
+          "verseNumber": "7",
+          "contents": [
+            "so that for the ages to come, he could display¦129523 the overflowing riches¦129533 of his grace¦129536 through his kindness¦129539 to us via",
+            {
+              "nd": "Yeshua¦129545",
+              "closing": "\\nd*"
+            },
+            "the",
+            {
+              "nd": "messiah¦129544",
+              "closing": "\\nd*"
+            },
+            "."
+          ],
+          "verseText": "so that for the ages to come, he could display¦129523 the overflowing riches¦129533 of his grace¦129536 through his kindness¦129539 to us via Yeshua¦129545 the messiah¦129544."
+        },
+        {
+          "verseNumber": "8",
+          "contents": [
+            "It's",
+            {
+              "add": "God's",
+              "closing": "\\add*"
+            },
+            "grace that allows you all to be saved¦129550 through¦129551 faith¦129553. This grace doesn't come from you, but rather it's a gift¦129561 from God—"
+          ],
+          "verseText": "It's God's grace that allows you all to be saved¦129550 through¦129551 faith¦129553. This grace doesn't come from you, but rather it's a gift¦129561 from God—"
+        },
+        {
+          "verseNumber": "9",
+          "contents": [
+            "it doesn't originate from your actions so no one can brag about it."
+          ],
+          "verseText": "it doesn't originate from your actions so no one can brag about it."
+        },
+        {
+          "verseNumber": "10",
+          "contents": [
+            "We are God's workmanship¦129573 and he's created¦129574 us to do good¦129580 things by following",
+            {
+              "nd": "Yeshua¦129577",
+              "closing": "\\nd*"
+            },
+            "the",
+            {
+              "nd": "messiah¦129576",
+              "closing": "\\nd*"
+            },
+            ". God has already planned these things for us to do.",
+            {
+              "s1": "Jews and non-Jews can be united"
+            },
+            {
+              "rem": "/s1 One in Christ"
+            },
+            {
+              "rem": "/s1 Oneness and Peace in Christ"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "We are God's workmanship¦129573 and he's created¦129574 us to do good¦129580 things by following Yeshua¦129577 the messiah¦129576. God has already planned these things for us to do."
+        },
+        {
+          "verseNumber": "11",
+          "contents": [
+            "Because of that, don't forget that you¦129595 all were once fleshly unbelievers (nicknamed ‘the uncircumcised¦129602 ones’ by circumcised¦129606 Jews who mark the bodies",
+            {
+              "add": "of their males",
+              "closing": "\\add*"
+            },
+            "with human hands)."
+          ],
+          "verseText": "Because of that, don't forget that you¦129595 all were once fleshly unbelievers (nicknamed ‘the uncircumcised¦129602 ones’ by circumcised¦129606 Jews who mark the bodies of their males with human hands)."
+        },
+        {
+          "verseNumber": "12",
+          "contents": [
+            "At that time¦129614 you were separated from the citizens¦129620 of Israel and were strangers¦129624 to the agreements involving",
+            {
+              "add": "God's",
+              "closing": "\\add*"
+            },
+            "promise¦129628. You didn't have any future hope as you lived in the world¦129636 without¦129616",
+            {
+              "add": "knowing",
+              "closing": "\\add*"
+            },
+            "God.",
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "At that time¦129614 you were separated from the citizens¦129620 of Israel and were strangers¦129624 to the agreements involving God's promise¦129628. You didn't have any future hope as you lived in the world¦129636 without¦129616 knowing God."
+        },
+        {
+          "verseNumber": "13",
+          "contents": [
+            "But now",
+            {
+              "add": "thanks to",
+              "closing": "\\add*"
+            },
+            {
+              "nd": "Yeshua¦129641",
+              "closing": "\\nd*"
+            },
+            "the messiah, you¦129642 all who were once far",
+            {
+              "add": "from God",
+              "closing": "\\add*"
+            },
+            "have become¦129648 close by means of the messiah's blood¦129652."
+          ],
+          "verseText": "But now thanks to Yeshua¦129641 the messiah, you¦129642 all who were once far from God have become¦129648 close by means of the messiah's blood¦129652."
+        },
+        {
+          "verseNumber": "14",
+          "contents": [
+            "He is",
+            {
+              "add": "the source",
+              "closing": "\\add*"
+            },
+            "of peace¦129659",
+            {
+              "add": "between Jews and non-Jews",
+              "closing": "\\add*"
+            },
+            ", having broken¦129671 the dividing¦129668 wall that fenced¦129670 them apart and making the two into one. He took the hostility onto himself,"
+          ],
+          "verseText": "He is the source of peace¦129659 between Jews and non-Jews, having broken¦129671 the dividing¦129668 wall that fenced¦129670 them apart and making the two into one. He took the hostility onto himself,"
+        },
+        {
+          "verseNumber": "15",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "2:15:"
+                },
+                {
+                  "xt": "Col 2:14."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "having¦129684 declared the",
+            {
+              "add": "old",
+              "closing": "\\add*"
+            },
+            "commandments¦129681 to be now void so that Jews and non-Jews can now be peaceably¦129698 united."
+          ],
+          "verseText": "having¦129684 declared the old commandments¦129681 to be now void so that Jews and non-Jews can now be peaceably¦129698 united."
+        },
+        {
+          "verseNumber": "16",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "2:16:"
+                },
+                {
+                  "xt": "Col 1:20."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "By",
+            {
+              "add": "his death",
+              "closing": "\\add*"
+            },
+            "on the pole, any hostility is destroyed and¦129700 both groups now become just one body¦129707 in God's sight."
+          ],
+          "verseText": "By his death on the pole, any hostility is destroyed and¦129700 both groups now become just one body¦129707 in God's sight."
+        },
+        {
+          "verseNumber": "17",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "2:17:"
+                },
+                {
+                  "xt": "Isa 57:19."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "When the messiah came, he announced the good message¦129720: peace to you all who were far",
+            {
+              "add": "from God",
+              "closing": "\\add*"
+            },
+            ", and peace also to the ones who were near,"
+          ],
+          "verseText": "When the messiah came, he announced the good message¦129720: peace to you all who were far from God, and peace also to the ones who were near,"
+        },
+        {
+          "verseNumber": "18",
+          "contents": [
+            "so now both groups have access¦129739 to the father¦129747 by means of one",
+            {
+              "nd": "spirit¦129744",
+              "closing": "\\nd*"
+            },
+            "through¦129730",
+            {
+              "add": "the work of",
+              "closing": "\\add*"
+            },
+            "the messiah.",
+            {
+              "rem": "/s1 A Temple for the Lord"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "so now both groups have access¦129739 to the father¦129747 by means of one spirit¦129744 through¦129730 the work of the messiah."
+        },
+        {
+          "verseNumber": "19",
+          "contents": [
+            "As a result, you all are no longer¦129750 strangers¦129752 and foreigners, but fellow-citizens¦129757 of the believers and part of God's household¦129761"
+          ],
+          "verseText": "As a result, you all are no longer¦129750 strangers¦129752 and foreigners, but fellow-citizens¦129757 of the believers and part of God's household¦129761"
+        },
+        {
+          "verseNumber": "20",
+          "contents": [
+            "which has been founded¦129767 on the teaching of the missionaries and¦129770 prophets¦129771. The cornerstone¦129773 of this building is",
+            {
+              "nd": "Yeshua¦129778",
+              "closing": "\\nd*"
+            },
+            "the",
+            {
+              "nd": "messiah¦129777",
+              "closing": "\\nd*"
+            },
+            "."
+          ],
+          "verseText": "which has been founded¦129767 on the teaching of the missionaries and¦129770 prophets¦129771. The cornerstone¦129773 of this building is Yeshua¦129778 the messiah¦129777."
+        },
+        {
+          "verseNumber": "21",
+          "contents": [
+            "He joins the entire building¦129783 together¦129784, growing¦129785 us all into a dedicated temple¦129787 for the",
+            {
+              "nd": "master¦129790",
+              "closing": "\\nd*"
+            },
+            "."
+          ],
+          "verseText": "He joins the entire building¦129783 together¦129784, growing¦129785 us all into a dedicated temple¦129787 for the master¦129790."
+        },
+        {
+          "verseNumber": "22",
+          "contents": [
+            "You all are being¦129795 built¦129795 together¦129795 by following him, becoming a place¦129797 for God's",
+            {
+              "nd": "spirit¦129802",
+              "closing": "\\nd*"
+            },
+            "to live in."
+          ],
+          "verseText": "You all are being¦129795 built¦129795 together¦129795 by following him, becoming a place¦129797 for God's spirit¦129802 to live in."
+        }
+      ]
+    },
+    {
+      "chapterNumber": "3",
+      "contents": [
+        {
+          "s1": "Paul's assignment to non-Jews"
+        },
+        {
+          "rem": "/s1 Paul's prayer"
+        },
+        {
+          "rem": "/s1 Paul's Work for the Gentiles"
+        },
+        {
+          "rem": "/s1 God's Secret Plan Revealed"
+        },
+        {
+          "rem": "/s1 Paul the Preacher to the Gentiles"
+        },
+        {
+          "rem": "/s1 Paul's Ministry to the Gentiles"
+        },
+        {
+          "p": null
+        },
+        {
+          "verseNumber": "1",
+          "contents": [
+            "That's the reason¦129805 that I, Paul¦129807, am a prisoner¦129809",
+            {
+              "add": "due to my serving",
+              "closing": "\\add*"
+            },
+            {
+              "nd": "Yeshua¦129812",
+              "closing": "\\nd*"
+            },
+            "the",
+            {
+              "nd": "messiah¦129811",
+              "closing": "\\nd*"
+            },
+            "for you¦129814 non-Jews¦129816."
+          ],
+          "verseText": "That's the reason¦129805 that I, Paul¦129807, am a prisoner¦129809 due to my serving Yeshua¦129812 the messiah¦129811 for you¦129814 non-Jews¦129816."
+        },
+        {
+          "verseNumber": "2",
+          "contents": [
+            "Certainly you have heard¦129819 that God assigned me the task of passing on God's grace¦129823 to you."
+          ],
+          "verseText": "Certainly you have heard¦129819 that God assigned me the task of passing on God's grace¦129823 to you."
+        },
+        {
+          "verseNumber": "3",
+          "contents": [
+            "He revealed his incredible plan as I wrote¦129841 briefly previously¦129841"
+          ],
+          "verseText": "He revealed his incredible plan as I wrote¦129841 briefly previously¦129841"
+        },
+        {
+          "verseNumber": "4",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "3:4-6:"
+                },
+                {
+                  "xt": "Col 1:26-27."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "and which¦129846 you¦129847 are all able to read to understand¦129849 my¦129852 insight¦129851 into the incredible plan about the",
+            {
+              "nd": "messiah¦129857",
+              "closing": "\\nd*"
+            },
+            "."
+          ],
+          "verseText": "and which¦129846 you¦129847 are all able to read to understand¦129849 my¦129852 insight¦129851 into the incredible plan about the messiah¦129857."
+        },
+        {
+          "verseNumber": "5",
+          "contents": [
+            "This plan wasn't explained to humans in previous generations¦129861 but has now God's",
+            {
+              "nd": "spirit¦129878",
+              "closing": "\\nd*"
+            },
+            "has revealed¦129870 it to his¦129874 worthy missionaries and¦129875 prophets¦129876."
+          ],
+          "verseText": "This plan wasn't explained to humans in previous generations¦129861 but has now God's spirit¦129878 has revealed¦129870 it to his¦129874 worthy missionaries and¦129875 prophets¦129876."
+        },
+        {
+          "verseNumber": "6",
+          "contents": [
+            "Now non-Jews¦129881 can have the same inheritance and become members¦129884 of the same body and can share in the same promise¦129888 that was the positive message¦129896 of",
+            {
+              "nd": "Yeshua¦129893",
+              "closing": "\\nd*"
+            },
+            "the",
+            {
+              "nd": "messiah¦129892",
+              "closing": "\\nd*"
+            },
+            ".",
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "Now non-Jews¦129881 can have the same inheritance and become members¦129884 of the same body and can share in the same promise¦129888 that was the positive message¦129896 of Yeshua¦129893 the messiah¦129892."
+        },
+        {
+          "verseNumber": "7",
+          "contents": [
+            "I have become¦129899 a servant¦129900 of that message as a result of the gift¦129903 of God's grace¦129905 that was given¦129910 to me by means of the working¦129915 of his¦129918 power¦129917."
+          ],
+          "verseText": "I have become¦129899 a servant¦129900 of that message as a result of the gift¦129903 of God's grace¦129905 that was given¦129910 to me by means of the working¦129915 of his¦129918 power¦129917."
+        },
+        {
+          "verseNumber": "8",
+          "contents": [
+            "Although I was the least¦129923 of the ones dedicated to this message, I was given¦129927 the grace¦129929 to preach¦129934 this positive message to the non-Jews¦129933, to tell them about the endless riches¦129939 of the",
+            {
+              "nd": "messiah¦129941",
+              "closing": "\\nd*"
+            }
+          ],
+          "verseText": "Although I was the least¦129923 of the ones dedicated to this message, I was given¦129927 the grace¦129929 to preach¦129934 this positive message to the non-Jews¦129933, to tell them about the endless riches¦129939 of the messiah¦129941"
+        },
+        {
+          "verseNumber": "9",
+          "contents": [
+            "and¦129942 to enlighten¦129943 everyone about the assignment of God's incredible plan. God, the one who created¦129962 everything, hid this plan away over the ages"
+          ],
+          "verseText": "and¦129942 to enlighten¦129943 everyone about the assignment of God's incredible plan. God, the one who created¦129962 everything, hid this plan away over the ages"
+        },
+        {
+          "verseNumber": "10",
+          "contents": [
+            "so that the wide-ranging wisdom¦129982 of",
+            {
+              "nd": "God¦129984",
+              "closing": "\\nd*"
+            },
+            "could be revealed now through¦129977 the church to the rulers¦129970 and¦129971 authorities¦129973 in the heavenly¦129976 realms¦129976."
+          ],
+          "verseText": "so that the wide-ranging wisdom¦129982 of God¦129984 could be revealed now through¦129977 the church to the rulers¦129970 and¦129971 authorities¦129973 in the heavenly¦129976 realms¦129976."
+        },
+        {
+          "verseNumber": "11",
+          "contents": [
+            "God did this according¦129985 to his plan for the ages which¦129989 he established¦129990 in our¦129998",
+            {
+              "nd": "master¦129997",
+              "closing": "\\nd*"
+            },
+            ",",
+            {
+              "nd": "Yeshua¦129995",
+              "closing": "\\nd*"
+            },
+            "the",
+            {
+              "nd": "messiah¦129994",
+              "closing": "\\nd*"
+            },
+            "."
+          ],
+          "verseText": "God did this according¦129985 to his plan for the ages which¦129989 he established¦129990 in our¦129998 master¦129997, Yeshua¦129995 the messiah¦129994."
+        },
+        {
+          "verseNumber": "12",
+          "contents": [
+            "It's through our faith¦130011 in Yeshua that we¦130001 can have boldness¦130003 and¦130004 confident¦130008 access¦130006",
+            {
+              "add": "to God",
+              "closing": "\\add*"
+            },
+            "."
+          ],
+          "verseText": "It's through our faith¦130011 in Yeshua that we¦130001 can have boldness¦130003 and¦130004 confident¦130008 access¦130006 to God."
+        },
+        {
+          "verseNumber": "13",
+          "contents": [
+            "Because of that, I'm asking you not to become discouraged over my¦130021 current difficulties as I",
+            {
+              "add": "serve",
+              "closing": "\\add*"
+            },
+            "you all, in fact you are honoured by them.",
+            {
+              "s1": "Paul prays for those in Ephesus"
+            },
+            {
+              "rem": "/s1 A Prayer for the Ephesians"
+            },
+            {
+              "rem": "/s1 Prayer for the Readers"
+            },
+            {
+              "rem": "/s1 Paul's Prayer for Spiritual Empowering"
+            },
+            {
+              "rem": "/s1 The Love of Christ"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "Because of that, I'm asking you not to become discouraged over my¦130021 current difficulties as I serve you all, in fact you are honoured by them."
+        },
+        {
+          "verseNumber": "14",
+          "contents": [
+            "That's why I'm kneeling to",
+            {
+              "add": "ask",
+              "closing": "\\add*"
+            },
+            "the father¦130038"
+          ],
+          "verseText": "That's why I'm kneeling to ask the father¦130038"
+        },
+        {
+          "verseNumber": "15",
+          "contents": [
+            "(the one that every¦130046 father in the heavens¦130049 and¦130050 on earth¦130052 is named¦130053 after)"
+          ],
+          "verseText": "(the one that every¦130046 father in the heavens¦130049 and¦130050 on earth¦130052 is named¦130053 after)"
+        },
+        {
+          "verseNumber": "16",
+          "contents": [
+            "that he would cause you to be strengthened¦130067 inside¦130074 your minds by the power¦130066 of his",
+            {
+              "nd": "spirit¦130070",
+              "closing": "\\nd*"
+            },
+            "and from the riches¦130061 of his greatness."
+          ],
+          "verseText": "that he would cause you to be strengthened¦130067 inside¦130074 your minds by the power¦130066 of his spirit¦130070 and from the riches¦130061 of his greatness."
+        },
+        {
+          "verseNumber": "17",
+          "contents": [
+            "Through",
+            {
+              "add": "your",
+              "closing": "\\add*"
+            },
+            "faith¦130081, the",
+            {
+              "nd": "messiah¦130078",
+              "closing": "\\nd*"
+            },
+            "can live in your hearts¦130084 so that love¦130087 will become your root and¦130089 foundation"
+          ],
+          "verseText": "Through your faith¦130081, the messiah¦130078 can live in your hearts¦130084 so that love¦130087 will become your root and¦130089 foundation"
+        },
+        {
+          "verseNumber": "18",
+          "contents": [
+            "so that just like the dedicated ones, you¦130092 all will also be strong enough to understand the width and length¦130104 and height¦130106 and depth¦130109 of"
+          ],
+          "verseText": "so that just like the dedicated ones, you¦130092 all will also be strong enough to understand the width and length¦130104 and height¦130106 and depth¦130109 of"
+        },
+        {
+          "verseNumber": "19",
+          "contents": [
+            "the",
+            {
+              "nd": "messiah's¦130120",
+              "closing": "\\nd*"
+            },
+            "love, and to know¦130111 that having this love exceeds having knowledge¦130117 so that you all can be filled¦130122 with God's completeness.",
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "the messiah's¦130120 love, and to know¦130111 that having this love exceeds having knowledge¦130117 so that you all can be filled¦130122 with God's completeness."
+        },
+        {
+          "verseNumber": "20-21",
+          "contents": [
+            "Now we offer praise to",
+            {
+              "add": "God",
+              "closing": "\\add*"
+            },
+            "in the church and for all the generations to come and to Yeshua the messiah—",
+            {
+              "add": "God",
+              "closing": "\\add*"
+            },
+            "who, through the power¦130143 that works in us, is able to do far more than we can ask for or even understand¦130140. May it be so."
+          ],
+          "verseText": "Now we offer praise to God in the church and for all the generations to come and to Yeshua the messiah—God who, through the power¦130143 that works in us, is able to do far more than we can ask for or even understand¦130140. May it be so."
+        }
+      ]
+    },
+    {
+      "chapterNumber": "4",
+      "contents": [
+        {
+          "s1": "Many parts and gifts but one body"
+        },
+        {
+          "rem": "/s1 Unity in the Body"
+        },
+        {
+          "rem": "/s1 Christian conduct"
+        },
+        {
+          "rem": "/s1 The Unity of the Body"
+        },
+        {
+          "rem": "/s1 Unity in the Body of Christ"
+        },
+        {
+          "p": null
+        },
+        {
+          "verseNumber": "1",
+          "contents": [
+            "Because of that, I, a prisoner¦130173 for the",
+            {
+              "nd": "master¦130175",
+              "closing": "\\nd*"
+            },
+            ", am urging you all to walk¦130178 worthily¦130177 of the calling¦130180 to which¦130181 you were called¦130182"
+          ],
+          "verseText": "Because of that, I, a prisoner¦130173 for the master¦130175, am urging you all to walk¦130178 worthily¦130177 of the calling¦130180 to which¦130181 you were called¦130182"
+        },
+        {
+          "verseNumber": "2",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "4:2:"
+                },
+                {
+                  "xt": "Col 3:12-13."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "with all humility¦130185, gentleness¦130187, and¦130186 patience¦130190, putting up with one another¦130192 because of your love¦130194",
+            {
+              "add": "for them",
+              "closing": "\\add*"
+            },
+            ","
+          ],
+          "verseText": "with all humility¦130185, gentleness¦130187, and¦130186 patience¦130190, putting up with one another¦130192 because of your love¦130194 for them,"
+        },
+        {
+          "verseNumber": "3",
+          "contents": [
+            "being¦130195 serious about keeping¦130196 the unity of",
+            {
+              "add": "God's",
+              "closing": "\\add*"
+            },
+            {
+              "nd": "spirit¦130200",
+              "closing": "\\nd*"
+            },
+            "in the bond of peace¦130205."
+          ],
+          "verseText": "being¦130195 serious about keeping¦130196 the unity of God's spirit¦130200 in the bond of peace¦130205."
+        },
+        {
+          "verseNumber": "4",
+          "contents": [
+            "There¦130206 is one body¦130207 and one",
+            {
+              "nd": "spirit¦130210",
+              "closing": "\\nd*"
+            },
+            ", just as you all were called to one hope when you were called."
+          ],
+          "verseText": "There¦130206 is one body¦130207 and one spirit¦130210, just as you all were called to one hope when you were called."
+        },
+        {
+          "verseNumber": "5",
+          "contents": [
+            "There's one",
+            {
+              "nd": "master¦130222",
+              "closing": "\\nd*"
+            },
+            ", one",
+            {
+              "add": "system of",
+              "closing": "\\add*"
+            },
+            "faith¦130224, one immersion¦130226,"
+          ],
+          "verseText": "There's one master¦130222, one system of faith¦130224, one immersion¦130226,"
+        },
+        {
+          "verseNumber": "6",
+          "contents": [
+            "one",
+            {
+              "nd": "God¦130228",
+              "closing": "\\nd*"
+            },
+            "and father¦130230 of all who is over all and through¦130236 all and in all.",
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "one God¦130228 and father¦130230 of all who is over all and through¦130236 all and in all."
+        },
+        {
+          "verseNumber": "7",
+          "contents": [
+            "Yet each one of us has been given¦130248 a measure¦130253 of grace¦130250 as a gift¦130255 from the",
+            {
+              "nd": "messiah¦130257",
+              "closing": "\\nd*"
+            },
+            ","
+          ],
+          "verseText": "Yet each one of us has been given¦130248 a measure¦130253 of grace¦130250 as a gift¦130255 from the messiah¦130257,"
+        },
+        {
+          "verseNumber": "8",
+          "contents": [
+            "just as it was written,",
+            {
+              "q1": "“When he ascended to heaven,"
+            },
+            {
+              "q2": "he eliminated captivity¦130265"
+            },
+            {
+              "q2": "and gave¦130267 gifts¦130268 to people¦130271.”"
+            },
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "4:8:"
+                },
+                {
+                  "xt": "Psa 68:18."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            {
+              "m": ""
+            }
+          ],
+          "verseText": "just as it was written, “When he ascended to heaven, he eliminated captivity¦130265 and gave¦130267 gifts¦130268 to people¦130271.”"
+        },
+        {
+          "verseNumber": "9",
+          "contents": [
+            "Of course, he couldn't ascend if he hadn't first descended down to earth¦130289."
+          ],
+          "verseText": "Of course, he couldn't ascend if he hadn't first descended down to earth¦130289."
+        },
+        {
+          "verseNumber": "10",
+          "contents": [
+            "So the one who descended is the very one who also ascended above¦130297 all the heavens¦130300 so that he could fill¦130302 all locations."
+          ],
+          "verseText": "So the one who descended is the very one who also ascended above¦130297 all the heavens¦130300 so that he could fill¦130302 all locations."
+        },
+        {
+          "verseNumber": "11",
+          "contents": [
+            "Then¦130305 he gave¦130307 some as missionaries, some as prophets¦130314, some as announcers of the good¦130317 message¦130317, some as pastors and teachers¦130322"
+          ],
+          "verseText": "Then¦130305 he gave¦130307 some as missionaries, some as prophets¦130314, some as announcers of the good¦130317 message¦130317, some as pastors and teachers¦130322"
+        },
+        {
+          "verseNumber": "12",
+          "contents": [
+            "so as to complete¦130325 the dedicated ones for the work¦130330 of service¦130330—for building¦130332 the body¦130334 of the",
+            {
+              "nd": "messiah¦130336",
+              "closing": "\\nd*"
+            }
+          ],
+          "verseText": "so as to complete¦130325 the dedicated ones for the work¦130330 of service¦130330—for building¦130332 the body¦130334 of the messiah¦130336"
+        },
+        {
+          "verseNumber": "13",
+          "contents": [
+            "until¦130337 we¦130338 can reach the unity of our faith¦130345 and¦130346 of our knowledge¦130348 about God's son—becoming mature¦130355 people measured¦130357 against the stature¦130358 of the fullness¦130360 of the",
+            {
+              "nd": "messiah¦130362",
+              "closing": "\\nd*"
+            },
+            "."
+          ],
+          "verseText": "until¦130337 we¦130338 can reach the unity of our faith¦130345 and¦130346 of our knowledge¦130348 about God's son—becoming mature¦130355 people measured¦130357 against the stature¦130358 of the fullness¦130360 of the messiah¦130362."
+        },
+        {
+          "verseNumber": "14",
+          "contents": [
+            "Then we'll no longer¦130364 be",
+            {
+              "add": "like",
+              "closing": "\\add*"
+            },
+            "children",
+            {
+              "add": "in our faith",
+              "closing": "\\add*"
+            },
+            ", tossed¦130368 around by waves¦130368 and¦130369 being blown by every¦130371 wind¦130373 of teaching¦130375 used to trick¦130378 us or by crafty¦130382 people¦130380 who scheme¦130387 how to deceive us."
+          ],
+          "verseText": "Then we'll no longer¦130364 be like children in our faith, tossed¦130368 around by waves¦130368 and¦130369 being blown by every¦130371 wind¦130373 of teaching¦130375 used to trick¦130378 us or by crafty¦130382 people¦130380 who scheme¦130387 how to deceive us."
+        },
+        {
+          "verseNumber": "15",
+          "contents": [
+            "Instead, by lovingly speaking the truth¦130393, we¦130397 will grow up into every aspect of him¦130399—the",
+            {
+              "nd": "messiah¦130409",
+              "closing": "\\nd*"
+            },
+            "who is the head"
+          ],
+          "verseText": "Instead, by lovingly speaking the truth¦130393, we¦130397 will grow up into every aspect of him¦130399—the messiah¦130409 who is the head"
+        },
+        {
+          "verseNumber": "16",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "4:16:"
+                },
+                {
+                  "xt": "Col 2:19."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "that integrates the entire¦130413 body together and holds it together by every¦130420 one of its joints¦130421. When each component does its work, the body grows and builds¦130440 itself¦130442 up with love.",
+            {
+              "s1": "Proper behaviour for godly people"
+            },
+            {
+              "rem": "/s1 Living as Children of Light"
+            },
+            {
+              "rem": "/s1 The Old Life and the New"
+            },
+            {
+              "rem": "/s1 The New Life in Christ"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "that integrates the entire¦130413 body together and holds it together by every¦130420 one of its joints¦130421. When each component does its work, the body grows and builds¦130440 itself¦130442 up with love."
+        },
+        {
+          "verseNumber": "17",
+          "contents": [
+            "So¦130446 I'll say this at the",
+            {
+              "nd": "master's¦130451",
+              "closing": "\\nd*"
+            },
+            "direction: you¦130453 all are no longer¦130452 to walk¦130454 like",
+            {
+              "add": "unbelieving",
+              "closing": "\\add*"
+            },
+            "pagans¦130459 who",
+            {
+              "add": "trust",
+              "closing": "\\add*"
+            },
+            "in their¦130465 own futile thinking."
+          ],
+          "verseText": "So¦130446 I'll say this at the master's¦130451 direction: you¦130453 all are no longer¦130452 to walk¦130454 like unbelieving pagans¦130459 who trust in their¦130465 own futile thinking."
+        },
+        {
+          "verseNumber": "18",
+          "contents": [
+            "Their¦130488 minds have been darkened¦130466 because their ignorance¦130478 has drawn them away from the life¦130473 of",
+            {
+              "nd": "God¦130475",
+              "closing": "\\nd*"
+            },
+            "due to the hardening¦130485 of their hearts¦130487."
+          ],
+          "verseText": "Their¦130488 minds have been darkened¦130466 because their ignorance¦130478 has drawn them away from the life¦130473 of God¦130475 due to the hardening¦130485 of their hearts¦130487."
+        },
+        {
+          "verseNumber": "19",
+          "contents": [
+            "They stopped caring",
+            {
+              "add": "about what's right and wrong",
+              "closing": "\\add*"
+            },
+            ", and then greedily¦130501 indulged themselves¦130491 in their own impure¦130498 lusts.",
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "They stopped caring about what's right and wrong, and then greedily¦130501 indulged themselves¦130491 in their own impure¦130498 lusts."
+        },
+        {
+          "verseNumber": "20",
+          "contents": [
+            "But you¦130502 all didn't learn¦130506 that about the",
+            {
+              "nd": "messiah¦130508",
+              "closing": "\\nd*"
+            },
+            "."
+          ],
+          "verseText": "But you¦130502 all didn't learn¦130506 that about the messiah¦130508."
+        },
+        {
+          "verseNumber": "21",
+          "contents": [
+            "If you had heard him and listened to his teaching, you would have heard the truth¦130519 from",
+            {
+              "nd": "Yeshua¦130522",
+              "closing": "\\nd*"
+            },
+            ":"
+          ],
+          "verseText": "If you had heard him and listened to his teaching, you would have heard the truth¦130519 from Yeshua¦130522:"
+        },
+        {
+          "verseNumber": "22",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "4:22:"
+                },
+                {
+                  "xt": "Col 3:9."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "that you reject the former conduct¦130530 of the old corrupted¦130535 you, those seductive¦130540 desires¦130538,"
+          ],
+          "verseText": "that you reject the former conduct¦130530 of the old corrupted¦130535 you, those seductive¦130540 desires¦130538,"
+        },
+        {
+          "verseNumber": "23",
+          "contents": [
+            "and¦130543 allow the spirit¦130546 driving your¦130549 thoughts to be renewed¦130541"
+          ],
+          "verseText": "and¦130543 allow the spirit¦130546 driving your¦130549 thoughts to be renewed¦130541"
+        },
+        {
+          "verseNumber": "24",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "4:24: a"
+                },
+                {
+                  "xt": "Col 3:10;"
+                },
+                {
+                  "xo": "b"
+                },
+                {
+                  "xt": "Gen 1:26."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "and so to remodel yourself as a godly person¦130555 created¦130559 to obey",
+            {
+              "nd": "God¦130558",
+              "closing": "\\nd*"
+            },
+            "and follow the pure truth¦130567.",
+            {
+              "rem": "/s1 Rules for the New Life"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "and so to remodel yourself as a godly person¦130555 created¦130559 to obey God¦130558 and follow the pure truth¦130567."
+        },
+        {
+          "verseNumber": "25",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "4:25:"
+                },
+                {
+                  "xt": "Zech 8:16."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "So¦130568 steer clear of lies—always speak¦130572 the truth¦130573 to those around you because¦130582 we¦130584 are members¦130587 of each other."
+          ],
+          "verseText": "So¦130568 steer clear of lies—always speak¦130572 the truth¦130573 to those around you because¦130582 we¦130584 are members¦130587 of each other."
+        },
+        {
+          "verseNumber": "26",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "4:26:"
+                },
+                {
+                  "xt": "Psa 4:4 (LXX)."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "Even when you're angry, don't sin, and¦130589 don't carry your¦130599 anger¦130598 through to the next day—"
+          ],
+          "verseText": "Even when you're angry, don't sin, and¦130589 don't carry your¦130599 anger¦130598 through to the next day—"
+        },
+        {
+          "verseNumber": "27",
+          "contents": [
+            "don't¦130601 let the devil¦130605 get his foot in."
+          ],
+          "verseText": "don't¦130601 let the devil¦130605 get his foot in."
+        },
+        {
+          "verseNumber": "28",
+          "contents": [
+            "If you've been stealing, then stop it. Instead you should¦130609 be a hard worker, doing good¦130620 things with your hands¦130618, so that you'll",
+            {
+              "add": "earn",
+              "closing": "\\add*"
+            },
+            "enough to be able to help those who are in need."
+          ],
+          "verseText": "If you've been stealing, then stop it. Instead you should¦130609 be a hard worker, doing good¦130620 things with your hands¦130618, so that you'll earn enough to be able to help those who are in need."
+        },
+        {
+          "verseNumber": "29",
+          "contents": [
+            "Don't let any bad¦130630 talk come out of your¦130634 mouths¦130633, but¦130637 rather words that are helpful to encourage others and to show grace¦130647 to them."
+          ],
+          "verseText": "Don't let any bad¦130630 talk come out of your¦130634 mouths¦130633, but¦130637 rather words that are helpful to encourage others and to show grace¦130647 to them."
+        },
+        {
+          "verseNumber": "30",
+          "contents": [
+            "And don't¦130651 sadden God's holy",
+            {
+              "nd": "spirit¦130654",
+              "closing": "\\nd*"
+            },
+            ", because he is the one who recorded your names for the day¦130663 when the price will be paid to buy you all back."
+          ],
+          "verseText": "And don't¦130651 sadden God's holy spirit¦130654, because he is the one who recorded your names for the day¦130663 when the price will be paid to buy you all back."
+        },
+        {
+          "verseNumber": "31",
+          "contents": [
+            "So get rid of all bitterness¦130666, and rage¦130668 and severe¦130670 anger¦130670, uproars and slander¦130674, and any kind of malice¦130682."
+          ],
+          "verseText": "So get rid of all bitterness¦130666, and rage¦130668 and severe¦130670 anger¦130670, uproars and slander¦130674, and any kind of malice¦130682."
+        },
+        {
+          "verseNumber": "32",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "4:32:"
+                },
+                {
+                  "xt": "Col 3:13."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "Instead, be kind to each other, tender-hearted¦130688, forgiving each other just like",
+            {
+              "nd": "God¦130694",
+              "closing": "\\nd*"
+            },
+            "forgave¦130697 you¦130699 all through",
+            {
+              "add": "the work of",
+              "closing": "\\add*"
+            },
+            "the",
+            {
+              "nd": "messiah¦130696",
+              "closing": "\\nd*"
+            },
+            "."
+          ],
+          "verseText": "Instead, be kind to each other, tender-hearted¦130688, forgiving each other just like God¦130694 forgave¦130697 you¦130699 all through the work of the messiah¦130696."
+        }
+      ]
+    },
+    {
+      "chapterNumber": "5",
+      "contents": [
+        {
+          "s1": "Living in God's light"
+        },
+        {
+          "rem": "/s1 Living in the Light"
+        },
+        {
+          "p": null
+        },
+        {
+          "verseNumber": "1",
+          "contents": [
+            "So¦130701 imitate",
+            {
+              "nd": "God¦130704",
+              "closing": "\\nd*"
+            },
+            "like valued children¦130706",
+            {
+              "add": "would imitate their father",
+              "closing": "\\add*"
+            }
+          ],
+          "verseText": "So¦130701 imitate God¦130704 like valued children¦130706 would imitate their father"
+        },
+        {
+          "verseNumber": "2",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "5:2:"
+                },
+                {
+                  "xt": "Exo 29:18; Psa 40:6."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "and immerse yourselves in love¦130711 just as the",
+            {
+              "nd": "messiah¦130715",
+              "closing": "\\nd*"
+            },
+            "loves you¦130717 all and allowed himself¦130721 to suffer for us as an offering¦130725 and sacrifice¦130729 which is like a pleasant fragrance¦130735 to",
+            {
+              "nd": "God¦130732",
+              "closing": "\\nd*"
+            },
+            ".",
+            {
+              "rem": "/s1 Renounce Pagan Ways"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "and immerse yourselves in love¦130711 just as the messiah¦130715 loves you¦130717 all and allowed himself¦130721 to suffer for us as an offering¦130725 and sacrifice¦130729 which is like a pleasant fragrance¦130735 to God¦130732."
+        },
+        {
+          "verseNumber": "3",
+          "contents": [
+            "It's fitting¦130749 for dedicated",
+            {
+              "add": "believers",
+              "closing": "\\add*"
+            },
+            "to not even entertain thoughts of sexual¦130736 immorality¦130736 or impurity¦130740 or greed¦130743."
+          ],
+          "verseText": "It's fitting¦130749 for dedicated believers to not even entertain thoughts of sexual¦130736 immorality¦130736 or impurity¦130740 or greed¦130743."
+        },
+        {
+          "verseNumber": "4",
+          "contents": [
+            "Nor is dirty or foolish¦130756 talk¦130756 or crude¦130759 joking¦130759 fitting¦130764, but¦130765 rather¦130766 thankfulness¦130767."
+          ],
+          "verseText": "Nor is dirty or foolish¦130756 talk¦130756 or crude¦130759 joking¦130759 fitting¦130764, but¦130765 rather¦130766 thankfulness¦130767."
+        },
+        {
+          "verseNumber": "5",
+          "contents": [
+            "You should realise that",
+            {
+              "nd": "anyone¦130792",
+              "closing": "\\nd*"
+            },
+            "who is sexually¦130775 immoral¦130775 or impure or is a covetous¦130779 or idolatrous¦130783 person won't have an inheritance¦130786 in the kingdom¦130790 of the",
+            {
+              "nd": "messiah¦130792",
+              "closing": "\\nd*"
+            },
+            "and¦130793 of",
+            {
+              "nd": "God¦130794",
+              "closing": "\\nd*"
+            },
+            ".",
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "You should realise that anyone¦130792 who is sexually¦130775 immoral¦130775 or impure or is a covetous¦130779 or idolatrous¦130783 person won't have an inheritance¦130786 in the kingdom¦130790 of the messiah¦130792 and¦130793 of God¦130794."
+        },
+        {
+          "verseNumber": "6",
+          "contents": [
+            "Don't let anyone¦130795 seduce¦130797 you¦130796 with empty¦130799 talk, because¦130801 this is exactly what will induce God's strong anger¦130806 on those who're disobedient."
+          ],
+          "verseText": "Don't let anyone¦130795 seduce¦130797 you¦130796 with empty¦130799 talk, because¦130801 this is exactly what will induce God's strong anger¦130806 on those who're disobedient."
+        },
+        {
+          "verseNumber": "7",
+          "contents": [
+            "So¦130816 don't¦130815 get caught up with them"
+          ],
+          "verseText": "So¦130816 don't¦130815 get caught up with them"
+        },
+        {
+          "verseNumber": "8",
+          "contents": [
+            "because¦130821 you yourselves were once in the darkness¦130823 but now that you are in the",
+            {
+              "nd": "master's¦130828",
+              "closing": "\\nd*"
+            },
+            "light, you should behave like children¦130830 of light."
+          ],
+          "verseText": "because¦130821 you yourselves were once in the darkness¦130823 but now that you are in the master's¦130828 light, you should behave like children¦130830 of light."
+        },
+        {
+          "verseNumber": "9",
+          "contents": [
+            "The results of this light¦130837 should be goodness¦130841 and doing what is right¦130843 and being honest"
+          ],
+          "verseText": "The results of this light¦130837 should be goodness¦130841 and doing what is right¦130843 and being honest"
+        },
+        {
+          "verseNumber": "10",
+          "contents": [
+            "as you",
+            {
+              "add": "aim",
+              "closing": "\\add*"
+            },
+            "to please¦130849",
+            {
+              "add": "our",
+              "closing": "\\add*"
+            },
+            {
+              "nd": "master¦130851",
+              "closing": "\\nd*"
+            },
+            "."
+          ],
+          "verseText": "as you aim to please¦130849 our master¦130851."
+        },
+        {
+          "verseNumber": "11",
+          "contents": [
+            "Don't join in with the works¦130856 of darkness¦130860 which don't¦130853 lead to positive results, but¦130862 instead you all should expose them"
+          ],
+          "verseText": "Don't join in with the works¦130856 of darkness¦130860 which don't¦130853 lead to positive results, but¦130862 instead you all should expose them"
+        },
+        {
+          "verseNumber": "12",
+          "contents": [
+            "because the things that unbelievers do in secret¦130868 are disgraceful to even talk about."
+          ],
+          "verseText": "because the things that unbelievers do in secret¦130868 are disgraceful to even talk about."
+        },
+        {
+          "verseNumber": "13",
+          "contents": [
+            "But everything¦130884 will",
+            {
+              "add": "eventually",
+              "closing": "\\add*"
+            },
+            "have the light shone on it and all these things will then be exposed."
+          ],
+          "verseText": "But everything¦130884 will eventually have the light shone on it and all these things will then be exposed."
+        },
+        {
+          "verseNumber": "14",
+          "contents": [
+            "That's why it says:",
+            {
+              "q1": "You who're asleep get up,"
+            },
+            {
+              "q1": "You who're dead¦130900 come back to life,"
+            },
+            {
+              "q2": [
+                "The",
+                {
+                  "nd": "messiah¦130905",
+                  "closing": "\\nd*"
+                },
+                "will shine",
+                {
+                  "add": "his light",
+                  "closing": "\\add*"
+                },
+                "on you."
+              ]
+            },
+            {
+              "rem": "/s1 Living by the Spirit's Power"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "That's why it says: You who're asleep get up, You who're dead¦130900 come back to life, The messiah¦130905 will shine his light on you."
+        },
+        {
+          "verseNumber": "15",
+          "contents": [
+            "Because of that, take great care in exactly¦130910 how you're living. Don't live like fools, but¦130916 like wise people,"
+          ],
+          "verseText": "Because of that, take great care in exactly¦130910 how you're living. Don't live like fools, but¦130916 like wise people,"
+        },
+        {
+          "verseNumber": "16",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "5:16:"
+                },
+                {
+                  "xt": "Col 4:5."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "making good use of your time¦130921, because¦130922 there's lot of evil¦130925 these days¦130924."
+          ],
+          "verseText": "making good use of your time¦130921, because¦130922 there's lot of evil¦130925 these days¦130924."
+        },
+        {
+          "verseNumber": "17",
+          "contents": [
+            "So don't¦130929 be foolish¦130931, but¦130932 rather",
+            {
+              "add": "strive to",
+              "closing": "\\add*"
+            },
+            "discover what the",
+            {
+              "nd": "master¦130942",
+              "closing": "\\nd*"
+            },
+            "wants for you.",
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "So don't¦130929 be foolish¦130931, but¦130932 rather strive to discover what the master¦130942 wants for you."
+        },
+        {
+          "verseNumber": "18",
+          "contents": [
+            "And don't¦130945 get drunk¦130946 on alcohol because that's excessive. Instead, be filled¦130954 with",
+            {
+              "add": "God's",
+              "closing": "\\add*"
+            },
+            {
+              "nd": "spirit¦130957",
+              "closing": "\\nd*"
+            },
+            ","
+          ],
+          "verseText": "And don't¦130945 get drunk¦130946 on alcohol because that's excessive. Instead, be filled¦130954 with God's spirit¦130957,"
+        },
+        {
+          "verseNumber": "19",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "5:19-20:"
+                },
+                {
+                  "xt": "Col 3:16-17."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "sharing scriptures with each other and singing hymns¦130963 and songs¦130965 to praise¦130972",
+            {
+              "add": "our",
+              "closing": "\\add*"
+            },
+            {
+              "nd": "master¦130980",
+              "closing": "\\nd*"
+            },
+            ","
+          ],
+          "verseText": "sharing scriptures with each other and singing hymns¦130963 and songs¦130965 to praise¦130972 our master¦130980,"
+        },
+        {
+          "verseNumber": "20",
+          "contents": [
+            "always¦130982 expressing thanks¦130981 for everything to",
+            {
+              "add": "our",
+              "closing": "\\add*"
+            },
+            "father¦130997",
+            {
+              "nd": "God¦130994",
+              "closing": "\\nd*"
+            },
+            "in the authority and name¦130986 of our",
+            {
+              "nd": "master¦130988",
+              "closing": "\\nd*"
+            },
+            ",",
+            {
+              "nd": "Yeshua¦130991",
+              "closing": "\\nd*"
+            },
+            "the",
+            {
+              "nd": "messiah¦130992",
+              "closing": "\\nd*"
+            },
+            ".",
+            {
+              "rem": "/s1 Christian relationships"
+            },
+            {
+              "rem": "/s1 Wives and Husbands"
+            },
+            {
+              "rem": "/s1 The Christian Household"
+            },
+            {
+              "rem": "/s1 Spirit-Guided Relationships: Wives and Husbands"
+            }
+          ],
+          "verseText": "always¦130982 expressing thanks¦130981 for everything to our father¦130997 God¦130994 in the authority and name¦130986 of our master¦130988, Yeshua¦130991 the messiah¦130992."
+        },
+        {
+          "verseNumber": "21",
+          "contents": [
+            "And show your honour of the",
+            {
+              "nd": "messiah¦131003",
+              "closing": "\\nd*"
+            },
+            "by placing yourselves under each other's authority.",
+            {
+              "s1": "Married couples"
+            },
+            {
+              "rem": "/s1 Wives and Husbands"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "And show your honour of the messiah¦131003 by placing yourselves under each other's authority."
+        },
+        {
+          "verseNumber": "22",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "5:22:"
+                },
+                {
+                  "xt": "Col 3:18; 1Pe 3:1."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "Wives should place themselves under their¦131007 own husbands¦131009, just like they're under the",
+            {
+              "nd": "master¦131014",
+              "closing": "\\nd*"
+            },
+            ","
+          ],
+          "verseText": "Wives should place themselves under their¦131007 own husbands¦131009, just like they're under the master¦131014,"
+        },
+        {
+          "verseNumber": "23",
+          "contents": [
+            "because¦131015 the husband¦131017 is the leader of the wife¦131022 just like the",
+            {
+              "nd": "messiah¦131026",
+              "closing": "\\nd*"
+            },
+            "is the head and saviour¦131034 of his body¦131036, the church."
+          ],
+          "verseText": "because¦131015 the husband¦131017 is the leader of the wife¦131022 just like the messiah¦131026 is the head and saviour¦131034 of his body¦131036, the church."
+        },
+        {
+          "verseNumber": "24",
+          "contents": [
+            "Wives should place themselves under their¦131050 husbands¦131052 in everything¦131054 just like the church should place itself under the",
+            {
+              "nd": "messiah¦131045",
+              "closing": "\\nd*"
+            },
+            ".",
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "Wives should place themselves under their¦131050 husbands¦131052 in everything¦131054 just like the church should place itself under the messiah¦131045."
+        },
+        {
+          "verseNumber": "25",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "5:25:"
+                },
+                {
+                  "xt": "Col 3:19; 1Pe 3:7."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "You¦131056 husbands must love your¦131058 wives¦131059, just like the",
+            {
+              "nd": "messiah¦131064",
+              "closing": "\\nd*"
+            },
+            "loved¦131065 the church and¦131068 gave¦131070 himself¦131069",
+            {
+              "add": "completely",
+              "closing": "\\add*"
+            },
+            "for it,"
+          ],
+          "verseText": "You¦131056 husbands must love your¦131058 wives¦131059, just like the messiah¦131064 loved¦131065 the church and¦131068 gave¦131070 himself¦131069 completely for it,"
+        },
+        {
+          "verseNumber": "26",
+          "contents": [
+            "so that he could separate the church",
+            {
+              "add": "from the world",
+              "closing": "\\add*"
+            },
+            "and wash it clean¦131076 with the water¦131080 of the",
+            {
+              "add": "good",
+              "closing": "\\add*"
+            },
+            "message¦131082"
+          ],
+          "verseText": "so that he could separate the church from the world and wash it clean¦131076 with the water¦131080 of the good message¦131082"
+        },
+        {
+          "verseNumber": "27",
+          "contents": [
+            "in order to present¦131084 the splendid church to himself¦131087—without any stains¦131095 or wrinkles¦131097 or anything¦131099 like that—just pure¦131105 and¦131106 unblemished."
+          ],
+          "verseText": "in order to present¦131084 the splendid church to himself¦131087—without any stains¦131095 or wrinkles¦131097 or anything¦131099 like that—just pure¦131105 and¦131106 unblemished."
+        },
+        {
+          "verseNumber": "28",
+          "contents": [
+            "So husbands¦131112 should love their wives¦131117 just like their own bodies¦131122—anyone who loves his wife¦131127 is loving himself."
+          ],
+          "verseText": "So husbands¦131112 should love their wives¦131117 just like their own bodies¦131122—anyone who loves his wife¦131127 is loving himself."
+        },
+        {
+          "verseNumber": "29",
+          "contents": [
+            "No one hates their own body¦131135, but¦131138 they feed and¦131140 look after it¦131142, just like the",
+            {
+              "nd": "messiah¦131146",
+              "closing": "\\nd*"
+            },
+            "does for the church"
+          ],
+          "verseText": "No one hates their own body¦131135, but¦131138 they feed and¦131140 look after it¦131142, just like the messiah¦131146 does for the church"
+        },
+        {
+          "verseNumber": "30",
+          "contents": [
+            "and we¦131152 are parts of his¦131155 body¦131154."
+          ],
+          "verseText": "and we¦131152 are parts of his¦131155 body¦131154."
+        },
+        {
+          "verseNumber": "31",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "5:31:"
+                },
+                {
+                  "xt": "Gen 2:24."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "That's the reason why a man¦131168 leaves his father¦131170 and mother¦131174 and becomes joined¦131176 with his wife¦131180 and the two¦131186 of them become one unit."
+          ],
+          "verseText": "That's the reason why a man¦131168 leaves his father¦131170 and mother¦131174 and becomes joined¦131176 with his wife¦131180 and the two¦131186 of them become one unit."
+        },
+        {
+          "verseNumber": "32",
+          "contents": [
+            "This is an amazing mystery¦131192 but¦131197 I'm talking¦131198 about the",
+            {
+              "nd": "messiah¦131200",
+              "closing": "\\nd*"
+            },
+            "and¦131201 the church."
+          ],
+          "verseText": "This is an amazing mystery¦131192 but¦131197 I'm talking¦131198 about the messiah¦131200 and¦131201 the church."
+        },
+        {
+          "verseNumber": "33",
+          "contents": [
+            "But it applies to you all: each one of you should love your wife like yourself and the wife should respect her husband¦131225."
+          ],
+          "verseText": "But it applies to you all: each one of you should love your wife like yourself and the wife should respect her husband¦131225."
+        }
+      ]
+    },
+    {
+      "chapterNumber": "6",
+      "contents": [
+        {
+          "s1": "Parents and children"
+        },
+        {
+          "rem": "/s1 Children and Parents"
+        },
+        {
+          "p": null
+        },
+        {
+          "verseNumber": "1",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "6:1:"
+                },
+                {
+                  "xt": "Col 3:20."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "It's¦131227 right¦131237 for children¦131227 following the",
+            {
+              "nd": "master¦131233",
+              "closing": "\\nd*"
+            },
+            "to obey¦131228 your¦131231 parents¦131230."
+          ],
+          "verseText": "It's¦131227 right¦131237 for children¦131227 following the master¦131233 to obey¦131228 your¦131231 parents¦131230."
+        },
+        {
+          "verseNumber": "2",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "6:2-3:"
+                },
+                {
+                  "xt": "Exo 20:12; Deu 5:16."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "Honour your¦131241 father¦131240 and mother¦131244 (that's the first¦131248 commandment¦131247 that's followed by a promise¦131250)"
+          ],
+          "verseText": "Honour your¦131241 father¦131240 and mother¦131244 (that's the first¦131248 commandment¦131247 that's followed by a promise¦131250)"
+        },
+        {
+          "verseNumber": "3",
+          "contents": [
+            "so that things will go well for you and you'll have a long¦131257 life on the earth¦131260.",
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "so that things will go well for you and you'll have a long¦131257 life on the earth¦131260."
+        },
+        {
+          "verseNumber": "4",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "6:4:"
+                },
+                {
+                  "xt": "Col 3:21."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "Fathers, don't¦131264 provoke your¦131268 children¦131267 to anger¦131265, but bring them up caringly and teach them disciplines¦131273 and instructions from the",
+            {
+              "nd": "master¦131276",
+              "closing": "\\nd*"
+            },
+            ".",
+            {
+              "s1": "Slaves and masters"
+            },
+            {
+              "rem": "/s1 Slaves and Masters"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "Fathers, don't¦131264 provoke your¦131268 children¦131267 to anger¦131265, but bring them up caringly and teach them disciplines¦131273 and instructions from the master¦131276."
+        },
+        {
+          "verseNumber": "5",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "6:5-8:"
+                },
+                {
+                  "xt": "Col 3:22-25."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "Slaves¦131278, submit¦131279 to your human masters¦131284 with respect¦131286 and fear, being sincere¦131290 in your hearts¦131292 as if",
+            {
+              "add": "serving",
+              "closing": "\\add*"
+            },
+            "the",
+            {
+              "nd": "messiah¦131297",
+              "closing": "\\nd*"
+            },
+            "."
+          ],
+          "verseText": "Slaves¦131278, submit¦131279 to your human masters¦131284 with respect¦131286 and fear, being sincere¦131290 in your hearts¦131292 as if serving the messiah¦131297."
+        },
+        {
+          "verseNumber": "6",
+          "contents": [
+            "Don't just please¦131302 them when they're watching, but¦131303",
+            {
+              "add": "work",
+              "closing": "\\add*"
+            },
+            "as slaves¦131305 of the",
+            {
+              "nd": "messiah¦131307",
+              "closing": "\\nd*"
+            },
+            ", genuinely wanting to obey",
+            {
+              "nd": "God¦131312",
+              "closing": "\\nd*"
+            }
+          ],
+          "verseText": "Don't just please¦131302 them when they're watching, but¦131303 work as slaves¦131305 of the messiah¦131307, genuinely wanting to obey God¦131312"
+        },
+        {
+          "verseNumber": "7",
+          "contents": [
+            "by serving the master with good will. When you serve as if serving the master and not people¦131323,"
+          ],
+          "verseText": "by serving the master with good will. When you serve as if serving the master and not people¦131323,"
+        },
+        {
+          "verseNumber": "8",
+          "contents": [
+            "whether¦131343 you're a slave¦131344 or free, it's him who will reward you.",
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "whether¦131343 you're a slave¦131344 or free, it's him who will reward you."
+        },
+        {
+          "verseNumber": "9",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "6:9: a"
+                },
+                {
+                  "xt": "Col 4:1;"
+                },
+                {
+                  "xo": "b"
+                },
+                {
+                  "xt": "Deu 10:17; Col 3:25."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            {
+              "nd": "Masters¦131367",
+              "closing": "\\nd*"
+            },
+            ", do the same towards¦131353 your¦131365 slaves. You know that both the slaves and you have the same master in the heavens¦131370, so don't¦131374 threaten¦131357 them because our master has no favourites¦131373.",
+            {
+              "s1": "Wear God's armour"
+            },
+            {
+              "rem": "/s1 The Armor of God"
+            },
+            {
+              "rem": "/s1 The Christian's armoury"
+            },
+            {
+              "rem": "/s1 The Whole Armor of God"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "Masters¦131367, do the same towards¦131353 your¦131365 slaves. You know that both the slaves and you have the same master in the heavens¦131370, so don't¦131374 threaten¦131357 them because our master has no favourites¦131373."
+        },
+        {
+          "verseNumber": "10",
+          "contents": [
+            "Concluding then, be enabled¦131385 by the",
+            {
+              "nd": "master¦131389",
+              "closing": "\\nd*"
+            },
+            "and¦131390 from the power¦131393 which comes from his¦131396 strength¦131395."
+          ],
+          "verseText": "Concluding then, be enabled¦131385 by the master¦131389 and¦131390 from the power¦131393 which comes from his¦131396 strength¦131395."
+        },
+        {
+          "verseNumber": "11",
+          "contents": [
+            "Wear God's complete armour because¦131402 it will enable you¦131405 to stand¦131406 up against¦131407 the devil's¦131411 schemes¦131409."
+          ],
+          "verseText": "Wear God's complete armour because¦131402 it will enable you¦131405 to stand¦131406 up against¦131407 the devil's¦131411 schemes¦131409."
+        },
+        {
+          "verseNumber": "12",
+          "contents": [
+            "Our struggle isn't against people, but against rulers, authorities¦131430, the powers of this world's¦131433 darkness¦131435, and the spiritual¦131441 forces of wickedness¦131443 in heavenly¦131446 places."
+          ],
+          "verseText": "Our struggle isn't against people, but against rulers, authorities¦131430, the powers of this world's¦131433 darkness¦131435, and the spiritual¦131441 forces of wickedness¦131443 in heavenly¦131446 places."
+        },
+        {
+          "verseNumber": "13",
+          "contents": [
+            "Because¦131447 of that, make use of every piece of God's armour so that you'll be able to resist¦131457 those powers in the evil¦131462 day¦131460 and having¦131465 done everything, to remain standing¦131467.",
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "Because¦131447 of that, make use of every piece of God's armour so that you'll be able to resist¦131457 those powers in the evil¦131462 day¦131460 and having¦131465 done everything, to remain standing¦131467."
+        },
+        {
+          "verseNumber": "14",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "6:14: a"
+                },
+                {
+                  "xt": "Isa 11:5;"
+                },
+                {
+                  "xo": "b"
+                },
+                {
+                  "xt": "Isa 59:17."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "So¦131469 then, stand¦131468 with the belt of truth¦131475 around your¦131473 waist¦131472, wearing the breastplate¦131479 of righteousness¦131481,"
+          ],
+          "verseText": "So¦131469 then, stand¦131468 with the belt of truth¦131475 around your¦131473 waist¦131472, wearing the breastplate¦131479 of righteousness¦131481,"
+        },
+        {
+          "verseNumber": "15",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "6:15:"
+                },
+                {
+                  "xt": "Isa 52:7."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "and¦131482 ready your¦131484 feet¦131485 with the good¦131489 message¦131489 of peace¦131491."
+          ],
+          "verseText": "and¦131482 ready your¦131484 feet¦131485 with the good¦131489 message¦131489 of peace¦131491."
+        },
+        {
+          "verseNumber": "16",
+          "contents": [
+            "Whatever arises, hold up the shield¦131498 of faith¦131500 which¦131502 you¦131503 all will be able to use to extinguish¦131511 all the fiery arrows¦131506 of the evil¦131508 one."
+          ],
+          "verseText": "Whatever arises, hold up the shield¦131498 of faith¦131500 which¦131502 you¦131503 all will be able to use to extinguish¦131511 all the fiery arrows¦131506 of the evil¦131508 one."
+        },
+        {
+          "verseNumber": "17",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "6:17:"
+                },
+                {
+                  "xt": "Isa 59:17."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "Take the helmet¦131514 of salvation¦131516 and¦131519 the sword¦131521 of God's",
+            {
+              "nd": "spirit¦131523",
+              "closing": "\\nd*"
+            },
+            "which¦131524 is the message¦131526 from God.",
+            {
+              "s1": "Praying for fellow believers"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "Take the helmet¦131514 of salvation¦131516 and¦131519 the sword¦131521 of God's spirit¦131523 which¦131524 is the message¦131526 from God."
+        },
+        {
+          "verseNumber": "18",
+          "contents": [
+            "Make your requests as you pray in the",
+            {
+              "nd": "spirit¦131538",
+              "closing": "\\nd*"
+            },
+            "at every¦131535 occasion and similarly staying alert and persevering¦131546 as you make requests on behalf of all the dedicated",
+            {
+              "add": "believers",
+              "closing": "\\add*"
+            }
+          ],
+          "verseText": "Make your requests as you pray in the spirit¦131538 at every¦131535 occasion and similarly staying alert and persevering¦131546 as you make requests on behalf of all the dedicated believers"
+        },
+        {
+          "verseNumber": "19",
+          "contents": [
+            "and¦131553 also ask on my behalf for",
+            {
+              "add": "God",
+              "closing": "\\add*"
+            },
+            "to give me words to say as I open my mouth¦131565 to boldly teach the good¦131573 message¦131573 about",
+            {
+              "add": "God's",
+              "closing": "\\add*"
+            },
+            "incredible plan"
+          ],
+          "verseText": "and¦131553 also ask on my behalf for God to give me words to say as I open my mouth¦131565 to boldly teach the good¦131573 message¦131573 about God's incredible plan"
+        },
+        {
+          "verseNumber": "20",
+          "contents": [
+            "that's led me as an missionary to now be in prison. Ask that I would speak boldly¦131583 as I should.",
+            {
+              "s1": "Update"
+            },
+            {
+              "rem": "/s1 Personal Matters and Benediction"
+            },
+            {
+              "rem": "/s1 Final Greetings"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "that's led me as an missionary to now be in prison. Ask that I would speak boldly¦131583 as I should."
+        },
+        {
+          "verseNumber": "21",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "6:21:"
+                },
+                {
+                  "xt": "Acts 20:4; 2Tim 4:12."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "Now Tychicus, a dear brother¦131609 and faithful¦131611 servant¦131612 of",
+            {
+              "add": "our",
+              "closing": "\\add*"
+            },
+            {
+              "nd": "master¦131615",
+              "closing": "\\nd*"
+            },
+            ", will let you know about me and how I'm doing¦131601."
+          ],
+          "verseText": "Now Tychicus, a dear brother¦131609 and faithful¦131611 servant¦131612 of our master¦131615, will let you know about me and how I'm doing¦131601."
+        },
+        {
+          "verseNumber": "22",
+          "contents": [
+            "I've sent¦131617 him to you for that reason—so that you all will know¦131624 about us",
+            {
+              "add": "here",
+              "closing": "\\add*"
+            },
+            "and that he would comfort¦131629 your¦131633 hearts¦131631.",
+            {
+              "s1": "Blessings"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "I've sent¦131617 him to you for that reason—so that you all will know¦131624 about us here and that he would comfort¦131629 your¦131633 hearts¦131631."
+        },
+        {
+          "verseNumber": "23",
+          "contents": [
+            "Peace¦131634, love¦131640, and faith¦131642 to the brothers¦131637 and sisters¦131637 from",
+            {
+              "nd": "God¦131644",
+              "closing": "\\nd*"
+            },
+            "the father¦131645 and from",
+            {
+              "nd": "Yeshua¦131648",
+              "closing": "\\nd*"
+            },
+            "the",
+            {
+              "nd": "messiah¦131649",
+              "closing": "\\nd*"
+            },
+            "."
+          ],
+          "verseText": "Peace¦131634, love¦131640, and faith¦131642 to the brothers¦131637 and sisters¦131637 from God¦131644 the father¦131645 and from Yeshua¦131648 the messiah¦131649."
+        },
+        {
+          "verseNumber": "24",
+          "contents": [
+            "Grace¦131651 to all who love our¦131658",
+            {
+              "nd": "master¦131657",
+              "closing": "\\nd*"
+            },
+            ",",
+            {
+              "nd": "Yeshua¦131659",
+              "closing": "\\nd*"
+            },
+            "the",
+            {
+              "nd": "messiah¦131660",
+              "closing": "\\nd*"
+            },
+            ", with a love that won't decay."
+          ],
+          "verseText": "Grace¦131651 to all who love our¦131658 master¦131657, Yeshua¦131659 the messiah¦131660, with a love that won't decay."
+        }
+      ]
+    }
+  ],
+  "_messages": {
+    "_warnings": []
+  }
+}

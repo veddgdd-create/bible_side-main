@@ -1,0 +1,1002 @@
+{
+  "book": {
+    "bookCode": "2TH",
+    "description": "- Open English Translation—Readers' Version (OET-RV) v0.1.00",
+    "meta": [
+      {
+        "usfm": "3.0"
+      },
+      {
+        "ide": "UTF-8"
+      },
+      {
+        "rem": "ESFM v0.6 TH2"
+      },
+      {
+        "rem": "WORDTABLE OET-LV_NT_word_table.tsv"
+      },
+      {
+        "h": "2 Thessalonians"
+      },
+      {
+        "toc1": "2 Thessalonians"
+      },
+      {
+        "toc2": "2 Thessalonians"
+      },
+      {
+        "toc3": "2 Th."
+      },
+      {
+        "mt2": "Paul's second letter to the believers in"
+      },
+      {
+        "mt1": "Thessalonica"
+      },
+      {
+        "is1": "Introduction"
+      },
+      {
+        "ip": "This letter, was written by Paul and sent to the group of believers there in Thessalonica (Acts 17:1-10). Paul had been forced to leave Thessalonica because there were Jews there who got upset about his preaching to non-Jews. So he went on to Corinth and from there he wrote both of his letters to the believers in Thessalonica."
+      },
+      {
+        "ip": "At that time, the believers in Thessalonica were confused because there was teaching that troubled them, because they were told that the master Yeshua, the messiah, had already returned. Because they were confused, Paul blocked that teaching by explaining to them that wars and destruction would come before the messiah returns. The one who brings that destruction is the enemy of the messiah, a miracle-working teacher named the ‘lawless man’."
+      },
+      {
+        "ip": "Paul taught the readers of this letter that it's necessary to stay alert about everyone teaching them, despite difficulties and sufferings. They need to continue to work for their living and to do good just as Paul himself had done."
+      },
+      {
+        "iot": "Main components of Paul's letter"
+      },
+      {
+        "io1": [
+          "Introduction",
+          {
+            "ior": "1:1-2",
+            "closing": "\\ior*"
+          }
+        ]
+      },
+      {
+        "io1": [
+          "Paul thanks and prays for the Thessalonians",
+          {
+            "ior": "1:3-12",
+            "closing": "\\ior*"
+          }
+        ]
+      },
+      {
+        "io1": [
+          "Teaching concerning the return of the messiah",
+          {
+            "ior": "2:1-17",
+            "closing": "\\ior*"
+          }
+        ]
+      },
+      {
+        "io1": [
+          "Encouragement about prayer and not being lazy",
+          {
+            "ior": "3:1-15",
+            "closing": "\\ior*"
+          }
+        ]
+      },
+      {
+        "io1": [
+          "Conclusion",
+          {
+            "ior": "3:16-18",
+            "closing": "\\ior*"
+          }
+        ]
+      },
+      {
+        "rem": [
+          "This is still a very early look into the unfinished text of the",
+          {
+            "em": "Open English Translation",
+            "closing": "\\em*"
+          },
+          "of the Bible. Please double-check the text in advance before using in public."
+        ]
+      },
+      {
+        "ie": ""
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "chapterNumber": "1",
+      "contents": [
+        {
+          "rem": "/s1 Greetings from Paul; Salutation"
+        },
+        {
+          "p": null
+        },
+        {
+          "verseNumber": "1",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "1:1:"
+                },
+                {
+                  "xt": "Acts 17:1."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            {
+              "add": "This letter is from",
+              "closing": "\\add*"
+            },
+            "Paul¦136882, Silas¦136884, and Timothy¦136886.",
+            {
+              "p": [
+                {
+                  "add": "It's written",
+                  "closing": "\\add*"
+                },
+                "to the assembly¦136888 of",
+                {
+                  "add": "believers",
+                  "closing": "\\add*"
+                },
+                "in",
+                {
+                  "nd": "God¦136891",
+                  "closing": "\\nd*"
+                },
+                "our¦136894 father¦136893 and the",
+                {
+                  "nd": "master¦136896 Yeshua¦136897 Messiah¦136898",
+                  "closing": "\\nd*"
+                },
+                {
+                  "add": "there",
+                  "closing": "\\add*"
+                },
+                "in Thessalonica¦136889."
+              ]
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "This letter is from Paul¦136882, Silas¦136884, and Timothy¦136886. It's written to the assembly¦136888 of believers in God¦136891 our¦136894 father¦136893 and the master¦136896 Yeshua¦136897 Messiah¦136898 there in Thessalonica¦136889."
+        },
+        {
+          "verseNumber": "2",
+          "contents": [
+            {
+              "add": "May",
+              "closing": "\\add*"
+            },
+            {
+              "nd": "God¦136904",
+              "closing": "\\nd*"
+            },
+            "our¦136906 father¦136905 and the",
+            {
+              "nd": "master¦136908 Yeshua¦136909 Messiah¦136910",
+              "closing": "\\nd*"
+            },
+            "give grace¦136899 and peace¦136902 to all of you¦136900.",
+            {
+              "s1": "Paul's thanking and praying"
+            },
+            {
+              "rem": "/s1 Thanksgiving and Prayer; Encouragement during Persecution; The Judgment at Christ's Coming"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "May God¦136904 our¦136906 father¦136905 and the master¦136908 Yeshua¦136909 Messiah¦136910 give grace¦136899 and peace¦136902 to all of you¦136900."
+        },
+        {
+          "verseNumber": "3",
+          "contents": [
+            "We should be always¦136915 thanking¦136911",
+            {
+              "nd": "God¦136914",
+              "closing": "\\nd*"
+            },
+            "for you brothers¦136918 and sisters¦136918 and it's right that we do because¦136922 your¦136926 faith¦136925 is growing¦136923 and you all",
+            {
+              "add": "display",
+              "closing": "\\add*"
+            },
+            "plenty¦136928 of love¦136930 towards each other."
+          ],
+          "verseText": "We should be always¦136915 thanking¦136911 God¦136914 for you brothers¦136918 and sisters¦136918 and it's right that we do because¦136922 your¦136926 faith¦136925 is growing¦136923 and you all display plenty¦136928 of love¦136930 towards each other."
+        },
+        {
+          "verseNumber": "4",
+          "contents": [
+            "That's why we boast¦136943 about you all in God's assemblies¦136947, because¦136950 of your¦136953 endurance¦136952 and faith¦136955",
+            {
+              "add": "despite",
+              "closing": "\\add*"
+            },
+            "the persecutions¦136959",
+            {
+              "add": "you encounter",
+              "closing": "\\add*"
+            },
+            "and the tribulations¦136963 that you put up with.",
+            {
+              "s1": "The Judgement after Yeshua's return"
+            },
+            {
+              "rem": "/s1 The Judgment at Christ's Coming"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "That's why we boast¦136943 about you all in God's assemblies¦136947, because¦136950 of your¦136953 endurance¦136952 and faith¦136955 despite the persecutions¦136959 you encounter and the tribulations¦136963 that you put up with."
+        },
+        {
+          "verseNumber": "5",
+          "contents": [
+            "This shows God's righteous¦136969 judgement in that you're considered¦136975 worthy¦136975",
+            {
+              "add": "to enter",
+              "closing": "\\add*"
+            },
+            "God's kingdom¦136978 because¦136981 of what you've",
+            {
+              "add": "had to",
+              "closing": "\\add*"
+            },
+            "suffer¦136984."
+          ],
+          "verseText": "This shows God's righteous¦136969 judgement in that you're considered¦136975 worthy¦136975 to enter God's kingdom¦136978 because¦136981 of what you've had to suffer¦136984."
+        },
+        {
+          "verseNumber": "6",
+          "contents": [
+            {
+              "nd": "God¦136989",
+              "closing": "\\nd*"
+            },
+            "is righteous¦136986 and he's",
+            {
+              "add": "the one who",
+              "closing": "\\add*"
+            },
+            "will repay¦136990 those who oppress¦136992 you and make life difficult for you all,"
+          ],
+          "verseText": "God¦136989 is righteous¦136986 and he's the one who will repay¦136990 those who oppress¦136992 you and make life difficult for you all,"
+        },
+        {
+          "verseNumber": "7",
+          "contents": [
+            "then all of you¦136996 who've been oppressed¦136998 will be able to relax¦136999 when the",
+            {
+              "nd": "master¦137007 Yeshua¦137008",
+              "closing": "\\nd*"
+            },
+            "comes back from heaven¦137010 with his¦137014 powerful¦137013 army."
+          ],
+          "verseText": "then all of you¦136996 who've been oppressed¦136998 will be able to relax¦136999 when the master¦137007 Yeshua¦137008 comes back from heaven¦137010 with his¦137014 powerful¦137013 army."
+        },
+        {
+          "verseNumber": "8",
+          "contents": [
+            "With a fiery flame¦137017 he'll judge those who don't¦137023 know",
+            {
+              "nd": "God¦137025",
+              "closing": "\\nd*"
+            },
+            "and¦137026 those who haven't accepted the good¦137031 message¦137031 of our¦137034",
+            {
+              "nd": "master¦137033 Yeshua¦137035 Messiah¦137036",
+              "closing": "\\nd*"
+            },
+            "."
+          ],
+          "verseText": "With a fiery flame¦137017 he'll judge those who don't¦137023 know God¦137025 and¦137026 those who haven't accepted the good¦137031 message¦137031 of our¦137034 master¦137033 Yeshua¦137035 Messiah¦137036."
+        },
+        {
+          "verseNumber": "9",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "1:9:"
+                },
+                {
+                  "xt": "Isa 2:10."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "They'll be sentenced to eternal¦137042 destruction¦137041—banished from the",
+            {
+              "nd": "master's¦137046",
+              "closing": "\\nd*"
+            },
+            "presence¦137044 and¦137047 from the display of his¦137053 strength¦137052"
+          ],
+          "verseText": "They'll be sentenced to eternal¦137042 destruction¦137041—banished from the master's¦137046 presence¦137044 and¦137047 from the display of his¦137053 strength¦137052"
+        },
+        {
+          "verseNumber": "10",
+          "contents": [
+            "when he'll be honoured by his¦137060 righteous followers and to be admired by those who believe in him just as you believed our¦137072 testimony¦137071 to all of you.",
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "when he'll be honoured by his¦137060 righteous followers and to be admired by those who believe in him just as you believed our¦137072 testimony¦137071 to all of you."
+        },
+        {
+          "verseNumber": "11",
+          "contents": [
+            "We're also praying¦137082 all the time for you all that you'll be considered¦137088 worthy¦137088 of our¦137093 God's calling¦137090 and will live out your good¦137098 intentions and demonstrate your faith¦137102 with power¦137104"
+          ],
+          "verseText": "We're also praying¦137082 all the time for you all that you'll be considered¦137088 worthy¦137088 of our¦137093 God's calling¦137090 and will live out your good¦137098 intentions and demonstrate your faith¦137102 with power¦137104"
+        },
+        {
+          "verseNumber": "12",
+          "contents": [
+            "so that the reputation of our master Yeshua will be honoured in you all, and you in him, thanks to the grace¦137123 of our",
+            {
+              "nd": "God¦137125",
+              "closing": "\\nd*"
+            },
+            "and of the master Yeshua",
+            {
+              "nd": "Messiah¦137130",
+              "closing": "\\nd*"
+            },
+            "."
+          ],
+          "verseText": "so that the reputation of our master Yeshua will be honoured in you all, and you in him, thanks to the grace¦137123 of our God¦137125 and of the master Yeshua Messiah¦137130."
+        }
+      ]
+    },
+    {
+      "chapterNumber": "2",
+      "contents": [
+        {
+          "s1": "The false man-God"
+        },
+        {
+          "rem": "/s1 The Man of Lawlessness; Events prior to the Lord's Second Coming; Christ's return; The Wicked One"
+        },
+        {
+          "p": null
+        },
+        {
+          "verseNumber": "1",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "2:1:"
+                },
+                {
+                  "xt": "1Th 4:15-17."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "Now concerning¦137135 the",
+            {
+              "add": "return",
+              "closing": "\\add*"
+            },
+            "of our",
+            {
+              "nd": "master¦137139 Yeshua¦137141 Messiah¦137142",
+              "closing": "\\nd*"
+            },
+            "and our being gathered¦137145 together¦137145 with him¦137147, we¦137131 are asking¦137131 you¦137133 all, brothers¦137134 and sisters¦137134,"
+          ],
+          "verseText": "Now concerning¦137135 the return of our master¦137139 Yeshua¦137141 Messiah¦137142 and our being gathered¦137145 together¦137145 with him¦137147, we¦137131 are asking¦137131 you¦137133 all, brothers¦137134 and sisters¦137134,"
+        },
+        {
+          "verseNumber": "2",
+          "contents": [
+            "to not be alarmed¦137159 or have your thinking jolted",
+            {
+              "add": "back-and-forth",
+              "closing": "\\add*"
+            },
+            "by any ‘spirit¦137163’ or message¦137166 or letter¦137169 that seems to come from us that tries to say that the",
+            {
+              "nd": "master¦137179",
+              "closing": "\\nd*"
+            },
+            {
+              "add": "has already returned",
+              "closing": "\\add*"
+            },
+            "."
+          ],
+          "verseText": "to not be alarmed¦137159 or have your thinking jolted back-and-forth by any ‘spirit¦137163’ or message¦137166 or letter¦137169 that seems to come from us that tries to say that the master¦137179 has already returned."
+        },
+        {
+          "verseNumber": "3",
+          "contents": [
+            "Don't let anyone¦137186 deceive¦137184 you¦137183 in any way, because¦137188 before that happens",
+            {
+              "add": "many people will turn away from the good message",
+              "closing": "\\add*"
+            },
+            "and¦137195 the lawless¦137200 man¦137198 will be revealed¦137196—the",
+            {
+              "add": "conveyor",
+              "closing": "\\add*"
+            },
+            "of destruction¦137205"
+          ],
+          "verseText": "Don't let anyone¦137186 deceive¦137184 you¦137183 in any way, because¦137188 before that happens many people will turn away from the good message and¦137195 the lawless¦137200 man¦137198 will be revealed¦137196—the conveyor of destruction¦137205"
+        },
+        {
+          "verseNumber": "4",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "2:4:"
+                },
+                {
+                  "xt": "Dan 11:36; Eze 28:2."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "who opposes¦137207 every¦137212 god or object¦137216 of worship¦137216 and puts himself above them all—seating himself in God's temple¦137221 and",
+            {
+              "add": "(supposedly)",
+              "closing": "\\add*"
+            },
+            "demonstrating¦137227 that he is God.",
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "who opposes¦137207 every¦137212 god or object¦137216 of worship¦137216 and puts himself above them all—seating himself in God's temple¦137221 and (supposedly) demonstrating¦137227 that he is God."
+        },
+        {
+          "verseNumber": "5",
+          "contents": [
+            "Don't you remember¦137233 how I told you all this when I was still¦137236 with you all?"
+          ],
+          "verseText": "Don't you remember¦137233 how I told you all this when I was still¦137236 with you all?"
+        },
+        {
+          "verseNumber": "6",
+          "contents": [
+            "Now you know what is restraining¦137246",
+            {
+              "add": "him",
+              "closing": "\\add*"
+            },
+            "so that he'll be revealed¦137250 at the",
+            {
+              "add": "proper",
+              "closing": "\\add*"
+            },
+            "time¦137256"
+          ],
+          "verseText": "Now you know what is restraining¦137246 him so that he'll be revealed¦137250 at the proper time¦137256"
+        },
+        {
+          "verseNumber": "7",
+          "contents": [
+            "because¦137258 the mystery¦137259 of lawlessness¦137264 is already¦137260 at work, except that it's being restrained¦137267 until¦137269 he's taken out of the middle"
+          ],
+          "verseText": "because¦137258 the mystery¦137259 of lawlessness¦137264 is already¦137260 at work, except that it's being restrained¦137267 until¦137269 he's taken out of the middle"
+        },
+        {
+          "verseNumber": "8",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "2:8:"
+                },
+                {
+                  "xt": "Isa 11:4."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            "and then the lawless¦137277",
+            {
+              "add": "man",
+              "closing": "\\add*"
+            },
+            "will be revealed¦137275. The",
+            {
+              "nd": "master¦137280 Yeshua¦137281",
+              "closing": "\\nd*"
+            },
+            "will kill him with his breath¦137286 and neutralise him with the appearance¦137293 of his coming¦137295."
+          ],
+          "verseText": "and then the lawless¦137277 man will be revealed¦137275. The master¦137280 Yeshua¦137281 will kill him with his breath¦137286 and neutralise him with the appearance¦137293 of his coming¦137295."
+        },
+        {
+          "verseNumber": "9",
+          "contents": [
+            {
+              "x": [
+                "+",
+                {
+                  "xo": "2:9:"
+                },
+                {
+                  "xt": "Mat 24:24."
+                }
+              ],
+              "closing": "\\x*"
+            },
+            {
+              "add": "The lawless man",
+              "closing": "\\add*"
+            },
+            "was coming¦137300 and working¦137302",
+            {
+              "add": "under",
+              "closing": "\\add*"
+            },
+            "Satan¦137304 with",
+            {
+              "add": "his",
+              "closing": "\\add*"
+            },
+            "power¦137307 and signs¦137309 and false¦137312 miracles"
+          ],
+          "verseText": "The lawless man was coming¦137300 and working¦137302 under Satan¦137304 with his power¦137307 and signs¦137309 and false¦137312 miracles"
+        },
+        {
+          "verseNumber": "10",
+          "contents": [
+            "and¦137313 with every¦137315 unrighteous¦137318 seduction¦137316. Those deceive those who are perishing¦137321 because¦137322 they¦137329 never had the love¦137325 for the truth¦137327 that could have saved¦137332 them."
+          ],
+          "verseText": "and¦137313 with every¦137315 unrighteous¦137318 seduction¦137316. Those deceive those who are perishing¦137321 because¦137322 they¦137329 never had the love¦137325 for the truth¦137327 that could have saved¦137332 them."
+        },
+        {
+          "verseNumber": "11",
+          "contents": [
+            "That's why",
+            {
+              "nd": "God¦137341",
+              "closing": "\\nd*"
+            },
+            "is sending¦137338 deceptive¦137343 practices to them, so that they can",
+            {
+              "add": "continue to",
+              "closing": "\\add*"
+            },
+            "believe¦137346 in the falsehood¦137349,"
+          ],
+          "verseText": "That's why God¦137341 is sending¦137338 deceptive¦137343 practices to them, so that they can continue to believe¦137346 in the falsehood¦137349,"
+        },
+        {
+          "verseNumber": "12",
+          "contents": [
+            "so that all of those who didn't believe¦137356 in the truth¦137358 but¦137359 took pleasure¦137360 in",
+            {
+              "add": "wicked actions",
+              "closing": "\\add*"
+            },
+            ", will be judged¦137351",
+            {
+              "add": "and sentenced",
+              "closing": "\\add*"
+            },
+            ".",
+            {
+              "s1": "Keep hold of the truth"
+            },
+            {
+              "rem": "/s1 Stand Firm; Believers Should Stand Firm; You Are Chosen for Salvation"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "so that all of those who didn't believe¦137356 in the truth¦137358 but¦137359 took pleasure¦137360 in wicked actions, will be judged¦137351 and sentenced."
+        },
+        {
+          "verseNumber": "13",
+          "contents": [
+            "But brothers¦137373 and sisters¦137373, we",
+            {
+              "add": "here",
+              "closing": "\\add*"
+            },
+            "should always¦137370 be thanking¦137367 God for you who were loved¦137374 by the",
+            {
+              "nd": "master¦137377",
+              "closing": "\\nd*"
+            },
+            ". From the beginning¦137387 God chose¦137379 you for salvation¦137389 in the holiness¦137391 of the",
+            {
+              "nd": "spirit¦137392",
+              "closing": "\\nd*"
+            },
+            "and faith¦137394",
+            {
+              "add": "in",
+              "closing": "\\add*"
+            },
+            "the truth¦137395"
+          ],
+          "verseText": "But brothers¦137373 and sisters¦137373, we here should always¦137370 be thanking¦137367 God for you who were loved¦137374 by the master¦137377. From the beginning¦137387 God chose¦137379 you for salvation¦137389 in the holiness¦137391 of the spirit¦137392 and faith¦137394 in the truth¦137395"
+        },
+        {
+          "verseNumber": "14",
+          "contents": [
+            "which¦137397 he called¦137399 you all to. That was through¦137402 the good¦137404 message¦137404 that we",
+            {
+              "add": "brought",
+              "closing": "\\add*"
+            },
+            "so that you all might obtain the",
+            {
+              "add": "power",
+              "closing": "\\add*"
+            },
+            "that",
+            {
+              "add": "comes from",
+              "closing": "\\add*"
+            },
+            "our¦137406",
+            {
+              "nd": "master¦137411 Yeshua¦137413 Messiah¦137414",
+              "closing": "\\nd*"
+            },
+            "."
+          ],
+          "verseText": "which¦137397 he called¦137399 you all to. That was through¦137402 the good¦137404 message¦137404 that we brought so that you all might obtain the power that comes from our¦137406 master¦137411 Yeshua¦137413 Messiah¦137414."
+        },
+        {
+          "verseNumber": "15",
+          "contents": [
+            "So¦137416 as a result, brothers¦137417 and sisters¦137417, stand¦137418 firm and keep hold of the practices that we taught¦137424 you¦137424—whether¦137425 it was spoken or written in our letters¦137430.",
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "So¦137416 as a result, brothers¦137417 and sisters¦137417, stand¦137418 firm and keep hold of the practices that we taught¦137424 you¦137424—whether¦137425 it was spoken or written in our letters¦137430."
+        },
+        {
+          "verseNumber": "16",
+          "contents": [
+            "May our",
+            {
+              "nd": "master¦137435 Messiah¦137439 Yeshua¦137437",
+              "closing": "\\nd*"
+            },
+            "and",
+            {
+              "nd": "God¦137443",
+              "closing": "\\nd*"
+            },
+            "our father¦137446 who loved¦137449 us and gives us eternal¦137454 comfort¦137453 and by his grace¦137459 gives good¦137457 hope,"
+          ],
+          "verseText": "May our master¦137435 Messiah¦137439 Yeshua¦137437 and God¦137443 our father¦137446 who loved¦137449 us and gives us eternal¦137454 comfort¦137453 and by his grace¦137459 gives good¦137457 hope,"
+        },
+        {
+          "verseNumber": "17",
+          "contents": [
+            "comfort¦137460 your¦137461",
+            {
+              "add": "minds",
+              "closing": "\\add*"
+            },
+            "and strengthen¦137466 you all in everything you do and every good¦137475 message¦137473",
+            {
+              "add": "you share",
+              "closing": "\\add*"
+            },
+            "."
+          ],
+          "verseText": "comfort¦137460 your¦137461 minds and strengthen¦137466 you all in everything you do and every good¦137475 message¦137473 you share."
+        }
+      ]
+    },
+    {
+      "chapterNumber": "3",
+      "contents": [
+        {
+          "s1": "Pray for us as well"
+        },
+        {
+          "rem": "/s1 Christian conduct; Paul's Request for Prayer"
+        },
+        {
+          "p": null
+        },
+        {
+          "verseNumber": "1",
+          "contents": [
+            "The other thing, brothers¦137479 and sisters¦137479, is to keep praying¦137478 for us so that the",
+            {
+              "nd": "master's¦137486",
+              "closing": "\\nd*"
+            },
+            "message¦137484 will keep spreading¦137487 and being¦137489 honoured just like it was among you¦137493 all"
+          ],
+          "verseText": "The other thing, brothers¦137479 and sisters¦137479, is to keep praying¦137478 for us so that the master's¦137486 message¦137484 will keep spreading¦137487 and being¦137489 honoured just like it was among you¦137493 all"
+        },
+        {
+          "verseNumber": "2",
+          "contents": [
+            "and so that we¦137496 might escape from the schemes of perverse¦137499 and evil¦137501 people¦137502, because¦137504 not everyone¦137502 believes",
+            {
+              "add": "this message",
+              "closing": "\\add*"
+            },
+            "."
+          ],
+          "verseText": "and so that we¦137496 might escape from the schemes of perverse¦137499 and evil¦137501 people¦137502, because¦137504 not everyone¦137502 believes this message."
+        },
+        {
+          "verseNumber": "3",
+          "contents": [
+            "But the",
+            {
+              "nd": "master¦137513",
+              "closing": "\\nd*"
+            },
+            "is faithful¦137508 and will strengthen¦137517 you all and will keep you from the evil¦137524 one."
+          ],
+          "verseText": "But the master¦137513 is faithful¦137508 and will strengthen¦137517 you all and will keep you from the evil¦137524 one."
+        },
+        {
+          "verseNumber": "4",
+          "contents": [
+            "We are confident that with the",
+            {
+              "nd": "master's¦137528",
+              "closing": "\\nd*"
+            },
+            {
+              "add": "help",
+              "closing": "\\add*"
+            },
+            ", you are following all of our instructions and will continue to do so.",
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "We are confident that with the master's¦137528 help, you are following all of our instructions and will continue to do so."
+        },
+        {
+          "verseNumber": "5",
+          "contents": [
+            "May the",
+            {
+              "nd": "master¦137543",
+              "closing": "\\nd*"
+            },
+            "direct¦137544 your¦137545 thoughts towards God's love¦137550 and¦137553 Messiah's endurance¦137556.",
+            {
+              "s1": "The warning against laziness"
+            },
+            {
+              "rem": "/s1 Warning against Idleness; The Obligation to Work; An Exhortation to Proper Living"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "May the master¦137543 direct¦137544 your¦137545 thoughts towards God's love¦137550 and¦137553 Messiah's endurance¦137556."
+        },
+        {
+          "verseNumber": "6",
+          "contents": [
+            {
+              "nd": "Brothers¦137568",
+              "closing": "\\nd*"
+            },
+            "and sisters, we are instructing you all to avoid¦137570 those who are only lazily¦137575 living out their faith and not according¦137579 to the practices that they were taught by us."
+          ],
+          "verseText": "Brothers¦137568 and sisters, we are instructing you all to avoid¦137570 those who are only lazily¦137575 living out their faith and not according¦137579 to the practices that they were taught by us."
+        },
+        {
+          "verseNumber": "7",
+          "contents": [
+            "You yourselves¦137590 know that it's appropriate¦137594 to be imitating¦137595 us, because¦137597 we didn't loaf when we were among¦137600 you all,"
+          ],
+          "verseText": "You yourselves¦137590 know that it's appropriate¦137594 to be imitating¦137595 us, because¦137597 we didn't loaf when we were among¦137600 you all,"
+        },
+        {
+          "verseNumber": "8",
+          "contents": [
+            "nor did we each food from anyone that we didn't deserve, but we worked even when it was hard—day¦137616 and night¦137613 so that we wouldn't be a burden¦137622 on anybody,"
+          ],
+          "verseText": "nor did we each food from anyone that we didn't deserve, but we worked even when it was hard—day¦137616 and night¦137613 so that we wouldn't be a burden¦137622 on anybody,"
+        },
+        {
+          "verseNumber": "9",
+          "contents": [
+            "not that we didn't have the right¦137629 but in order to make ourselves¦137632 a",
+            {
+              "add": "good",
+              "closing": "\\add*"
+            },
+            "example¦137633 that you¦137635 all could emulate."
+          ],
+          "verseText": "not that we didn't have the right¦137629 but in order to make ourselves¦137632 a good example¦137633 that you¦137635 all could emulate."
+        },
+        {
+          "verseNumber": "10",
+          "contents": [
+            "Even when we were",
+            {
+              "add": "there",
+              "closing": "\\add*"
+            },
+            "with you all, we had instructed you that anyone¦137651 who's not willing¦137653 to work doesn't",
+            {
+              "add": "deserve",
+              "closing": "\\add*"
+            },
+            "to eat.",
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "Even when we were there with you all, we had instructed you that anyone¦137651 who's not willing¦137653 to work doesn't deserve to eat."
+        },
+        {
+          "verseNumber": "11",
+          "contents": [
+            {
+              "add": "Yes,",
+              "closing": "\\add*"
+            },
+            "we¦137657 have heard that there are some who associate with you¦137662 all, but they're lazy—not doing any work but",
+            {
+              "add": "just",
+              "closing": "\\add*"
+            },
+            "meddling¦137667,"
+          ],
+          "verseText": "Yes, we¦137657 have heard that there are some who associate with you¦137662 all, but they're lazy—not doing any work but just meddling¦137667,"
+        },
+        {
+          "verseNumber": "12",
+          "contents": [
+            "so we're instructing those people and urging them by",
+            {
+              "add": "the authority of",
+              "closing": "\\add*"
+            },
+            "the",
+            {
+              "nd": "master¦137677 Yeshua¦137680 Messiah¦137682",
+              "closing": "\\nd*"
+            },
+            ", to",
+            {
+              "add": "just",
+              "closing": "\\add*"
+            },
+            "quietly¦137686 get down to work and then they'll have food to eat."
+          ],
+          "verseText": "so we're instructing those people and urging them by the authority of the master¦137677 Yeshua¦137680 Messiah¦137682, to just quietly¦137686 get down to work and then they'll have food to eat."
+        },
+        {
+          "verseNumber": "13",
+          "contents": [
+            "But",
+            {
+              "add": "the rest of",
+              "closing": "\\add*"
+            },
+            "you¦137692, brothers¦137694 and¦137694 sisters¦137694, doing get discouraged from doing good¦137698.",
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "But the rest of you¦137692, brothers¦137694 and¦137694 sisters¦137694, doing get discouraged from doing good¦137698."
+        },
+        {
+          "verseNumber": "14",
+          "contents": [
+            "And if there's anyone¦137701",
+            {
+              "add": "there",
+              "closing": "\\add*"
+            },
+            "who won't submit¦137703 to the contents of this letter¦137710, then take note of that person and don't¦137702 associate¦137715 with them, in order¦137718 that they might be persuaded."
+          ],
+          "verseText": "And if there's anyone¦137701 there who won't submit¦137703 to the contents of this letter¦137710, then take note of that person and don't¦137702 associate¦137715 with them, in order¦137718 that they might be persuaded."
+        },
+        {
+          "verseNumber": "15",
+          "contents": [
+            "Don't consider¦137724 them as an enemy¦137723, but¦137725 reprimand them like you would to a brother¦137728 or sister.",
+            {
+              "s1": "Farewell"
+            },
+            {
+              "rem": "/s1 Special Greetings; Final Words; Paul's Final Greetings; Final Greetings and Benediction"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "Don't consider¦137724 them as an enemy¦137723, but¦137725 reprimand them like you would to a brother¦137728 or sister."
+        },
+        {
+          "verseNumber": "16",
+          "contents": [
+            "May the master of peace himself¦137729 give you all peace through¦137739 everyone and in every way.",
+            {
+              "add": "May",
+              "closing": "\\add*"
+            },
+            "the master be with all of you.",
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "May the master of peace himself¦137729 give you all peace through¦137739 everyone and in every way. May the master be with all of you."
+        },
+        {
+          "verseNumber": "17",
+          "contents": [
+            {
+              "sig": "This farewell is in my own handwriting, I'm Paul¦137755, and I do this with every¦137760 letter¦137761 I write.",
+              "closing": "\\sig*"
+            },
+            {
+              "p": ""
+            }
+          ],
+          "verseText": "This farewell is in my own handwriting, I'm Paul¦137755, and I do this with every¦137760 letter¦137761 I write."
+        },
+        {
+          "verseNumber": "18",
+          "contents": [
+            {
+              "sig": [
+                {
+                  "add": "May",
+                  "closing": "\\add*"
+                },
+                "the grace¦137765 from our¦137768"
+              ]
+            },
+            {
+              "nd": [
+                "master¦137767 Yeshua¦137769 Messiah¦137770",
+                {
+                  "nd": "* be with all of you¦137773.",
+                  "closing": "\\sig*"
+                }
+              ]
+            }
+          ],
+          "verseText": "May the grace¦137765 from our¦137768 master¦137767 Yeshua¦137769 Messiah¦137770 * be with all of you¦137773."
+        }
+      ]
+    }
+  ],
+  "_messages": {
+    "_warnings": []
+  }
+}
